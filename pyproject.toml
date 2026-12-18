@@ -1,0 +1,11 @@
+[project]
+name = "personalized-course-recommender"
+version = "1.0.0"
+description = "Data Mining Final Project — Personalized Course Recommendation Application using Association Rule Mining (Apriori & FP-Growth) and Collaborative Filtering."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
