@@ -1,5 +1,3 @@
-"""Unit tests for HybridCourseRecommender, prerequisite enforcement, learning path, and offline evaluation."""
-
 import tempfile
 import shutil
 

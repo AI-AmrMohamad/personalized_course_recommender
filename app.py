@@ -1,10 +1,3 @@
-"""
-Personalized Course Recommendation Application (Streamlit Interface)
-Data Mining Final Project (2026/2027) — 600 Students, Full Raw Cleaning,
-Feature Engineering (Encoding & Scaling), and Pure Project 2 Algorithms:
-Association Rule Mining (Apriori & FP-Growth) + Collaborative Filtering (User-CF, Item-CF, SVD).
-"""
-
 import streamlit as st
 import pandas as pd
 

@@ -1,5 +1,3 @@
-"""Unit tests for raw dirty generation, Step 1 cleaning, and Step 2 feature engineering/scaling/encoding."""
-
 import tempfile
 import shutil
 
