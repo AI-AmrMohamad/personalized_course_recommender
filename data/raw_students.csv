@@ -1,0 +1,622 @@
+student_id,student_name,year_level,primary_interest,secondary_interest,learning_style,study_hours_per_week,attendance_rate,lms_engagement,cumulative_gpa
+STU001,Youssef Saeed,4,AI & ML,Software Eng,Project-Based,5.2,0.71,0.77,3.0
+STU002,Fares Hassan,4,Data Science,AI & ML,Project-Based,14.6,0.91,0.69,3.09
+STU003,Malak Lotfy,3,AI & ML,Data Science,Hands-On,13.4,0.95,0.77,2.28
+STU004,Jana El-Sayed,3,Data Science,,Analytical,16.9,0.63,0.74,2.67
+STU005,Mostafa Rashad,3,Data Science,AI & ML,Analytical,-4.5,0.86,0.67,
+STU006,Ali Gamal,3,Software Eng,Data Science,Project-Based,8.7,0.92,0.72,3.46
+STU007,Tarek Hafez,3,Data Science,Software Eng,Project-Based,11.9,0.85,0.95,3.93
+STU008,Amina Saeed,3,Cybersecurity,Data Science,Hands-On,15.9,0.82,0.8,2.21
+STU009,Eyad Reda,3,  data science ,AI & ML, hands-on ,12.6,0.93,0.48,2.76
+STU010,Tarek Adel,4,Cybersecurity,AI & ML,,9.4,,0.62,1.2
+STU011,Laila Mansour,3,Cybersecurity,AI & ML,Hands-On,12.2,0.65,0.7,4.0
+STU012,Amina Gamal,2,AI & ML  ,Data Science, hands-on ,10.3,,0.4,0.0
+STU013,Ahmed Tawfik,3,AI & ML,Data Science,Analytical,5.6,0.85,1.45,1.39
+STU014,Dina Zaki,4,AI & ML,Data Science,Project-Based,12.6,0.86,0.72,1.12
+STU015,Laila Nabil,4,AI & ML,Data Science,Theoretical,15.0,,0.58,2.59
+STU016,Youssef Tawfik,3,AI & ML,Software Eng,Analytical,4.0,0.88,0.25,2.33
+STU017,Hana Hassan,3,AI & ML,Cybersecurity,,6.6,0.74,0.6,1.93
+STU018,Ziad Nabil,3,Software Eng,Data Science,Project-Based,11.1,0.83,0.59,-0.5
+STU019,Farah Fathy,4,Software Eng,Cybersecurity,Hands-On,12.9,0.85,0.76,1.54
+STU020,Nour Gamal,4,AI & ML,Software Eng,Theoretical,16.8,-0.15,0.54,1.86
+STU021,Farah Tawfik,3,Software Eng,AI & ML,Hands-On,17.5,0.84,1.0,2.39
+STU022,Yassin Gamal,4,AI & ML,Software Eng,Hands-On,11.5,0.84,0.52,
+STU023,Salma Rashad,3,AI & ML,Cybersecurity,Hands-On,20.6,0.79,0.82,2.26
+STU024,Fares Reda,4,Software Eng,Cybersecurity,Hands-On,13.5,1.0,0.76,
+STU025,Ali Tawfik,4,Cybersecurity,AI & ML,Hands-On,12.1,0.95,0.93,2.34
+STU026,Adam Mansour,3,Data Science,AI & ML,Analytical,7.8,0.7,0.72,1.45
+STU027,Ahmed Lotfy,3,Cybersecurity,Software Eng,Analytical,16.9,0.69,0.76,0.08
+STU028,Yasmin Fouad,2,AI & ML  ,Software Eng, project-based ,15.2,0.94,0.73,2.26
+STU029,Nadine Rashad,3,AI & ML,Software Eng,Analytical,24.2,0.74,0.76,3.94
+STU030,Rana Fathy,4,Cybersecurity,AI & ML,Hands-On,19.5,0.9,0.62,3.34
+STU031,Karim Samir,4,Data Science,AI & ML,Theoretical,18.8,0.9,0.73,2.01
+STU032,Tarek Nabil,4,Data Science,Cybersecurity,Hands-On,17.5,0.65,0.78,1.24
+STU033,Farah Nabil,3,AI & ML,Software Eng,Analytical,,0.7,0.6,3.74
+STU034,Tarek Kamel,4,Data Science,Cybersecurity,Hands-On,20.3,0.74,0.63,2.41
+STU035,Hassan Zaki,2,Data Science,Software Eng,Theoretical,23.5,0.86,0.47,2.5
+STU036,Jana Zaki,3,Cybersecurity,Data Science,Theoretical,16.2,0.73,0.56,2.59
+STU037,Hana Reda,3,Data Science,Cybersecurity,Hands-On,,1.0,0.9,3.27
+STU038,Eyad Adel,3,Data Science,AI & ML,Project-Based,16.9,0.9,0.74,3.38
+STU039,Farah Rashad,3,Software Eng,Data Science,Analytical,4.0,0.65,0.71,2.34
+STU040,Dina Nabil,3,Software Eng,AI & ML,Project-Based,17.4,0.81,1.0,3.44
+STU041,Farah Adel,4,AI & ML,Data Science,Project-Based,11.6,0.95,0.83,3.53
+STU042,Mariam Samir,4,Software Eng,AI & ML,Hands-On,19.6,0.87,0.46,4.85
+STU043,Laila Adel,3,AI & ML,Software Eng,Theoretical,12.1,0.85,0.69,1.3
+STU044,Dina Kamel,3,AI & ML,Software Eng,Analytical,14.7,0.94,0.59,2.56
+STU045,Salma Shaker,4,Software Eng,Data Science,Project-Based,9.5,0.99,0.65,4.85
+STU046,Dina Gamal,3,Software Eng,Data Science,Project-Based,20.4,0.98,0.79,2.94
+STU047,Nadine Mahmoud,4,Data Science,AI & ML,Project-Based,10.8,0.86,0.56,3.25
+STU048,Seif El-Sayed,2,Cybersecurity,Data Science,Theoretical,11.8,0.76,0.57,3.88
+STU049,Laila Rashad,4,AI & ML,Software Eng,,10.0,0.79,0.78,2.16
+STU050,Mariam Hassan,4,Cybersecurity,AI & ML,Hands-On,8.2,0.76,0.79,2.24
+STU051,Fares Ibrahim,2,AI & ML,Data Science,,17.1,0.7,0.6,3.04
+STU052,Jana Fouad,4,Data Science,AI & ML,Analytical,9.2,0.93,0.68,3.57
+STU053,Omar Nabil,4,AI & ML,Cybersecurity,Analytical,,0.89,0.86,3.91
+STU054,Fares Tawfik,3,Data Science,Cybersecurity,Hands-On,,0.79,0.52,3.0
+STU055,Nadine Tawfik,2,Data Science,Cybersecurity,Hands-On,17.2,1.0,0.86,1.59
+STU056,Nadine Mahmoud,4,Software Eng,Data Science,Project-Based,12.9,0.97,0.85,3.18
+STU057,Jana Gamal,4,AI & ML,,Hands-On,15.6,0.83,0.66,3.39
+STU058,Ali Fouad,4,Cybersecurity,AI & ML,Theoretical,12.2,0.98,0.76,3.73
+STU059,Ali Shaker,3,Software Eng,AI & ML,Hands-On,,0.76,0.62,2.27
+STU060,Maya Mansour,4,AI & ML,Cybersecurity,Analytical,13.7,0.65,0.81,2.83
+STU061,Seif Tawfik,3,Data Science,Software Eng,Hands-On,26.3,0.93,0.63,2.68
+STU062,Adam Ibrahim,3,AI & ML,,Hands-On,9.3,0.69,0.95,1.28
+STU063,Hana Reda,4,  ai & ml ,Data Science, hands-on ,10.4,0.74,0.59,2.05
+STU064,Ahmed Shaker,2,AI & ML,Data Science,Analytical,10.7,0.86,1.0,2.97
+STU065,Hana Lotfy,4,AI & ML,Cybersecurity,Theoretical,19.0,,0.76,2.5
+STU066,Seif Reda,3,AI & ML,Data Science,Hands-On,15.6,,0.91,2.24
+STU067,Omar Gamal,3,Software Eng,Data Science,Project-Based,20.2,0.96,0.82,3.11
+STU068,Amina Rashad,3,Data Science,Cybersecurity,Analytical,19.2,0.82,0.56,2.96
+STU069,Karim Reda,3,Cybersecurity,Software Eng,Hands-On,22.3,0.72,0.98,1.42
+STU070,Nadine Mahmoud,2,AI & ML,Data Science,Hands-On,,0.9,0.51,2.0
+STU071,Omar Kamel,3,Cybersecurity,Software Eng,Analytical,17.8,0.8,,3.95
+STU072,Mariam Hafez,3,Data Science,Cybersecurity,,15.9,0.81,1.0,1.78
+STU073,Nadine Rashad,4,Data Science,AI & ML,Analytical,,1.0,0.8,3.57
+STU074,Hassan Nabil,4,Software Eng,Data Science,Hands-On,11.0,0.78,1.0,2.34
+STU075,Maya Rashad,4,Data Science,Software Eng,Analytical,10.8,0.71,0.52,1.29
+STU076,Tarek Fouad,4,AI & ML,Software Eng,Analytical,22.0,0.78,0.78,1.74
+STU077,Ali Reda,4,Software Eng,AI & ML,Hands-On,19.8,0.65,0.55,2.28
+STU078,Nadine Zaki,3,DATA SCIENCE  ,AI & ML, theoretical ,16.8,0.97,0.8,2.7
+STU079,Farah Nabil,3,AI & ML,Software Eng,Hands-On,10.3,0.83,0.48,3.06
+STU080,Omar Rashad,4,AI & ML,Data Science,Hands-On,15.9,0.86,0.51,1.66
+STU081,Nour Lotfy,3,AI & ML,Data Science,Hands-On,15.9,0.85,0.88,2.88
+STU082,Mariam Adel,4,AI & ML,Software Eng,Theoretical,16.1,0.78,0.82,2.91
+STU083,Tarek Mansour,3,Data Science,Software Eng,Hands-On,17.3,0.79,0.68,2.9
+STU084,Youssef Hassan,3,Software Eng,Data Science,Analytical,11.9,0.8,1.0,2.74
+STU085,Mostafa Ibrahim,2,AI & ML,Data Science,Hands-On,10.3,0.89,,4.0
+STU086,Habiba Reda,3,AI & ML,Data Science,Project-Based,13.9,0.81,0.71,3.2
+STU087,Ali Fathy,3,Software Eng,Data Science,Theoretical,-4.5,0.69,0.8,3.92
+STU088,Hassan Rashad,4,AI & ML,Data Science,Analytical,9.6,0.91,1.45,3.11
+STU089,Seif Gamal,4,AI & ML,Software Eng,Theoretical,8.6,0.83,1.0,3.11
+STU090,Youssef Hassan,3,Data Science,Cybersecurity,,13.5,0.84,0.82,2.36
+STU091,Amina Ibrahim,4,Software Eng,AI & ML,Analytical,15.0,0.92,,3.25
+STU092,Hassan Saeed,3,Cybersecurity,AI & ML,Hands-On,13.4,0.88,0.8,
+STU093,Nadine Gamal,2,Software Eng,AI & ML,Hands-On,15.5,0.8,0.55,3.23
+STU094,Karim Tawfik,4,Software Eng,,Hands-On,23.1,0.86,1.0,3.5
+STU095,Malak Mahmoud,4,AI & ML,Data Science,Hands-On,7.3,0.91,0.33,0.33
+STU096,Adam Mahmoud,3,AI & ML,,Hands-On,6.6,0.91,0.86,2.9
+STU097,Seif El-Sayed,3,Data Science,Cybersecurity,Analytical,21.4,0.88,0.85,3.62
+STU098,Youssef Hassan,3,Software Eng,AI & ML,Analytical,19.8,0.82,0.73,2.99
+STU099,Seif Tawfik,4,Software Eng,Data Science,Hands-On,15.0,0.85,1.0,1.55
+STU100,Yasmin El-Sayed,2,Data Science,AI & ML,Hands-On,,0.94,0.66,2.63
+STU101,Youssef Zaki,4,  data science ,AI & ML, hands-on ,12.9,0.73,0.9,1.84
+STU102,Hana Zaki,3,Data Science,Software Eng,Project-Based,23.5,0.79,0.77,3.5
+STU103,Seif Rashad,2,Data Science,AI & ML,Project-Based,14.9,0.93,0.91,3.5
+STU104,Rana Fouad,4,AI & ML,Cybersecurity,Analytical,21.8,0.91,,2.31
+STU105,Salma Adel,2,Data Science,Software Eng,Project-Based,12.9,0.79,0.73,3.09
+STU106,Salma Fathy,3,Software Eng,Cybersecurity,Project-Based,13.3,0.83,,
+STU107,Ziad Fouad,2,Data Science,AI & ML,Theoretical,85.0,0.82,0.83,2.76
+STU108,Maya Ibrahim,3,CYBERSECURITY  ,Software Eng, project-based ,12.0,0.86,0.46,1.2
+STU109,Maya Ibrahim,4,Data Science,AI & ML,Project-Based,16.3,1.0,0.75,1.55
+STU110,Nour Ibrahim,3,Data Science,,Hands-On,20.2,0.83,1.0,2.42
+STU111,Nour Adel,4,Cybersecurity,Data Science,Project-Based,10.2,0.92,,3.04
+STU112,Ahmed Rashad,2,AI & ML,Cybersecurity,Project-Based,20.4,0.72,0.71,2.37
+STU113,Hassan Nabil,3,AI & ML,Data Science,Project-Based,10.4,0.85,0.77,2.64
+STU114,Farah Fouad,2,Software Eng,AI & ML,Project-Based,,0.93,0.74,2.82
+STU115,Nadine Mansour,2,AI & ML,Software Eng,Theoretical,25.3,0.76,0.67,2.67
+STU116,Hana Kamel,4,AI & ML,Cybersecurity,Hands-On,16.7,0.78,0.86,2.95
+STU117,Yassin Shaker,3,Data Science,,Theoretical,21.5,0.77,0.96,2.69
+STU118,Fares Kamel,4,AI & ML,Cybersecurity,Project-Based,14.8,0.79,0.75,2.22
+STU119,Youssef Nabil,3,Data Science,AI & ML,Theoretical,,0.76,0.76,2.17
+STU120,Ziad Ibrahim,4,Cybersecurity,AI & ML,Theoretical,9.0,0.83,0.91,2.74
+STU121,Omar Samir,3,AI & ML,Data Science,Project-Based,4.0,0.88,0.81,0.8
+STU122,Dina Gamal,3,AI & ML,Data Science,Hands-On,11.5,0.89,0.75,3.3
+STU123,Tarek Fouad,4,Data Science,AI & ML,Project-Based,17.0,0.8,0.79,3.95
+STU124,Jana Ibrahim,3,Cybersecurity,AI & ML,Analytical,12.6,0.85,0.69,0.12
+STU125,Adam Hafez,4,Cybersecurity,Data Science,Theoretical,5.3,0.85,0.61,1.52
+STU126,Malak Nabil,4,Software Eng,Data Science,Hands-On,13.1,,0.69,3.37
+STU127,Karim Fathy,3,Data Science,AI & ML,Analytical,11.6,,,4.0
+STU128,Fares Kamel,3,Cybersecurity,AI & ML,Hands-On,7.1,1.0,0.59,0.1
+STU129,Fares Nabil,4,AI & ML,Cybersecurity,Hands-On,16.6,0.95,0.98,3.88
+STU130,Jana Adel,2,AI & ML,Software Eng,Hands-On,16.1,0.8,0.93,3.33
+STU131,Youssef Shaker,4,Data Science,Cybersecurity,Analytical,16.9,0.74,0.85,3.43
+STU132,Yasmin Saeed,4,Cybersecurity,Software Eng,Theoretical,15.7,,0.82,2.55
+STU133,Amina Hassan,3,AI & ML,,Hands-On,19.1,0.81,0.6,3.23
+STU134,Nadine Fouad,3,Software Eng,AI & ML,Hands-On,21.3,0.97,0.74,4.0
+STU135,Ahmed Ibrahim,4,Software Eng,Cybersecurity,Hands-On,8.8,0.89,0.69,2.45
+STU136,Salma Tawfik,3,Software Eng,,Hands-On,17.2,0.9,0.63,2.37
+STU137,Adam Adel,3,Data Science,Cybersecurity,Project-Based,12.5,0.83,1.0,3.93
+STU138,Adam Adel,4,AI & ML,Software Eng,Hands-On,14.4,0.82,0.73,
+STU139,Dina Tawfik,3,Data Science,Cybersecurity,,16.7,0.9,0.36,2.49
+STU140,Farah Reda,4,Data Science,AI & ML,Hands-On,17.2,0.97,0.65,3.57
+STU141,Karim Mansour,2,AI & ML,Software Eng,Analytical,20.2,0.96,,2.67
+STU142,Salma Nabil,3,Cybersecurity,Software Eng,Theoretical,4.0,0.88,0.97,2.44
+STU143,Jana Reda,4,Software Eng,Cybersecurity,Theoretical,7.0,0.71,0.83,2.98
+STU144,Hassan Zaki,4,Software Eng,AI & ML,Hands-On,4.9,0.78,0.82,2.59
+STU145,Rana Samir,4,Data Science,Cybersecurity,,8.2,0.81,0.61,1.28
+STU146,Jana Hassan,3,Software Eng,AI & ML,,11.1,0.89,0.6,
+STU147,Amina Hafez,3,Software Eng,Cybersecurity,Project-Based,15.1,0.83,0.93,3.92
+STU148,Nadine Fouad,3,Software Eng,Data Science,Project-Based,9.9,-0.15,0.63,2.69
+STU149,Nadine Saeed,3,Data Science,AI & ML,Analytical,6.0,0.98,0.77,3.0
+STU150,Jana Gamal,4,Data Science,Cybersecurity,,14.3,0.75,0.69,0.58
+STU151,Khaled Saeed,3,Software Eng,Cybersecurity,Theoretical,9.3,0.88,0.66,1.04
+STU152,Khaled Fouad,3,Cybersecurity,Data Science,,22.3,0.82,0.54,1.39
+STU153,Nadine El-Sayed,4,Software Eng,AI & ML,Project-Based,16.1,0.9,0.72,2.49
+STU154,Habiba Fathy,4,Data Science,Cybersecurity,Project-Based,13.9,0.8,0.74,3.04
+STU155,Dina Fathy,3,Cybersecurity,AI & ML,Hands-On,10.5,0.94,1.45,2.88
+STU156,Laila Tawfik,3,AI & ML,Software Eng,Analytical,14.2,0.83,0.53,1.35
+STU157,Farah Gamal,4,Software Eng,Data Science,Hands-On,13.0,0.87,0.65,2.57
+STU158,Ali Kamel,3,Cybersecurity,Software Eng,Project-Based,16.1,0.76,0.78,1.1
+STU159,Farah Ibrahim,3,AI & ML,Data Science,,6.6,0.87,0.67,1.24
+STU160,Nadine Nabil,2,AI & ML,Cybersecurity,Analytical,13.9,0.74,0.56,1.83
+STU161,Tarek Mahmoud,3,Cybersecurity,Data Science,Theoretical,14.0,0.79,0.94,2.99
+STU162,Hana Mahmoud,3,Data Science,AI & ML,Project-Based,8.9,0.59,,0.71
+STU163,Ali Shaker,3,Data Science,AI & ML,Analytical,8.8,0.66,,3.07
+STU164,Tarek Nabil,3,Software Eng,Data Science,Theoretical,26.1,0.8,,2.75
+STU165,Hana Fathy,4,Software Eng,Cybersecurity,,23.0,0.92,0.64,2.71
+STU166,Yassin Kamel,3,AI & ML,Software Eng,Analytical,19.2,0.95,0.57,
+STU167,Yassin Nabil,4,Cybersecurity,Data Science,Analytical,17.6,0.93,0.72,2.87
+STU168,Khaled Hassan,4,AI & ML,Cybersecurity,Theoretical,11.7,0.93,0.79,2.36
+STU169,Fares Mansour,2,AI & ML,Data Science,Theoretical,17.0,0.79,0.53,2.64
+STU170,Nadine Lotfy,3,Data Science,AI & ML,Analytical,12.3,0.85,0.53,1.84
+STU171,Amina Lotfy,3,AI & ML,Cybersecurity,Hands-On,13.4,0.95,0.89,2.35
+STU172,Omar Saeed,4,Data Science,AI & ML,Hands-On,17.2,0.82,0.46,1.25
+STU173,Dina Mahmoud,4,Cybersecurity,Data Science,Theoretical,13.0,0.82,0.79,1.04
+STU174,Nour Mansour,3,AI & ML,Software Eng,Analytical,14.7,0.86,0.67,1.81
+STU175,Yassin Adel,4,AI & ML,Cybersecurity,Theoretical,10.9,0.96,1.0,2.77
+STU176,Habiba Rashad,3,Software Eng,Data Science,Hands-On,14.4,0.67,0.7,1.39
+STU177,Khaled Saeed,4,AI & ML,Data Science,Hands-On,16.4,1.0,,3.57
+STU178,Fares Mansour,3,AI & ML,Software Eng,Analytical,27.6,0.87,0.62,3.23
+STU179,Habiba El-Sayed,4,AI & ML,Software Eng,Analytical,,0.88,0.7,2.61
+STU180,Hana Ibrahim,2,Software Eng,AI & ML,Project-Based,12.0,0.78,0.74,3.59
+STU181,Amina Gamal,3,AI & ML,Cybersecurity,Hands-On,14.7,0.81,1.45,0.91
+STU182,Yasmin Tawfik,3,Software Eng,Data Science,Theoretical,15.8,0.58,0.56,3.27
+STU183,Farah Mahmoud,4,Software Eng,Data Science,Project-Based,14.4,0.69,0.71,1.4
+STU184,Hassan Fathy,2,AI & ML,Cybersecurity,Analytical,19.2,0.84,0.94,2.37
+STU185,Farah Rashad,4,Software Eng,Data Science,Project-Based,18.1,,,4.0
+STU186,Yassin Tawfik,3,Software Eng,Data Science,Project-Based,12.6,0.89,0.65,
+STU187,Dina Adel,2,Software Eng,Data Science,Project-Based,7.7,0.79,0.59,1.68
+STU188,Habiba Tawfik,4,Software Eng,Cybersecurity,Project-Based,11.2,0.76,0.79,2.12
+STU189,Yassin Shaker,2,Data Science,Software Eng,Theoretical,9.6,0.84,0.36,1.47
+STU190,Youssef Saeed,3,AI & ML  ,Software Eng, project-based ,13.4,0.85,0.94,3.08
+STU191,Dina Hassan,3,AI & ML,Data Science,Analytical,4.1,0.91,0.73,2.84
+STU192,Ahmed Ibrahim,3,Data Science,AI & ML,Project-Based,15.0,0.76,0.76,3.43
+STU193,Mostafa El-Sayed,4,Cybersecurity,AI & ML,Project-Based,,0.89,1.45,2.66
+STU194,Yassin Zaki,4,AI & ML,Cybersecurity,Theoretical,18.8,0.89,0.88,3.42
+STU195,Mostafa Shaker,2,Data Science,AI & ML,Project-Based,6.8,,0.76,1.31
+STU196,Nadine Tawfik,3,Data Science,Cybersecurity,Analytical,16.6,0.82,0.45,2.46
+STU197,Nour Lotfy,4,Data Science,Software Eng,Analytical,24.1,0.82,0.83,3.84
+STU198,Maya Fathy,4,Software Eng,Data Science,Theoretical,13.0,0.97,0.47,2.64
+STU199,Hana Fouad,3,Software Eng,AI & ML,Project-Based,12.2,0.97,0.64,2.47
+STU200,Habiba Rashad,3,CYBERSECURITY  ,Data Science, analytical ,13.6,0.84,0.78,2.69
+STU201,Maya Saeed,2,AI & ML,Software Eng,Theoretical,13.8,0.75,0.7,3.03
+STU202,Hassan Rashad,4,Software Eng,Data Science,Hands-On,7.4,0.81,,1.89
+STU203,Ali Kamel,2,AI & ML,Software Eng,Project-Based,16.1,1.0,0.66,4.0
+STU204,Seif Rashad,4,AI & ML,Software Eng,Analytical,10.0,1.0,0.81,3.93
+STU205,Salma Samir,4,AI & ML,Cybersecurity,,10.6,0.81,0.47,2.06
+STU206,Nour Hafez,4,AI & ML,Data Science,Project-Based,15.3,0.65,0.92,3.96
+STU207,Maya Hassan,3,Cybersecurity,Data Science,Analytical,6.7,0.94,0.72,2.6
+STU208,Karim El-Sayed,2,AI & ML  ,Data Science, theoretical ,15.9,0.8,0.72,2.32
+STU209,Adam Gamal,4,Data Science,Software Eng,Hands-On,15.5,0.69,0.82,3.72
+STU210,Ahmed Mansour,4,SOFTWARE ENG  ,AI & ML, hands-on ,14.2,0.77,0.76,2.17
+STU211,Nour Kamel,3,Data Science,AI & ML,Project-Based,16.4,1.0,,3.65
+STU212,Malak Mansour,4,Software Eng,Cybersecurity,Project-Based,14.1,0.92,0.85,
+STU213,Khaled Hafez,3,  data science ,Cybersecurity, project-based ,17.4,0.81,0.95,4.85
+STU214,Rana Hassan,3,Cybersecurity,Software Eng,Project-Based,15.7,,0.44,3.15
+STU215,Laila Rashad,4,Data Science,AI & ML,Analytical,8.8,0.67,0.53,1.11
+STU216,Farah Reda,3,Cybersecurity,AI & ML,,19.6,0.93,0.87,1.8
+STU217,Ali Adel,4,Data Science,Cybersecurity,Theoretical,19.5,0.87,0.73,1.85
+STU218,Ziad Samir,4,AI & ML,Software Eng,Analytical,18.0,0.64,0.71,2.62
+STU219,Farah Mansour,4,Software Eng,,Project-Based,10.7,,0.75,2.92
+STU220,Youssef Adel,3,Software Eng,Data Science,Hands-On,7.8,-0.15,0.6,1.51
+STU221,Tarek Gamal,3,Data Science,Software Eng,Hands-On,16.4,0.89,0.92,3.51
+STU222,Rana Zaki,4,Cybersecurity,AI & ML,Hands-On,20.7,0.6,0.91,2.24
+STU223,Habiba Reda,4,Data Science,Cybersecurity,Theoretical,18.4,0.9,0.65,2.55
+STU224,Khaled Kamel,3,Software Eng,AI & ML,Analytical,11.9,0.82,0.87,1.91
+STU225,Seif Saeed,4,Data Science,Software Eng,Theoretical,9.6,0.88,0.79,2.22
+STU226,Nour Lotfy,4,Software Eng,AI & ML,Hands-On,14.1,0.81,,3.32
+STU227,Habiba Hafez,4,Software Eng,Cybersecurity,Theoretical,,0.84,0.72,2.34
+STU228,Omar Adel,3,Data Science,Software Eng,Analytical,12.0,0.8,0.62,3.22
+STU229,Ziad Rashad,3,AI & ML,Software Eng,Project-Based,15.2,0.71,0.81,2.39
+STU230,Yasmin Mansour,2,Cybersecurity,Data Science,Analytical,15.4,0.91,0.7,1.43
+STU231,Eyad Hafez,3,Data Science,AI & ML,Hands-On,13.7,0.72,0.81,3.82
+STU232,Eyad Nabil,3,AI & ML,Data Science,Hands-On,11.0,0.83,1.0,2.91
+STU233,Seif Shaker,4,Software Eng,Data Science,Analytical,16.1,0.8,,3.54
+STU234,Mostafa Gamal,3,AI & ML,Software Eng,Theoretical,8.3,0.95,1.0,3.12
+STU235,Mostafa Fouad,4,Cybersecurity,Data Science,Analytical,21.9,0.87,,3.82
+STU236,Eyad Hafez,4,Data Science,Cybersecurity,Analytical,14.0,0.67,0.95,3.22
+STU237,Dina Kamel,3,AI & ML,,Analytical,6.6,0.75,0.65,
+STU238,Fares Nabil,2,Cybersecurity,AI & ML,Project-Based,,0.84,0.51,1.39
+STU239,Yasmin Mahmoud,3,Software Eng,Data Science,Theoretical,11.3,0.86,0.61,3.67
+STU240,Maya Shaker,4,AI & ML,Data Science,Analytical,4.0,0.68,0.6,1.13
+STU241,Fares Fouad,4,AI & ML,Cybersecurity,Hands-On,17.4,0.88,,3.69
+STU242,Ali Adel,3,AI & ML,Data Science,Project-Based,13.9,0.99,0.52,2.64
+STU243,Eyad Lotfy,3,AI & ML,Cybersecurity,Project-Based,10.6,0.74,0.58,2.01
+STU244,Yasmin Gamal,4,AI & ML,Cybersecurity,Hands-On,13.8,0.84,0.98,1.51
+STU245,Khaled Fouad,3,Software Eng,Data Science,Hands-On,13.2,0.8,0.67,1.96
+STU246,Seif Hafez,3,AI & ML,Data Science,Hands-On,14.6,0.83,0.79,2.39
+STU247,Mariam Rashad,3,Data Science,AI & ML,Analytical,12.2,0.77,0.9,3.32
+STU248,Ahmed Shaker,4,AI & ML,Software Eng,,13.7,0.69,0.65,1.32
+STU249,Nadine Fathy,3,  software eng ,Cybersecurity, hands-on ,12.5,0.89,0.64,2.19
+STU250,Salma Mahmoud,3,AI & ML,Software Eng,Hands-On,13.2,0.92,0.68,3.33
+STU251,Salma Zaki,4,AI & ML,Software Eng,Hands-On,8.0,0.86,0.78,1.8
+STU252,Eyad Fouad,2,AI & ML,Software Eng,Theoretical,14.8,0.88,0.75,2.68
+STU253,Tarek Fouad,4,Cybersecurity,Software Eng,Analytical,16.5,0.89,0.68,3.94
+STU254,Yasmin Zaki,3,AI & ML,Software Eng,Analytical,19.7,0.89,0.78,3.26
+STU255,Farah Kamel,4,Data Science,Cybersecurity,Analytical,4.4,1.0,0.78,3.83
+STU256,Ziad El-Sayed,4,AI & ML  ,Software Eng, analytical ,13.6,1.0,0.69,3.37
+STU257,Jana Fouad,4,  cybersecurity ,AI & ML, analytical ,11.5,0.69,0.92,2.8
+STU258,Eyad Adel,3,Software Eng,Cybersecurity,Hands-On,13.9,0.84,,3.42
+STU259,Hana Shaker,4,Software Eng,AI & ML,Hands-On,7.5,0.97,0.81,1.26
+STU260,Hana Zaki,4,Data Science,Software Eng,Hands-On,13.1,0.8,0.71,1.88
+STU261,Nour Fouad,3,AI & ML,Software Eng,Analytical,9.3,0.97,0.81,1.96
+STU262,Malak Zaki,4,Software Eng,Cybersecurity,Hands-On,17.1,0.78,1.0,3.58
+STU263,Nour Rashad,2,AI & ML,Cybersecurity,,15.9,0.76,0.92,2.84
+STU264,Rana Saeed,3,AI & ML,Software Eng,Hands-On,14.8,0.75,0.76,2.23
+STU265,Jana Hafez,3,Software Eng,AI & ML,Analytical,9.6,0.96,0.7,1.23
+STU266,Youssef El-Sayed,4,Data Science,AI & ML,Analytical,9.8,0.9,,2.1
+STU267,Dina Samir,2,AI & ML,Cybersecurity,Analytical,8.7,0.8,0.65,2.63
+STU268,Laila Nabil,3,Cybersecurity,Software Eng,Hands-On,14.5,0.88,0.64,3.18
+STU269,Fares Fathy,2,Cybersecurity,AI & ML,Hands-On,14.6,0.81,0.79,2.57
+STU270,Adam Zaki,3,AI & ML,Software Eng,Analytical,8.7,0.6,0.98,1.92
+STU271,Ahmed Fouad,3,AI & ML,Data Science,Analytical,11.9,0.81,0.79,2.73
+STU272,Mariam Hassan,3,Data Science,Cybersecurity,Analytical,12.8,0.89,0.71,3.3
+STU273,Youssef Fouad,2,AI & ML,Data Science,Hands-On,15.7,0.81,0.83,4.0
+STU274,Karim Shaker,3,Software Eng,Cybersecurity,Project-Based,10.3,0.56,0.63,2.51
+STU275,Fares Fathy,4,AI & ML,Data Science,Hands-On,10.8,0.78,0.62,1.94
+STU276,Youssef Adel,2,Software Eng,Data Science,Theoretical,11.4,0.88,0.88,3.47
+STU277,Mariam Fathy,3,  ai & ml ,Data Science, hands-on ,11.4,0.95,0.78,2.08
+STU278,Malak Adel,3,Software Eng,Data Science,Project-Based,16.7,0.59,1.0,3.03
+STU279,Hassan Reda,4,Data Science,Cybersecurity,Analytical,19.2,0.83,0.66,1.52
+STU280,Amina Fouad,3,SOFTWARE ENG  ,AI & ML, theoretical ,18.1,0.82,0.72,3.83
+STU281,Salma Mansour,4,Cybersecurity,Software Eng,Theoretical,9.3,0.91,0.73,0.95
+STU282,Tarek Hafez,3,AI & ML,Software Eng,Project-Based,22.8,1.0,0.44,1.88
+STU283,Omar Gamal,4,Data Science,AI & ML,Project-Based,18.2,0.89,0.9,3.65
+STU284,Adam Gamal,3,AI & ML,Data Science,Hands-On,15.8,0.76,0.74,3.03
+STU285,Amina Fouad,3,Cybersecurity,AI & ML,Analytical,12.7,0.99,0.86,2.72
+STU286,Eyad Fathy,3,Data Science,,Project-Based,6.6,0.64,0.65,1.51
+STU287,Amina Saeed,3,Software Eng,Cybersecurity,Hands-On,12.7,0.66,0.78,1.97
+STU288,Khaled Samir,3,Data Science,Software Eng,Hands-On,21.4,0.9,,3.36
+STU289,Khaled Mahmoud,4,Data Science,Cybersecurity,Theoretical,13.4,0.8,0.92,2.02
+STU290,Jana Reda,2,Data Science,Software Eng,Hands-On,13.5,0.83,0.7,2.99
+STU291,Yasmin Zaki,4,AI & ML,Data Science,Project-Based,14.0,0.91,0.85,2.35
+STU292,Mostafa Zaki,3,AI & ML  ,Cybersecurity, project-based ,13.6,0.69,0.8,1.65
+STU293,Omar Gamal,4,AI & ML,Cybersecurity,,15.2,0.93,0.7,3.5
+STU294,Salma Nabil,4,AI & ML,Cybersecurity,Analytical,12.4,0.97,0.49,1.89
+STU295,Omar Hafez,2,Data Science,Cybersecurity,,10.7,0.86,0.76,1.24
+STU296,Maya Shaker,3,Data Science,Cybersecurity,Analytical,15.9,0.83,0.51,3.02
+STU297,Yasmin Lotfy,4,Cybersecurity,AI & ML,Hands-On,15.4,0.93,0.92,1.74
+STU298,Nadine Saeed,2,AI & ML,Cybersecurity,Analytical,,,0.79,2.28
+STU299,Mostafa Rashad,3,AI & ML,Data Science,Analytical,18.0,0.82,0.89,-0.5
+STU300,Hassan Shaker,2,Software Eng,Cybersecurity,Hands-On,10.5,0.89,0.56,3.6
+STU301,Youssef Mahmoud,4,AI & ML,Data Science,Analytical,13.3,,0.71,2.67
+STU302,Yassin Nabil,2,AI & ML,Data Science,Project-Based,5.1,0.73,0.66,1.33
+STU303,Khaled Mansour,2,Data Science,Software Eng,Analytical,12.8,0.93,0.7,3.03
+STU304,Khaled Samir,3,Software Eng,,Hands-On,13.7,0.89,0.75,3.8
+STU305,Seif Tawfik,2,AI & ML,Data Science,Hands-On,16.2,0.74,0.79,3.08
+STU306,Youssef Nabil,4,Cybersecurity,Data Science,Analytical,17.3,0.78,0.61,1.91
+STU307,Jana Tawfik,4,Software Eng,AI & ML,Hands-On,6.4,0.64,0.72,1.56
+STU308,Khaled Reda,4,AI & ML,Software Eng,Hands-On,8.3,0.95,0.91,2.2
+STU309,Nadine Mansour,3,Software Eng,AI & ML,Hands-On,19.4,0.93,0.79,3.78
+STU310,Amina Kamel,2,AI & ML,Cybersecurity,Theoretical,20.4,,0.8,1.57
+STU311,Mostafa Nabil,3,Data Science,Cybersecurity,Hands-On,9.5,0.93,0.77,3.52
+STU312,Nadine Shaker,4,AI & ML,Software Eng,Analytical,17.5,0.98,0.75,2.73
+STU313,Jana Lotfy,3,Software Eng,Cybersecurity,Hands-On,21.7,0.8,0.62,3.96
+STU314,Salma Mahmoud,4,Cybersecurity,Software Eng,Project-Based,15.4,0.8,0.74,3.58
+STU315,Eyad Adel,3,Data Science,AI & ML,Analytical,85.0,0.76,1.0,2.55
+STU316,Maya Mahmoud,4,AI & ML,Cybersecurity,Analytical,16.7,0.96,0.89,1.19
+STU317,Ahmed Hassan,3,Software Eng,AI & ML,Project-Based,15.0,0.87,0.92,2.79
+STU318,Karim Shaker,4,Data Science,Cybersecurity,Project-Based,24.1,0.94,0.82,3.93
+STU319,Ahmed Adel,4,Data Science,Cybersecurity,Project-Based,19.6,0.58,1.0,2.33
+STU320,Farah Shaker,3,Data Science,Cybersecurity,Hands-On,17.5,0.88,0.83,2.82
+STU321,Hana Nabil,3,Data Science,Cybersecurity,Analytical,,0.77,1.0,2.45
+STU322,Mostafa Mahmoud,3,Software Eng,AI & ML,Project-Based,13.7,0.78,0.71,3.38
+STU323,Jana Samir,3,  data science ,Software Eng, project-based ,15.9,0.95,0.53,3.92
+STU324,Omar Shaker,3,Software Eng,Cybersecurity,Theoretical,19.6,0.68,0.86,3.18
+STU325,Hana Shaker,3,Software Eng,Cybersecurity,Project-Based,15.2,0.82,0.88,3.97
+STU326,Mostafa Mansour,2,Data Science,Software Eng,Theoretical,,0.8,,2.6
+STU327,Karim Mahmoud,4,AI & ML,Data Science,Hands-On,18.6,1.38,0.77,2.39
+STU328,Salma Tawfik,3,AI & ML,Data Science,Theoretical,18.8,1.0,0.86,3.64
+STU329,Rana Fouad,4,Software Eng,Cybersecurity,Project-Based,20.1,0.96,0.54,3.12
+STU330,Nadine Fathy,2,AI & ML,Data Science,Theoretical,8.8,0.83,0.94,3.06
+STU331,Jana Adel,4,AI & ML,Data Science,Theoretical,12.0,0.75,1.45,3.82
+STU332,Ziad Reda,3,AI & ML,Software Eng,Theoretical,,0.81,0.66,0.2
+STU333,Karim Reda,3,  ai & ml ,Cybersecurity, project-based ,5.8,0.97,1.0,1.75
+STU334,Omar Mansour,4,Data Science,Cybersecurity,Hands-On,8.9,0.91,0.97,
+STU335,Hassan Samir,3,Software Eng,Data Science,Project-Based,16.8,0.91,0.77,2.23
+STU336,Salma Mahmoud,4,AI & ML,Cybersecurity,Analytical,23.2,0.85,0.82,3.63
+STU337,Amina Fouad,3,Cybersecurity,Software Eng,Hands-On,17.6,0.9,0.94,2.43
+STU338,Laila El-Sayed,4,Cybersecurity,Data Science,Theoretical,20.7,0.75,0.47,2.67
+STU339,Jana Tawfik,4,  data science ,Software Eng, analytical ,11.0,0.81,0.84,2.91
+STU340,Eyad Shaker,3,Data Science,Cybersecurity,Analytical,19.0,0.75,,-0.5
+STU341,Eyad Saeed,3,AI & ML,Cybersecurity,Analytical,18.3,0.85,0.7,3.16
+STU342,Jana Lotfy,4,AI & ML,,Hands-On,12.4,0.93,0.66,0.92
+STU343,Ahmed Rashad,3,Data Science,AI & ML,Hands-On,9.4,0.86,0.81,2.91
+STU344,Eyad Hassan,2,Data Science,,Hands-On,12.2,0.64,0.72,3.9
+STU345,Dina Rashad,4,Data Science,Software Eng,Analytical,18.9,1.0,,
+STU346,Khaled Adel,3,Cybersecurity,Data Science,Analytical,21.5,0.99,1.45,2.52
+STU347,Yasmin El-Sayed,2,Cybersecurity,Software Eng,Analytical,22.8,0.79,0.89,2.18
+STU348,Mostafa Mansour,3,Data Science,Cybersecurity,Hands-On,18.3,0.97,0.85,3.21
+STU349,Yassin Fathy,3,Software Eng,,Project-Based,11.2,0.85,0.63,3.14
+STU350,Ahmed Gamal,4,Cybersecurity,Software Eng,,11.8,0.87,0.57,2.15
+STU351,Ziad Adel,4,AI & ML,Software Eng,Hands-On,7.1,0.67,0.8,0.72
+STU352,Farah Reda,3,Cybersecurity,AI & ML,Hands-On,8.6,0.87,0.84,
+STU353,Nour Lotfy,3,AI & ML,Cybersecurity,Theoretical,21.0,0.82,1.0,3.15
+STU354,Seif Tawfik,4,Data Science,Cybersecurity,Project-Based,5.6,0.8,0.69,1.59
+STU355,Amina Samir,4,  cybersecurity ,Data Science, project-based ,17.8,0.94,0.72,3.7
+STU356,Ali Saeed,4,AI & ML,,Analytical,14.7,0.86,0.75,3.97
+STU357,Mariam Fouad,3,Cybersecurity,Data Science,Analytical,11.2,0.78,0.53,1.76
+STU358,Nour Kamel,4,Software Eng,Cybersecurity,Project-Based,11.0,0.83,0.65,2.7
+STU359,Mostafa Lotfy,4,AI & ML,Cybersecurity,Hands-On,9.3,0.87,0.86,1.31
+STU360,Mariam Fathy,4,AI & ML,Software Eng,Project-Based,7.7,0.93,0.43,1.41
+STU361,Laila El-Sayed,4,Software Eng,AI & ML,Project-Based,5.2,0.77,0.67,2.3
+STU362,Nadine Mahmoud,4,Software Eng,AI & ML,Hands-On,16.3,0.87,0.72,2.84
+STU363,Khaled Zaki,4,AI & ML,Cybersecurity,Hands-On,,0.82,0.72,2.71
+STU364,Hana Hafez,3,Software Eng,AI & ML,,14.5,0.91,0.69,3.64
+STU365,Khaled Nabil,3,Data Science,Software Eng,Hands-On,7.8,1.0,0.89,3.8
+STU366,Ahmed Fouad,4,Software Eng,AI & ML,,16.5,0.89,0.85,4.0
+STU367,Tarek Adel,4,AI & ML,Cybersecurity,Hands-On,12.6,0.7,0.67,3.05
+STU368,Adam Fouad,4,Software Eng,Data Science,Project-Based,23.6,0.91,0.74,3.54
+STU369,Ahmed Samir,3,AI & ML,Data Science,Analytical,14.6,0.84,,2.77
+STU370,Adam Tawfik,4,Data Science,Cybersecurity,Project-Based,20.8,0.87,0.77,3.69
+STU371,Hana Rashad,3,AI & ML,Software Eng,Hands-On,15.5,1.0,0.66,1.88
+STU372,Jana Fathy,4,Software Eng,Cybersecurity,Project-Based,16.0,0.74,0.91,1.51
+STU373,Rana Tawfik,2,  ai & ml ,Data Science, analytical ,15.9,0.85,0.85,2.2
+STU374,Mostafa Gamal,4,Software Eng,AI & ML,Project-Based,9.7,1.38,,3.87
+STU375,Hassan Hassan,3,Data Science,Software Eng,Hands-On,19.5,0.86,0.94,3.88
+STU376,Seif El-Sayed,3,CYBERSECURITY  ,, hands-on ,20.5,0.73,0.49,2.14
+STU377,Laila Mansour,4,Software Eng,AI & ML,Project-Based,16.5,,1.0,3.95
+STU378,Fares Hassan,2,Cybersecurity,AI & ML,Hands-On,15.4,0.79,0.67,1.58
+STU379,Yassin Reda,4,AI & ML,Software Eng,Analytical,15.5,0.62,0.54,3.89
+STU380,Rana Fathy,3,Cybersecurity,AI & ML,Analytical,,0.71,0.71,2.92
+STU381,Mostafa Rashad,4,Software Eng,Cybersecurity,Project-Based,14.4,0.8,0.66,3.34
+STU382,Ali Nabil,3,AI & ML,Data Science,Hands-On,12.0,0.93,,2.81
+STU383,Farah Nabil,3,AI & ML,Data Science,Analytical,16.4,0.76,0.6,3.67
+STU384,Yassin Gamal,4,Cybersecurity,Data Science,Theoretical,13.6,0.81,0.69,2.21
+STU385,Laila Adel,3,AI & ML,Software Eng,Project-Based,13.2,0.83,0.6,2.02
+STU386,Mariam Reda,4,Cybersecurity,AI & ML,Project-Based,15.8,0.81,0.75,1.6
+STU387,Fares Lotfy,3,Data Science,Software Eng,Analytical,17.7,0.88,0.52,2.16
+STU388,Ahmed Lotfy,4,Cybersecurity,Data Science,Analytical,15.8,0.84,0.45,3.41
+STU389,Ahmed Fouad,4,Data Science,Cybersecurity,Analytical,14.9,0.85,0.9,
+STU390,Jana Gamal,4,Data Science,AI & ML,Hands-On,12.2,0.79,0.92,2.98
+STU391,Amina Hafez,3,AI & ML,Cybersecurity,Project-Based,17.6,0.93,0.81,3.58
+STU392,Malak Rashad,4,Data Science,Cybersecurity,Analytical,18.3,0.93,0.62,3.39
+STU393,Fares Fathy,3,Cybersecurity,AI & ML,Project-Based,8.7,0.66,0.8,3.4
+STU394,Fares Shaker,4,Cybersecurity,,Hands-On,14.9,1.0,0.65,3.4
+STU395,Ahmed Tawfik,3,AI & ML,Cybersecurity,Analytical,13.4,0.64,0.54,1.45
+STU396,Malak Samir,4,AI & ML,Software Eng,Project-Based,15.4,0.86,0.79,1.74
+STU397,Salma Saeed,3,Data Science,Cybersecurity,Hands-On,22.5,0.78,0.94,2.37
+STU398,Seif Hafez,3,AI & ML,Cybersecurity,Analytical,13.1,0.83,,2.66
+STU399,Seif Mahmoud,3,AI & ML,Cybersecurity,Hands-On,-4.5,,0.77,0.38
+STU400,Rana Ibrahim,4,Cybersecurity,Software Eng,Hands-On,10.6,0.71,0.58,2.67
+STU401,Farah Gamal,3,AI & ML,Cybersecurity,Analytical,8.9,,0.77,2.08
+STU402,Ali Mahmoud,3,Cybersecurity,AI & ML,Theoretical,10.7,0.73,0.65,2.67
+STU403,Nour Tawfik,4,Software Eng,AI & ML,Project-Based,13.7,0.81,0.81,3.56
+STU404,Hassan Lotfy,3,AI & ML,Cybersecurity,Analytical,15.4,0.85,0.72,0.46
+STU405,Adam Lotfy,3,Data Science,Software Eng,Analytical,15.6,0.82,0.58,2.09
+STU406,Yasmin Nabil,3,Data Science,AI & ML,Project-Based,17.6,,0.65,2.49
+STU407,Mostafa Shaker,3,Cybersecurity,Data Science,Analytical,16.3,0.83,0.66,3.58
+STU408,Nadine Fouad,3,AI & ML,Software Eng,Analytical,10.6,0.63,1.0,1.99
+STU409,Tarek Ibrahim,3,Data Science,AI & ML,Hands-On,16.9,0.84,0.5,3.36
+STU410,Ahmed Zaki,4,Software Eng,Cybersecurity,Project-Based,21.4,0.7,0.77,3.67
+STU411,Ahmed Shaker,4,AI & ML,Data Science,Hands-On,14.3,0.99,0.74,3.85
+STU412,Jana Zaki,3,Software Eng,Data Science,Analytical,11.1,0.97,0.64,3.78
+STU413,Rana Zaki,4,Cybersecurity,Data Science,Theoretical,21.2,0.85,0.63,3.64
+STU414,Salma Rashad,2,Cybersecurity,AI & ML,Analytical,16.9,0.79,0.7,2.03
+STU415,Ali El-Sayed,3,Cybersecurity,Software Eng,Analytical,17.3,0.89,0.86,0.94
+STU416,Mariam Nabil,3,Data Science,,Hands-On,12.4,0.73,1.0,3.41
+STU417,Omar Rashad,4,Data Science,Cybersecurity,Project-Based,9.1,,0.51,0.51
+STU418,Hassan Fathy,4,Data Science,AI & ML,Analytical,24.3,0.79,0.57,2.57
+STU419,Adam Hafez,3,Cybersecurity,Software Eng,Analytical,17.1,-0.15,0.85,0.38
+STU420,Malak Mansour,3,AI & ML,Cybersecurity,Hands-On,8.6,0.87,0.9,3.05
+STU421,Youssef Gamal,4,AI & ML,Data Science,Hands-On,18.6,0.74,0.73,2.77
+STU422,Yassin Reda,3,Data Science,AI & ML,Analytical,13.7,0.98,0.78,3.07
+STU423,Eyad Mahmoud,4,AI & ML,Data Science,Project-Based,18.9,0.75,0.5,2.92
+STU424,Maya Mansour,4,AI & ML,Data Science,Hands-On,7.0,0.78,0.49,3.19
+STU425,Ahmed Zaki,4,Data Science,AI & ML,Hands-On,14.5,1.0,0.86,3.13
+STU426,Seif Mahmoud,3,AI & ML,Data Science,Hands-On,9.7,0.97,0.82,2.92
+STU427,Salma Tawfik,3,Software Eng,Data Science,Project-Based,9.5,0.95,0.87,2.18
+STU428,Nadine Fouad,3,Cybersecurity,Data Science,Theoretical,5.4,0.96,1.45,1.54
+STU429,Nadine Tawfik,3,Cybersecurity,AI & ML,Hands-On,,0.88,,2.44
+STU430,Omar Mahmoud,4,Cybersecurity,AI & ML,Theoretical,16.4,0.81,0.72,3.49
+STU431,Seif Samir,2,Software Eng,AI & ML,Theoretical,22.4,0.92,0.74,4.0
+STU432,Ziad Adel,3,Data Science,Cybersecurity,,23.7,0.91,0.57,3.92
+STU433,Eyad Fouad,3,AI & ML,Cybersecurity,Theoretical,14.6,0.96,0.53,3.17
+STU434,Yassin Adel,3,AI & ML,Software Eng,Hands-On,9.1,1.38,0.82,3.0
+STU435,Maya Zaki,4,  ai & ml ,Cybersecurity, hands-on ,16.9,0.63,0.94,2.52
+STU436,Fares Fathy,3,Cybersecurity,Data Science,Hands-On,16.4,0.74,0.7,2.03
+STU437,Malak Samir,3,Data Science,Software Eng,Hands-On,17.0,0.87,0.4,3.28
+STU438,Ali Nabil,4,Data Science,AI & ML,Project-Based,16.5,0.86,0.96,2.85
+STU439,Yasmin Tawfik,3,Cybersecurity,Data Science,Analytical,9.3,0.74,0.55,2.37
+STU440,Jana Reda,3,Data Science,Software Eng,Hands-On,5.2,0.86,0.77,2.55
+STU441,Salma Samir,3,Data Science,Cybersecurity,Analytical,10.3,0.8,,3.21
+STU442,Laila Nabil,3,Software Eng,AI & ML,Hands-On,6.2,0.79,0.54,1.23
+STU443,Dina Rashad,4,Cybersecurity,AI & ML,Hands-On,-4.5,0.89,0.62,2.79
+STU444,Karim Ibrahim,3,Software Eng,AI & ML,Project-Based,,0.81,0.7,3.97
+STU445,Omar Mahmoud,2,Software Eng,AI & ML,Hands-On,18.4,0.71,0.62,3.5
+STU446,Mostafa Adel,4,Data Science,AI & ML,Hands-On,10.4,0.74,0.74,1.14
+STU447,Malak Ibrahim,3,AI & ML,Data Science,Analytical,13.3,0.79,0.91,4.85
+STU448,Karim Tawfik,3,Data Science,Software Eng,Hands-On,10.7,0.84,0.77,1.84
+STU449,Karim Tawfik,3,Data Science,Cybersecurity,Analytical,9.1,0.84,0.7,-0.5
+STU450,Adam Tawfik,4,AI & ML  ,Cybersecurity, hands-on ,17.9,0.83,,1.38
+STU451,Khaled Lotfy,4,Data Science,AI & ML,Analytical,14.2,0.71,0.82,2.14
+STU452,Laila Tawfik,4,Cybersecurity,,,6.6,0.76,0.58,0.4
+STU453,Ali Shaker,4,AI & ML,,Analytical,16.1,0.79,0.64,3.57
+STU454,Karim Kamel,3,Cybersecurity,Data Science,Analytical,18.8,0.95,0.72,3.2
+STU455,Jana Fouad,4,Software Eng,Data Science,Project-Based,10.3,0.88,0.8,3.89
+STU456,Eyad Fouad,3,Software Eng,Cybersecurity,Hands-On,16.3,0.86,0.82,4.0
+STU457,Omar El-Sayed,4,Software Eng,Cybersecurity,Project-Based,85.0,,0.69,3.62
+STU458,Jana Shaker,3,Cybersecurity,Data Science,Hands-On,85.0,0.82,0.67,1.78
+STU459,Nour Zaki,4,Data Science,Software Eng,Analytical,12.3,0.96,0.75,0.35
+STU460,Fares Hassan,3,Cybersecurity,AI & ML,Hands-On,13.8,0.67,0.69,1.41
+STU461,Hana Kamel,3,Data Science,Software Eng,Analytical,15.0,0.91,0.83,1.38
+STU462,Yasmin Kamel,4,SOFTWARE ENG  ,Data Science, hands-on ,,0.95,0.8,3.82
+STU463,Jana Reda,3,Software Eng,Cybersecurity,Project-Based,9.3,0.7,0.75,3.31
+STU464,Malak Samir,3,Cybersecurity,Software Eng,Theoretical,11.6,0.66,0.77,1.88
+STU465,Omar El-Sayed,4,  ai & ml ,Cybersecurity, theoretical ,15.8,0.83,0.53,1.34
+STU466,Tarek Ibrahim,4,AI & ML,Software Eng,Analytical,,0.68,0.68,
+STU467,Habiba Mansour,4,Cybersecurity,AI & ML,Project-Based,11.0,0.81,1.0,
+STU468,Ali Mahmoud,3,Data Science,Software Eng,Analytical,17.2,0.87,0.72,2.07
+STU469,Tarek Kamel,4,AI & ML,Cybersecurity,Analytical,19.7,0.68,,3.94
+STU470,Yassin Kamel,3,Data Science,AI & ML,Analytical,17.6,0.77,0.91,
+STU471,Karim Reda,3,AI & ML,Software Eng,Analytical,15.9,0.96,0.7,4.0
+STU472,Ziad Hassan,3,CYBERSECURITY  ,Data Science, theoretical ,12.6,1.0,0.7,3.41
+STU473,Adam Rashad,3,Software Eng,Cybersecurity,Hands-On,9.3,0.93,0.81,3.75
+STU474,Yasmin Fouad,3,Software Eng,Data Science,Hands-On,16.6,0.88,0.87,2.63
+STU475,Salma Kamel,4,  data science ,Cybersecurity, hands-on ,15.9,0.96,0.61,3.94
+STU476,Laila Fouad,3,DATA SCIENCE  ,Cybersecurity, hands-on ,7.5,0.77,0.77,3.81
+STU477,Adam Hafez,3,Cybersecurity,AI & ML,Theoretical,10.7,0.71,0.61,0.83
+STU478,Hassan Reda,3,Cybersecurity,AI & ML,Theoretical,,0.84,0.55,-0.5
+STU479,Rana Hassan,4,  data science ,Software Eng, hands-on ,17.5,0.98,0.9,3.47
+STU480,Rana Mahmoud,3,Software Eng,Data Science,Hands-On,16.5,0.81,0.95,4.0
+STU481,Tarek Rashad,4,Data Science,Cybersecurity,Analytical,15.3,0.66,1.0,
+STU482,Karim Kamel,3,Software Eng,Data Science,Project-Based,10.8,0.83,0.7,2.88
+STU483,Seif Samir,3,AI & ML,Cybersecurity,Project-Based,,0.92,0.96,2.38
+STU484,Malak Kamel,4,Data Science,Software Eng,Analytical,19.6,0.82,0.91,3.18
+STU485,Amina Kamel,3,AI & ML,Cybersecurity,Hands-On,7.5,0.89,0.61,2.06
+STU486,Hassan Ibrahim,2,Software Eng,Data Science,Project-Based,11.2,0.88,0.79,2.86
+STU487,Mariam Ibrahim,3,AI & ML,Software Eng,,21.4,0.86,0.62,3.16
+STU488,Habiba Reda,4,AI & ML,Software Eng,Theoretical,13.7,0.96,0.74,2.58
+STU489,Farah Kamel,3,Cybersecurity,Data Science,Theoretical,14.7,0.77,0.54,1.43
+STU490,Amina Fathy,2,Data Science,AI & ML,Hands-On,13.9,0.85,0.79,2.43
+STU491,Malak El-Sayed,3,Software Eng,AI & ML,Project-Based,14.3,-0.15,0.68,3.97
+STU492,Fares Fouad,3,Data Science,Software Eng,Analytical,16.8,0.84,1.0,2.44
+STU493,Eyad Zaki,4,AI & ML,Data Science,Analytical,5.7,0.81,0.73,1.95
+STU494,Maya Mahmoud,4,SOFTWARE ENG  ,Data Science, hands-on ,16.5,0.69,0.64,2.5
+STU495,Ziad Kamel,4,Software Eng,AI & ML,Project-Based,,0.71,0.87,1.67
+STU496,Mostafa Tawfik,3,Cybersecurity,Data Science,Project-Based,13.9,1.0,0.95,3.51
+STU497,Adam Hafez,4,Software Eng,Cybersecurity,Hands-On,13.9,0.96,0.65,2.09
+STU498,Amina Shaker,3,AI & ML,Cybersecurity,Project-Based,,0.94,0.62,2.95
+STU499,Ziad Mansour,3,Cybersecurity,Software Eng,Hands-On,18.5,0.97,0.75,3.03
+STU500,Maya Samir,3,AI & ML,Software Eng,,14.9,0.7,0.83,1.15
+STU501,Khaled Gamal,3,Cybersecurity,Data Science,Hands-On,14.9,0.63,0.56,1.97
+STU502,Yassin Hassan,4,Data Science,Software Eng,Project-Based,8.0,0.96,0.82,2.16
+STU503,Hana Ibrahim,3,Data Science,Software Eng,Analytical,5.1,0.89,0.54,1.86
+STU504,Nadine Gamal,4,AI & ML  ,Cybersecurity, hands-on ,4.0,0.87,0.89,2.96
+STU505,Karim Adel,4,AI & ML,Cybersecurity,Analytical,9.7,1.0,0.95,1.57
+STU506,Nadine Reda,3,AI & ML,Cybersecurity,Hands-On,8.4,1.38,0.77,1.31
+STU507,Ahmed Samir,2,Cybersecurity,AI & ML,Hands-On,18.5,0.62,0.83,
+STU508,Nour Samir,4,Cybersecurity,Software Eng,Project-Based,15.0,0.88,0.82,1.92
+STU509,Rana Kamel,3,Data Science,AI & ML,Theoretical,14.3,,0.63,2.0
+STU510,Tarek Gamal,4,Software Eng,Data Science,Hands-On,21.2,0.76,0.79,2.82
+STU511,Omar Reda,4,Cybersecurity,Data Science,Analytical,15.4,0.75,1.0,2.05
+STU512,Rana Samir,3,Cybersecurity,Software Eng,Project-Based,18.8,0.87,0.57,2.55
+STU513,Mostafa Nabil,3,Data Science,Cybersecurity,Hands-On,23.7,0.86,0.73,3.28
+STU514,Yassin Tawfik,4,Data Science,Software Eng,Analytical,85.0,,0.58,1.79
+STU515,Karim Fouad,4,Software Eng,Cybersecurity,Project-Based,11.5,0.87,0.61,3.54
+STU516,Nadine Fathy,3,Data Science,AI & ML,Analytical,,,0.38,2.49
+STU517,Habiba Adel,2,Data Science,Cybersecurity,,7.2,0.83,0.56,2.33
+STU518,Yassin Kamel,2,Software Eng,Data Science,Hands-On,11.0,0.76,0.82,3.96
+STU519,Mostafa Saeed,4,Software Eng,Data Science,Hands-On,15.3,0.99,0.69,4.0
+STU520,Nour Hafez,2,Software Eng,Data Science,Hands-On,10.8,1.0,0.78,4.0
+STU521,Laila Gamal,3,  data science ,Software Eng, hands-on ,,0.68,0.7,1.28
+STU522,Dina Hafez,2,Data Science,Software Eng,Analytical,12.3,0.69,0.96,3.57
+STU523,Habiba Gamal,4,Software Eng,Cybersecurity,Analytical,9.5,0.77,0.67,1.76
+STU524,Nour Saeed,3,AI & ML,Data Science,Hands-On,,0.85,0.66,2.51
+STU525,Adam Lotfy,4,AI & ML,Data Science,Analytical,10.8,0.79,0.89,1.96
+STU526,Dina Hafez,4,Data Science,Software Eng,Project-Based,14.6,0.83,0.81,1.45
+STU527,Youssef Rashad,3,AI & ML,Data Science,Analytical,20.8,0.87,0.88,2.56
+STU528,Adam Adel,3,Data Science,AI & ML,Analytical,11.4,0.65,0.85,1.43
+STU529,Mostafa Mansour,3,Data Science,AI & ML,Hands-On,19.9,0.82,0.7,3.97
+STU530,Yassin Mansour,2,Data Science,Cybersecurity,Hands-On,10.0,1.38,0.74,1.8
+STU531,Dina Rashad,3,AI & ML,,Hands-On,19.2,0.85,,2.48
+STU532,Eyad Hafez,3,Cybersecurity,AI & ML,Hands-On,12.8,0.93,0.5,2.74
+STU533,Habiba Kamel,3,Data Science,Cybersecurity,Analytical,11.0,0.97,0.87,3.35
+STU534,Youssef Mahmoud,3,Data Science,Cybersecurity,Analytical,14.0,0.71,0.81,2.95
+STU535,Adam Shaker,4,Data Science,AI & ML,Project-Based,13.5,0.89,0.63,3.93
+STU536,Hassan El-Sayed,4,Software Eng,Data Science,Project-Based,12.5,0.99,0.66,3.6
+STU537,Ziad Kamel,4,  data science ,Cybersecurity, hands-on ,15.3,0.76,0.46,1.56
+STU538,Karim Nabil,4,AI & ML,Data Science,Analytical,7.2,0.9,0.98,1.85
+STU539,Yasmin Rashad,4,Software Eng,Data Science,Analytical,14.9,0.79,0.8,3.41
+STU540,Laila Shaker,4,Software Eng,AI & ML,Analytical,16.4,0.83,0.73,2.31
+STU541,Eyad Fouad,4,AI & ML,Data Science,Project-Based,19.3,0.86,0.82,3.98
+STU542,Ziad Nabil,4,Data Science,,Project-Based,12.0,0.71,,0.65
+STU543,Mostafa Shaker,3,  data science ,Cybersecurity, project-based ,7.9,0.88,0.54,0.39
+STU544,Ahmed Kamel,3,DATA SCIENCE  ,AI & ML, project-based ,14.9,0.79,0.53,3.23
+STU545,Habiba Ibrahim,3,Data Science,Software Eng,Analytical,11.7,0.84,0.69,2.52
+STU546,Adam Samir,3,Data Science,Cybersecurity,,-4.5,,0.68,2.35
+STU547,Hassan Mahmoud,4,Cybersecurity,AI & ML,Hands-On,10.5,0.71,0.51,2.67
+STU548,Hana Kamel,3,AI & ML,Cybersecurity,Theoretical,8.3,0.92,0.67,3.88
+STU549,Ahmed Kamel,3,Software Eng,AI & ML,Hands-On,,0.7,0.86,3.55
+STU550,Laila Rashad,3,Cybersecurity,Data Science,Hands-On,17.3,0.84,0.56,1.71
+STU551,Hana Lotfy,3,Software Eng,AI & ML,Hands-On,6.1,0.87,0.73,3.94
+STU552,Omar Gamal,4,Software Eng,Data Science,Hands-On,10.9,0.84,0.83,2.28
+STU553,Farah Saeed,4,Cybersecurity,AI & ML,Analytical,17.2,0.95,0.69,2.58
+STU554,Youssef Tawfik,4,Data Science,Software Eng,Analytical,7.6,0.86,0.8,1.82
+STU555,Eyad Zaki,3,Software Eng,,Project-Based,17.7,0.77,0.87,3.63
+STU556,Eyad Shaker,3,Cybersecurity,AI & ML,Analytical,14.9,0.98,0.92,3.16
+STU557,Ahmed Saeed,3,Cybersecurity,Software Eng,Theoretical,14.9,,0.74,1.47
+STU558,Malak Hafez,4,Cybersecurity,Software Eng,Theoretical,16.1,0.95,,
+STU559,Tarek Adel,3,AI & ML,Software Eng,Analytical,11.7,0.9,0.87,3.07
+STU560,Ahmed Mansour,4,CYBERSECURITY  ,AI & ML, project-based ,14.7,0.87,0.59,2.65
+STU561,Dina El-Sayed,3,AI & ML,Cybersecurity,Analytical,,0.9,0.77,0.69
+STU562,Nadine Zaki,4,AI & ML,Software Eng,Theoretical,,0.73,1.45,1.36
+STU563,Ahmed Reda,4,Software Eng,Cybersecurity,Analytical,27.1,,0.87,
+STU564,Hassan Ibrahim,4,Software Eng,AI & ML,Hands-On,14.4,0.83,0.95,3.96
+STU565,Farah Nabil,3,AI & ML,Cybersecurity,Analytical,6.7,0.74,0.67,2.33
+STU566,Amina Fathy,3,SOFTWARE ENG  ,Data Science, project-based ,13.2,1.0,0.68,3.73
+STU567,Eyad Nabil,4,Cybersecurity,Software Eng,Hands-On,14.1,0.86,0.73,2.61
+STU568,Ahmed Gamal,3,Software Eng,Data Science,Project-Based,15.2,0.98,0.75,3.46
+STU569,Farah Mahmoud,3,Cybersecurity,AI & ML,Analytical,10.8,0.84,0.48,2.32
+STU570,Nour Nabil,4,AI & ML  ,Software Eng, hands-on ,-4.5,0.84,0.71,3.02
+STU571,Malak Hassan,4,Software Eng,,Hands-On,10.8,0.79,0.9,3.4
+STU572,Malak Zaki,4,Data Science,Software Eng,Analytical,4.8,,0.58,3.22
+STU573,Karim Gamal,4,Software Eng,Cybersecurity,Hands-On,13.3,0.76,0.81,2.35
+STU574,Tarek Tawfik,2,Software Eng,Data Science,Hands-On,16.3,0.7,0.67,
+STU575,Youssef Tawfik,4,AI & ML,Cybersecurity,Analytical,11.2,1.0,0.84,2.67
+STU576,Ziad El-Sayed,3,AI & ML,Software Eng,Hands-On,18.6,,0.65,2.39
+STU577,Omar Hafez,4,AI & ML,Software Eng,Analytical,5.0,0.98,0.6,2.51
+STU578,Dina Tawfik,4,Cybersecurity,Data Science,Theoretical,16.7,0.97,0.95,3.68
+STU579,Amina Zaki,2,AI & ML,Data Science,Analytical,13.7,,0.71,3.5
+STU580,Karim Reda,4,AI & ML,Data Science,,16.1,0.91,0.62,3.93
+STU581,Jana Ibrahim,3,AI & ML,Cybersecurity,,19.5,0.97,0.67,1.41
+STU582,Nadine Mahmoud,3,Software Eng,Data Science,Hands-On,19.7,0.78,0.74,1.15
+STU583,Laila Zaki,3,AI & ML,Cybersecurity,Analytical,6.3,0.81,0.74,1.48
+STU584,Habiba Zaki,3,Software Eng,Data Science,Hands-On,7.7,0.84,0.63,2.24
+STU585,Khaled El-Sayed,4,AI & ML,Cybersecurity,Analytical,21.3,1.0,0.74,3.1
+STU586,Laila Rashad,3,Cybersecurity,AI & ML,Theoretical,9.9,0.69,0.64,2.81
+STU587,Eyad Kamel,3,Data Science,AI & ML,Theoretical,12.0,0.82,1.0,3.27
+STU588,Salma Shaker,2,AI & ML,Cybersecurity,Hands-On,16.6,0.94,0.95,2.99
+STU589,Dina Gamal,4,Software Eng,Data Science,Hands-On,10.0,0.88,0.73,2.22
+STU590,Omar Hafez,4,Cybersecurity,AI & ML,Hands-On,18.6,0.84,0.94,2.73
+STU591,Mostafa Tawfik,3,Cybersecurity,AI & ML,Theoretical,10.0,0.68,0.9,2.25
+STU592,Fares Fouad,4,Data Science,Software Eng,Theoretical,14.2,0.76,0.97,2.16
+STU593,Fares Lotfy,4,AI & ML,Software Eng,Hands-On,4.0,0.88,0.45,2.57
+STU594,Ali Mahmoud,4,Cybersecurity,Software Eng,Project-Based,14.6,0.72,,3.91
+STU595,Rana Mansour,3,Software Eng,AI & ML,Project-Based,85.0,,0.84,4.0
+STU596,Eyad Zaki,4,CYBERSECURITY  ,Data Science, analytical ,12.8,0.82,0.76,
+STU597,Amina Adel,3,AI & ML,Cybersecurity,Hands-On,12.6,,0.66,3.51
+STU598,Dina Saeed,4,Data Science,Software Eng,Project-Based,,0.85,,2.45
+STU599,Jana Lotfy,3,Data Science,,Hands-On,8.4,0.83,0.73,2.31
+STU600,Habiba Samir,4,AI & ML,Data Science,Analytical,11.5,0.73,0.89,3.22
+STU028,Yasmin Fouad,2,AI & ML  ,Software Eng, project-based ,15.2,0.94,0.73,2.26
+STU041,Farah Adel,4,AI & ML,Data Science,Project-Based,11.6,0.95,0.83,3.53
+STU163,Ali Shaker,3,Data Science,AI & ML,Analytical,8.8,0.66,,3.07
+STU547,Hassan Mahmoud,4,Cybersecurity,AI & ML,Hands-On,10.5,0.71,0.51,2.67
+STU385,Laila Adel,3,AI & ML,Software Eng,Project-Based,13.2,0.83,0.6,2.02
+STU125,Adam Hafez,4,Cybersecurity,Data Science,Theoretical,5.3,0.85,0.61,1.52
+STU141,Karim Mansour,2,AI & ML,Software Eng,Analytical,20.2,0.96,,2.67
+STU342,Jana Lotfy,4,AI & ML,,Hands-On,12.4,0.93,0.66,0.92
+STU228,Omar Adel,3,Data Science,Software Eng,Analytical,12.0,0.8,0.62,3.22
+STU133,Amina Hassan,3,AI & ML,,Hands-On,19.1,0.81,0.6,3.23
+STU204,Seif Rashad,4,AI & ML,Software Eng,Analytical,10.0,1.0,0.81,3.93
+STU054,Fares Tawfik,3,Data Science,Cybersecurity,Hands-On,,0.79,0.52,3.0
+STU296,Maya Shaker,3,Data Science,Cybersecurity,Analytical,15.9,0.83,0.51,3.02
+STU157,Farah Gamal,4,Software Eng,Data Science,Hands-On,13.0,0.87,0.65,2.57
+STU328,Salma Tawfik,3,AI & ML,Data Science,Theoretical,18.8,1.0,0.86,3.64
+STU467,Habiba Mansour,4,Cybersecurity,AI & ML,Project-Based,11.0,0.81,1.0,
+STU498,Amina Shaker,3,AI & ML,Cybersecurity,Project-Based,,0.94,0.62,2.95
+STU399,Seif Mahmoud,3,AI & ML,Cybersecurity,Hands-On,-4.5,,0.77,0.38
+STU172,Omar Saeed,4,Data Science,AI & ML,Hands-On,17.2,0.82,0.46,1.25
+STU074,Hassan Nabil,4,Software Eng,Data Science,Hands-On,11.0,0.78,1.0,2.34
+STU241,Fares Fouad,4,AI & ML,Cybersecurity,Hands-On,17.4,0.88,,3.69

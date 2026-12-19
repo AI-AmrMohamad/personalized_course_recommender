@@ -1,10 +1,8 @@
 """
-Collaborative Filtering Module.
-
-Implements three classic Collaborative Filtering models:
+Vectorized Collaborative Filtering Module:
   1. UserBasedCF (Mean-Centered Cosine Similarity, Top-K Neighbors)
   2. ItemBasedCF (Adjusted Item-Item Cosine Similarity, Top-K Neighbors)
-  3. SVDRecommender (Truncated SVD Matrix Factorization with new-student folding-in)
+  3. SVDRecommender (Truncated SVD Matrix Factorization with cold-start folding-in)
 """
 
 import numpy as np
@@ -13,7 +11,6 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 
 def _keep_top_k_positive(sim_matrix: np.ndarray, k: int) -> np.ndarray:
-    """Retain only the top-k strictly positive similarity weights per row."""
     mat = np.where(sim_matrix > 0, sim_matrix, 0.0)
     n_cols = mat.shape[1]
     if k >= n_cols:
@@ -25,8 +22,6 @@ def _keep_top_k_positive(sim_matrix: np.ndarray, k: int) -> np.ndarray:
 
 
 class UserBasedCF:
-    """User-Based Collaborative Filtering with mean-centering and top-K neighbors."""
-
     def __init__(self, k_neighbors: int = 20):
         self.k_neighbors = k_neighbors
         self.user_item = None
@@ -59,9 +54,7 @@ class UserBasedCF:
             self.user_means.to_numpy()[:, None] + (numer / np.maximum(denom, 1e-9)),
             fallback,
         )
-        self.pred_matrix = pd.DataFrame(
-            np.clip(preds, 1.0, 5.0), index=self.user_item.index, columns=self.user_item.columns
-        )
+        self.pred_matrix = pd.DataFrame(np.clip(preds, 1.0, 5.0), index=self.user_item.index, columns=self.user_item.columns)
         return self
 
     def predict_for_student(self, student_id: str) -> pd.Series:
@@ -79,7 +72,6 @@ class UserBasedCF:
         user_mean = float(np.mean(list(valid.values())))
         for c, r in valid.items():
             vec[c] = r - user_mean
-
         sims = cosine_similarity(vec.to_numpy().reshape(1, -1), self.centered_np)
         top_sim = _keep_top_k_positive(sims, self.k_neighbors)
         numer = (top_sim @ self.centered_np)[0]
@@ -101,8 +93,6 @@ class UserBasedCF:
 
 
 class ItemBasedCF:
-    """Item-Based Collaborative Filtering using adjusted item-item cosine similarity."""
-
     def __init__(self, k_neighbors: int = 10):
         self.k_neighbors = k_neighbors
         self.user_item = None
@@ -130,9 +120,7 @@ class ItemBasedCF:
         denom = rated_mask @ self.top_sim_T
         fallback = np.broadcast_to(self.item_means.to_numpy()[None, :], arr.shape)
         preds = np.where(denom > 1e-9, numer / np.maximum(denom, 1e-9), fallback)
-        self.pred_matrix = pd.DataFrame(
-            np.clip(preds, 1.0, 5.0), index=self.user_item.index, columns=self.user_item.columns
-        )
+        self.pred_matrix = pd.DataFrame(np.clip(preds, 1.0, 5.0), index=self.user_item.index, columns=self.user_item.columns)
         return self
 
     def predict_for_student(self, student_id: str) -> pd.Series:
@@ -169,8 +157,6 @@ class ItemBasedCF:
 
 
 class SVDRecommender:
-    """Matrix Factorization Collaborative Filtering using Truncated SVD."""
-
     def __init__(self, n_factors: int = 8):
         self.n_factors = n_factors
         self.user_item = None
@@ -192,9 +178,7 @@ class SVDRecommender:
         k = min(self.n_factors, len(s))
         reconstructed = np.clip((U[:, :k] * s[:k]) @ Vt[:k, :] + self.user_means.to_numpy()[:, None], 1.0, 5.0)
 
-        self.all_sigma = s
-        self.sigma = s[:k]
-        self.Vt = Vt[:k, :]
+        self.all_sigma, self.sigma, self.Vt = s, s[:k], Vt[:k, :]
         self.pred_matrix = pd.DataFrame(reconstructed, index=self.user_item.index, columns=self.user_item.columns)
         return self
 

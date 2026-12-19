@@ -1,8 +1,6 @@
 """
 Association Rule Mining Module: Apriori and FP-Growth.
-
-Uses `mlxtend` when available and provides verified pure-Python implementations
-of Apriori and FP-Growth as an automatic zero-dependency fallback.
+Uses `mlxtend` when installed with verified pure-Python fallback implementations.
 """
 
 import time
@@ -73,11 +71,7 @@ class _FPNode:
     __slots__ = ("item", "count", "parent", "children", "link")
 
     def __init__(self, item, count, parent):
-        self.item = item
-        self.count = count
-        self.parent = parent
-        self.children = {}
-        self.link = None
+        self.item, self.count, self.parent, self.children, self.link = item, count, parent, {}, None
 
 
 def _build_fptree(transactions_weighted, min_count):
@@ -119,7 +113,6 @@ def _mine_fptree(header_table, min_count, prefix, freq_patterns, max_len):
         freq_patterns[new_pattern] = count
         if len(new_pattern) >= max_len:
             continue
-
         cond_patterns = []
         curr = node
         while curr is not None:
@@ -131,7 +124,6 @@ def _mine_fptree(header_table, min_count, prefix, freq_patterns, max_len):
             if path:
                 cond_patterns.append((path, curr.count))
             curr = curr.link
-
         _, cond_header = _build_fptree(cond_patterns, min_count)
         if cond_header:
             _mine_fptree(cond_header, min_count, new_pattern, freq_patterns, max_len)
@@ -197,13 +189,7 @@ def _generate_rules_pure(frequent_itemsets: pd.DataFrame, min_confidence: float 
     return pd.DataFrame(rules).sort_values(["lift", "confidence"], ascending=False).reset_index(drop=True)
 
 
-def mine_frequent_itemsets(
-    basket_df: pd.DataFrame,
-    algorithm: str = "fpgrowth",
-    min_support: float = 0.12,
-    max_len: int = 3,
-):
-    """Mine frequent itemsets using 'fpgrowth' or 'apriori'. Returns (df, runtime_sec)."""
+def mine_frequent_itemsets(basket_df: pd.DataFrame, algorithm: str = "fpgrowth", min_support: float = 0.12, max_len: int = 3):
     alg = algorithm.lower().strip()
     t0 = time.perf_counter()
     if HAS_MLXTEND:
@@ -229,7 +215,6 @@ def mine_association_rules(
     min_lift: float = 1.05,
     max_len: int = 3,
 ) -> dict:
-    """Run frequent itemset mining + association rule extraction."""
     freq, runtime = mine_frequent_itemsets(basket_df, algorithm=algorithm, min_support=min_support, max_len=max_len)
     empty_cols = [
         "antecedents", "consequents", "antecedent support",
@@ -259,7 +244,6 @@ def benchmark_apriori_vs_fpgrowth(
     support_thresholds=(0.25, 0.20, 0.15, 0.12, 0.10),
     max_len: int = 3,
 ) -> pd.DataFrame:
-    """Compare runtime and frequent itemset parity between Apriori and FP-Growth."""
     rows = []
     for supp in support_thresholds:
         freq_ap, t_ap = mine_frequent_itemsets(basket_df, "apriori", min_support=supp, max_len=max_len)
@@ -274,17 +258,10 @@ def benchmark_apriori_vs_fpgrowth(
     return pd.DataFrame(rows)
 
 
-def recommend_from_association_rules(
-    completed_courses: set,
-    rules_df: pd.DataFrame,
-    top_k: int = 10,
-    max_rules_scan: int = 1000,
-) -> list:
-    """Recommend uncompleted courses triggered by rules whose antecedents are completed."""
+def recommend_from_association_rules(completed_courses: set, rules_df: pd.DataFrame, top_k: int = 10, max_rules_scan: int = 1000) -> list:
     completed = set(completed_courses)
     if rules_df is None or rules_df.empty or not completed:
         return []
-
     sub = rules_df.head(max_rules_scan)
     candidate_best = {}
     for ants, cons, conf, lift, supp in zip(
@@ -295,24 +272,19 @@ def recommend_from_association_rules(
         new_courses = cons - completed
         if not new_courses:
             continue
-
         conf_f, lift_f, supp_f = float(conf), float(lift), float(supp)
         rule_score = conf_f * min(lift_f, 3.0) * (1.0 + 0.15 * len(ants))
         for cid in new_courses:
             if cid not in candidate_best or rule_score > candidate_best[cid]["score"]:
                 candidate_best[cid] = {
-                    "course_id": cid,
-                    "score": rule_score,
-                    "confidence": conf_f,
-                    "lift": lift_f,
-                    "support": supp_f,
+                    "course_id": cid, "score": rule_score,
+                    "confidence": conf_f, "lift": lift_f, "support": supp_f,
                     "triggered_by": sorted(ants),
                 }
     return sorted(candidate_best.values(), key=lambda x: x["score"], reverse=True)[:top_k]
 
 
 def format_rules_for_display(rules_df: pd.DataFrame, course_name_map: dict = None) -> pd.DataFrame:
-    """Format frozenset rule columns into readable text strings."""
     if rules_df is None or rules_df.empty:
         return pd.DataFrame(columns=["Antecedents (If Completed)", "Consequents (Likely Next)", "Support", "Confidence", "Lift"])
 

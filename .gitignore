@@ -11,7 +11,7 @@ build/
 venv/
 env/
 
-# Jupyter Notebook checkpoints
+# Jupyter checkpoints
 .ipynb_checkpoints/
 
 # Pytest & coverage

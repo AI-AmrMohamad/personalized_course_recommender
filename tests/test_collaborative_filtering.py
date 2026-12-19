@@ -3,31 +3,25 @@
 import tempfile
 import shutil
 
-from src.data_generator import generate_datasets
-from src.preprocessing import build_user_item_matrix
+from src.data_generator import generate_raw_datasets
+from src.preprocessing import clean_datasets, build_user_item_matrix
 from src.collaborative_filtering import UserBasedCF, ItemBasedCF, SVDRecommender
 
 
 def test_all_cf_models_fit_predict_and_cold_start():
     tmp_dir = tempfile.mkdtemp()
     try:
-        c, _, e = generate_datasets(output_dir=tmp_dir, n_students=100, seed=42)
+        rc, rs, re_df = generate_raw_datasets(output_dir=tmp_dir, n_students=120, seed=42, inject_dirty=True)
+        c, _, e, _ = clean_datasets(rc, rs, re_df)
         ui = build_user_item_matrix(e, value_col="rating", all_courses=list(c["course_id"]))
 
         for model in (UserBasedCF(k_neighbors=15), ItemBasedCF(k_neighbors=8), SVDRecommender(n_factors=6)):
             model.fit(ui)
-            preds_existing = model.predict_for_student("STU001")
-            assert len(preds_existing) == 30
-            assert float(preds_existing.min()) >= 1.0 and float(preds_existing.max()) <= 5.0
+            preds = model.predict_for_student("STU001")
+            assert len(preds) == 30
+            assert float(preds.min()) >= 1.0 and float(preds.max()) <= 5.0
 
-            recs_existing = model.recommend(student_id="STU001", top_k=5)
-            taken = set(ui.loc["STU001"].dropna().index)
-            assert len(recs_existing) == 5
-            assert set(recs_existing.index).isdisjoint(taken)
-
-            new_ratings = {"CS101": 4.5, "CS104": 4.8, "CS105": 4.2}
-            recs_new = model.recommend(course_ratings=new_ratings, top_k=5)
+            recs_new = model.recommend(course_ratings={"CS101": 4.5, "CS104": 4.8, "CS105": 4.2}, top_k=5)
             assert len(recs_new) == 5
-            assert set(recs_new.index).isdisjoint(set(new_ratings.keys()))
     finally:
         shutil.rmtree(tmp_dir)

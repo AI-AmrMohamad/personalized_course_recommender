@@ -1,28 +1,46 @@
 # Personalized Course Recommendation Application
 
 **Data Mining Final Project (2026/2027)**  
-A modular Python & Streamlit application that recommends personalized university courses and multi-semester learning paths based on previous grades, interests, completed courses, and learning behavior.
+A complete, end-to-end Data Mining & Machine Learning application built on a **600-student university dataset** covering all four evaluation stages: **Raw Data Cleaning**, **Feature Engineering (Encoding & Scaling)**, **Before/After Exploration Visuals**, and **Combined Mining + CF + ML Algorithms**, delivered through both a **Streamlit Web App** and a **pre-executed Jupyter Notebook**.
 
 ---
 
-## Project Structure
+## Grading Rubric Coverage
+
+1. **Step 1 — Data Cleaning (Nulls, Duplicates, Outliers & Messy Strings):**  
+   `src/data_generator.py` generates realistic **raw dirty CSVs** (`data/raw_courses.csv`, `data/raw_students.csv`, `data/raw_enrollments.csv`) containing missing values, exact duplicates, conflicting retake duplicates, out-of-range outliers (grades > 100 / < 0, ratings > 5, negative study hours), and inconsistent string casing. `src/preprocessing.py` (`clean_datasets`) cleans every issue and logs a full Before-vs-After audit report.
+2. **Step 2 — Feature Engineering, Encoding & Scaling:**  
+   `engineer_and_prepare_features` derives domain features (`engagement_index`, `academic_standing`, per-student `avg_course_grade`, `grade_std`, `pass_rate`, `prereq_count`), applies **Ordinal Encoding** + **One-Hot Encoding**, and compares **StandardScaler** (Z-score) vs. **MinMaxScaler** (`[0, 1]`).
+3. **Step 3 — Visuals Before & After Preparation:**  
+   `src/visualizations.py` provides both **Phase 1 (Raw Exploration)** charts (null counts, raw outlier boxplots, messy labels) and **Phase 2 (Post-Preparation)** charts (Before/After cleaning audit, Scaling comparison, engineered correlation matrix, K-Means PCA clusters, and course co-enrollment heatmap).
+4. **Step 4 — Combined Data Mining + Machine Learning + Recommender Algorithms:**
+   - **Data Mining:** Apriori & FP-Growth Association Rules + runtime benchmark (`src/association_mining.py`)
+   - **Unsupervised ML:** K-Means Student Behavioral Clustering + PCA + Silhouette Score (`src/recommender.py`)
+   - **Collaborative Filtering:** Vectorized User-Based CF, Item-Based CF & SVD Matrix Factorization (`src/collaborative_filtering.py`)
+   - **Supervised ML:** Random Forest Regressor vs. Ridge Regression predicting expected course grades (`RMSE`, `MAE`, `R²`, Feature Importances)
+   - **Hybrid Recommender & 3-Semester Learning Path:** Combines SVD + FP-Growth + Random Forest ML Grade + Profile Fit with prerequisite validation and explainable recommendation cards.
+
+---
+
+## Folder Structure
 
 ```text
 personalized_course_recommender/
 ├── data/
-│   ├── courses.csv                     # 30 university courses across 5 tracks with prerequisites
-│   ├── students.csv                    # 300 student profiles (GPA, interests, learning style, habits)
-│   └── enrollments.csv                 # 3,214 historical enrollments with grades & ratings
+│   ├── raw_courses.csv / raw_students.csv / raw_enrollments.csv  # Raw dirty inputs (600+ rows / 6,700+ rows)
+│   ├── courses.csv / students.csv / enrollments.csv              # Cleaned outputs
+│   ├── students_engineered.csv                                   # Derived behavioral & academic features
+│   └── students_scaled_encoded.csv                               # StandardScaled + One-Hot model-ready matrix
 ├── notebooks/
-│   └── course_recommendation_analysis.ipynb  # Complete pre-executed analysis & evaluation notebook
+│   └── course_recommendation_analysis.ipynb                      # Pre-executed end-to-end notebook (all 4 steps)
 ├── src/
 │   ├── __init__.py
-│   ├── association_mining.py           # Apriori & FP-Growth + runtime benchmark
-│   ├── collaborative_filtering.py      # User-Based CF, Item-Based CF, and SVD Matrix Factorization
-│   ├── data_generator.py               # Reproducible synthetic university dataset generator
-│   ├── preprocessing.py                # Loading, cleaning, user-item matrix & basket builder
-│   ├── recommender.py                  # Hybrid recommender, learning path planner & evaluation suite
-│   └── visualizations.py               # Plotly (Streamlit) & Matplotlib/Seaborn (Notebook) charts
+│   ├── association_mining.py
+│   ├── collaborative_filtering.py
+│   ├── data_generator.py
+│   ├── preprocessing.py
+│   ├── recommender.py
+│   └── visualizations.py
 ├── tests/
 │   ├── __init__.py
 │   ├── test_association_mining.py
@@ -31,41 +49,25 @@ personalized_course_recommender/
 │   └── test_recommender.py
 ├── .gitignore
 ├── README.md
-├── app.py                              # 5-tab interactive Streamlit web interface
-├── pyproject.toml                      # Project metadata & pytest pythonpath config
-└── requirements.txt                    # Python dependencies
+├── app.py                                                        # 6-tab Streamlit application
+├── pyproject.toml
+└── requirements.txt
 ```
-
----
-
-## Algorithms & Deliverables
-
-1. **Association Rule Mining (`src/association_mining.py`)**: Compares **Apriori** and **FP-Growth** (`mlxtend` with an automatic pure-Python fallback) on Support, Confidence, Lift, Leverage, Conviction, and execution time.
-2. **Collaborative Filtering (`src/collaborative_filtering.py`)**: Implements vectorized **User-Based CF**, **Item-Based CF**, and **SVD Matrix Factorization** (including cold-start folding-in for brand-new students).
-3. **Hybrid Recommender & Learning Path (`src/recommender.py`)**: Blends CF + Association Rules + Student Profile Fit (interests, learning style, study hours, GPA), enforces prerequisites, generates *"Why recommended?"* explanations, and plans multi-semester schedules.
-4. **Offline Evaluation (`src/recommender.py`)**: Per-student 25% holdout evaluation reporting **RMSE, MAE, Precision@K, Recall@K, F1@K, HitRate@K, and NDCG@K**.
 
 ---
 
 ## Quick Start
 
-### 1. Install dependencies (recommended inside a Conda or virtual environment)
 ```bash
+conda activate course-rec
 pip install -r requirements.txt
-```
 
-### 2. Launch the Streamlit web application
-```bash
+# 1. Run all unit tests
+pytest
+
+# 2. Launch the 6-tab Streamlit app
 streamlit run app.py
-```
 
-### 3. Open the Jupyter Notebook
-```bash
+# 3. Open the pre-executed Jupyter Notebook
 jupyter notebook notebooks/course_recommendation_analysis.ipynb
 ```
-
-### 4. Run the test suite
-```bash
-pytest
-```
-*(Pytest automatically discovers `src/` via `pythonpath = ["."]` in `pyproject.toml`.)*

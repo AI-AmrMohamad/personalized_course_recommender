@@ -1,0 +1,601 @@
+student_id,student_name,year_level,primary_interest,secondary_interest,learning_style,study_hours_per_week,attendance_rate,lms_engagement,cumulative_gpa,courses_taken,avg_course_grade,grade_std,pass_rate,avg_rating_given,engagement_index,academic_standing,standing_encoded
+STU001,Youssef Saeed,4,AI & ML,Software Eng,Project-Based,5.2,0.71,0.77,3.0,14,85.33,3.94,1.0,3.64,54.02,Good,2
+STU002,Fares Hassan,4,Data Science,AI & ML,Project-Based,14.6,0.91,0.69,3.13,15,86.19,5.42,1.0,3.61,69.58,Good,2
+STU003,Malak Lotfy,3,AI & ML,Data Science,Hands-On,13.4,0.95,0.77,2.28,9,77.47,5.69,1.0,3.26,71.98,Average,1
+STU004,Jana El-Sayed,3,Data Science,Cybersecurity,Analytical,16.9,0.63,0.74,2.67,9,82.02,8.86,1.0,3.39,63.97,Average,1
+STU005,Mostafa Rashad,3,Data Science,AI & ML,Analytical,14.1,0.86,0.67,2.25,11,77.42,6.05,1.0,3.63,66.65,Average,1
+STU006,Ali Gamal,3,Software Eng,Data Science,Project-Based,8.7,0.92,0.72,3.46,9,90.88,5.6,1.0,4.22,63.95,Dean's List,3
+STU007,Tarek Hafez,3,Data Science,Software Eng,Project-Based,11.9,0.85,0.95,3.84,10,93.85,4.59,1.0,4.15,72.13,Dean's List,3
+STU008,Amina Saeed,3,Cybersecurity,Data Science,Hands-On,15.9,0.82,0.8,2.21,9,76.7,3.19,1.0,3.51,71.25,Average,1
+STU009,Eyad Reda,3,Data Science,AI & ML,Hands-On,12.6,0.93,0.48,2.75,9,83.14,5.91,1.0,3.77,61.65,Average,1
+STU010,Tarek Adel,4,Cybersecurity,AI & ML,Hands-On,9.4,0.84,0.62,1.26,15,67.98,5.77,0.867,2.63,58.97,At-Risk,0
+STU011,Laila Mansour,3,Cybersecurity,AI & ML,Hands-On,12.2,0.65,0.7,4.0,10,97.37,2.39,1.0,4.18,57.98,Dean's List,3
+STU012,Amina Gamal,2,AI & ML,Data Science,Hands-On,10.3,0.84,0.4,0.0,7,54.26,4.77,0.0,1.86,53.42,At-Risk,0
+STU013,Ahmed Tawfik,3,AI & ML,Data Science,Analytical,5.6,0.85,0.74,1.62,11,71.01,7.45,1.0,2.66,58.48,At-Risk,0
+STU014,Dina Zaki,4,AI & ML,Data Science,Project-Based,12.6,0.86,0.72,1.25,13,67.08,6.65,0.846,2.47,66.4,At-Risk,0
+STU015,Laila Nabil,4,AI & ML,Data Science,Theoretical,15.0,0.84,0.58,2.59,13,80.26,3.9,1.0,3.41,64.3,Average,1
+STU016,Youssef Tawfik,3,AI & ML,Software Eng,Analytical,4.0,0.88,0.25,2.33,11,77.78,3.81,1.0,3.28,42.97,Average,1
+STU017,Hana Hassan,3,AI & ML,Cybersecurity,Hands-On,6.6,0.74,0.6,1.93,8,73.03,4.79,1.0,3.08,51.6,At-Risk,0
+STU018,Ziad Nabil,3,Software Eng,Data Science,Project-Based,11.1,0.83,0.59,3.8,8,93.52,3.86,1.0,4.32,59.7,Dean's List,3
+STU019,Farah Fathy,4,Software Eng,Cybersecurity,Hands-On,12.9,0.85,0.76,1.54,14,68.79,6.11,1.0,2.75,67.6,At-Risk,0
+STU020,Nour Gamal,4,AI & ML,Software Eng,Theoretical,16.8,0.84,0.54,1.99,12,74.73,5.8,1.0,2.88,65.2,At-Risk,0
+STU021,Farah Tawfik,3,Software Eng,AI & ML,Hands-On,17.5,0.84,1.0,2.39,11,78.7,7.76,1.0,3.1,79.82,Average,1
+STU022,Yassin Gamal,4,AI & ML,Software Eng,Hands-On,11.5,0.84,0.52,1.55,13,69.55,5.74,1.0,2.77,58.42,At-Risk,0
+STU023,Salma Rashad,3,AI & ML,Cybersecurity,Hands-On,20.6,0.79,0.82,2.26,9,77.41,6.08,1.0,3.38,76.28,Average,1
+STU024,Fares Reda,4,Software Eng,Cybersecurity,Hands-On,13.5,1.0,0.76,3.7,14,93.72,4.93,1.0,4.08,73.55,Dean's List,3
+STU025,Ali Tawfik,4,Cybersecurity,AI & ML,Hands-On,12.1,0.95,0.93,2.34,12,78.27,4.33,1.0,3.12,75.27,Average,1
+STU026,Adam Mansour,3,Data Science,AI & ML,Analytical,7.8,0.7,0.72,1.45,8,69.47,6.66,0.875,3.09,55.2,At-Risk,0
+STU027,Ahmed Lotfy,3,Cybersecurity,Software Eng,Analytical,16.9,0.69,0.76,0.33,11,55.52,9.87,0.182,2.11,66.67,At-Risk,0
+STU028,Yasmin Fouad,2,AI & ML,Software Eng,Project-Based,15.2,0.94,0.73,2.26,7,77.66,4.4,1.0,3.36,72.53,Average,1
+STU029,Nadine Rashad,3,AI & ML,Software Eng,Analytical,24.2,0.74,0.76,3.8,11,95.49,6.4,1.0,4.35,76.93,Dean's List,3
+STU030,Rana Fathy,4,Cybersecurity,AI & ML,Hands-On,19.5,0.9,0.62,3.28,15,88.03,4.99,1.0,3.75,72.85,Good,2
+STU031,Karim Samir,4,Data Science,AI & ML,Theoretical,18.8,0.9,0.73,2.01,14,75.49,4.77,1.0,3.01,75.33,Average,1
+STU032,Tarek Nabil,4,Data Science,Cybersecurity,Hands-On,17.5,0.65,0.78,1.24,12,66.88,6.09,0.833,2.76,66.57,At-Risk,0
+STU033,Farah Nabil,3,AI & ML,Software Eng,Analytical,14.1,0.7,0.6,3.74,10,93.94,4.0,1.0,4.16,58.95,Dean's List,3
+STU034,Tarek Kamel,4,Data Science,Cybersecurity,Hands-On,20.3,0.74,0.63,2.41,13,78.98,5.9,1.0,3.27,68.48,Average,1
+STU035,Hassan Zaki,2,Data Science,Software Eng,Theoretical,23.5,0.86,0.47,2.5,7,79.9,5.21,1.0,3.3,71.62,Average,1
+STU036,Jana Zaki,3,Cybersecurity,Data Science,Theoretical,16.2,0.73,0.56,2.59,9,81.01,5.59,1.0,3.43,61.25,Average,1
+STU037,Hana Reda,3,Data Science,Cybersecurity,Hands-On,14.1,1.0,0.9,3.09,10,86.74,6.36,1.0,3.89,78.45,Good,2
+STU038,Eyad Adel,3,Data Science,AI & ML,Project-Based,16.9,0.9,0.74,3.26,10,87.32,4.61,1.0,3.62,73.42,Good,2
+STU039,Farah Rashad,3,Software Eng,Data Science,Analytical,4.0,0.65,0.71,2.34,10,78.24,6.18,1.0,3.21,48.72,Average,1
+STU040,Dina Nabil,3,Software Eng,AI & ML,Project-Based,17.4,0.81,1.0,3.44,8,89.74,5.63,1.0,4.08,78.65,Dean's List,3
+STU041,Farah Adel,4,AI & ML,Data Science,Project-Based,11.6,0.95,0.83,3.51,12,91.33,5.59,1.0,4.24,71.68,Dean's List,3
+STU042,Mariam Samir,4,Software Eng,AI & ML,Hands-On,19.6,0.87,0.46,2.14,13,76.18,6.71,1.0,3.0,67.12,Average,1
+STU043,Laila Adel,3,AI & ML,Software Eng,Theoretical,12.1,0.85,0.69,1.68,8,71.01,6.95,1.0,2.65,64.57,At-Risk,0
+STU044,Dina Kamel,3,AI & ML,Software Eng,Analytical,14.7,0.94,0.59,2.56,8,80.64,5.1,1.0,3.56,67.75,Average,1
+STU045,Salma Shaker,4,Software Eng,Data Science,Project-Based,9.5,0.99,0.65,3.1,14,86.54,7.19,1.0,3.69,65.23,Good,2
+STU046,Dina Gamal,3,Software Eng,Data Science,Project-Based,20.4,0.98,0.79,2.94,11,85.68,9.04,1.0,3.87,81.8,Good,2
+STU047,Nadine Mahmoud,4,Data Science,AI & ML,Project-Based,10.8,0.86,0.56,3.25,15,87.37,5.62,1.0,3.84,59.5,Good,2
+STU048,Seif El-Sayed,2,Cybersecurity,Data Science,Theoretical,11.8,0.76,0.57,3.77,7,94.56,6.27,1.0,4.2,57.47,Dean's List,3
+STU049,Laila Rashad,4,AI & ML,Software Eng,Hands-On,10.0,0.79,0.78,2.1,12,76.1,4.08,1.0,3.33,62.72,Average,1
+STU050,Mariam Hassan,4,Cybersecurity,AI & ML,Hands-On,8.2,0.76,0.79,2.3,15,77.93,3.73,1.0,3.38,59.87,Average,1
+STU051,Fares Ibrahim,2,AI & ML,Data Science,Hands-On,17.1,0.7,0.6,3.04,7,84.8,4.2,1.0,3.64,62.45,Good,2
+STU052,Jana Fouad,4,Data Science,AI & ML,Analytical,9.2,0.93,0.68,3.52,14,91.36,5.98,1.0,4.13,63.68,Dean's List,3
+STU053,Omar Nabil,4,AI & ML,Cybersecurity,Analytical,14.1,0.89,0.86,3.7,15,94.35,7.33,1.0,3.99,73.4,Dean's List,3
+STU054,Fares Tawfik,3,Data Science,Cybersecurity,Hands-On,14.1,0.79,0.52,3.0,11,84.95,4.4,1.0,3.79,59.7,Good,2
+STU055,Nadine Tawfik,2,Data Science,Cybersecurity,Hands-On,17.2,1.0,0.86,1.59,7,70.46,5.34,1.0,3.04,80.87,At-Risk,0
+STU056,Nadine Mahmoud,4,Software Eng,Data Science,Project-Based,12.9,0.97,0.85,3.18,15,87.43,7.11,1.0,3.87,74.5,Good,2
+STU057,Jana Gamal,4,AI & ML,Cybersecurity,Hands-On,15.6,0.83,0.66,3.28,15,87.68,5.59,1.0,3.86,67.05,Good,2
+STU058,Ali Fouad,4,Cybersecurity,AI & ML,Theoretical,12.2,0.98,0.76,3.59,12,93.29,6.72,1.0,4.18,71.33,Dean's List,3
+STU059,Ali Shaker,3,Software Eng,AI & ML,Hands-On,14.1,0.76,0.62,2.31,10,78.82,5.37,1.0,3.46,61.65,Average,1
+STU060,Maya Mansour,4,AI & ML,Cybersecurity,Analytical,13.7,0.65,0.81,2.76,14,82.27,3.16,1.0,3.53,63.03,Good,2
+STU061,Seif Tawfik,3,Data Science,Software Eng,Hands-On,26.3,0.93,0.63,2.68,10,82.03,4.17,1.0,3.33,82.13,Average,1
+STU062,Adam Ibrahim,3,AI & ML,Cybersecurity,Hands-On,9.3,0.69,0.95,1.28,10,67.81,7.14,0.8,2.96,63.5,At-Risk,0
+STU063,Hana Reda,4,AI & ML,Data Science,Hands-On,10.4,0.74,0.59,2.02,15,75.08,5.11,1.0,3.09,55.73,Average,1
+STU064,Ahmed Shaker,2,AI & ML,Data Science,Analytical,10.7,0.86,1.0,2.97,7,85.24,3.92,1.0,3.57,72.58,Good,2
+STU065,Hana Lotfy,4,AI & ML,Cybersecurity,Theoretical,19.0,0.84,0.76,2.48,14,79.83,3.35,1.0,3.35,74.37,Average,1
+STU066,Seif Reda,3,AI & ML,Data Science,Hands-On,15.6,0.84,0.91,2.24,8,77.84,7.46,1.0,3.46,74.9,Average,1
+STU067,Omar Gamal,3,Software Eng,Data Science,Project-Based,20.2,0.96,0.82,3.17,9,86.43,4.64,1.0,3.91,81.77,Good,2
+STU068,Amina Rashad,3,Data Science,Cybersecurity,Analytical,19.2,0.82,0.56,2.96,10,85.17,7.74,1.0,3.63,67.9,Good,2
+STU069,Karim Reda,3,Cybersecurity,Software Eng,Hands-On,22.3,0.72,0.98,1.6,9,70.8,8.35,0.889,2.88,80.62,At-Risk,0
+STU070,Nadine Mahmoud,2,AI & ML,Data Science,Hands-On,14.1,0.9,0.51,2.04,7,75.0,5.63,1.0,2.87,63.25,Average,1
+STU071,Omar Kamel,3,Cybersecurity,Software Eng,Analytical,17.8,0.8,0.74,3.83,8,96.91,6.19,1.0,4.46,70.97,Dean's List,3
+STU072,Mariam Hafez,3,Data Science,Cybersecurity,Hands-On,15.9,0.81,1.0,1.78,11,71.53,6.32,1.0,2.93,76.9,At-Risk,0
+STU073,Nadine Rashad,4,Data Science,AI & ML,Analytical,14.1,1.0,0.8,3.51,13,90.4,4.65,1.0,4.12,75.45,Dean's List,3
+STU074,Hassan Nabil,4,Software Eng,Data Science,Hands-On,11.0,0.78,1.0,2.34,14,77.84,8.03,1.0,3.29,70.13,Average,1
+STU075,Maya Rashad,4,Data Science,Software Eng,Analytical,10.8,0.71,0.52,1.36,13,68.88,6.75,0.846,2.79,53.05,At-Risk,0
+STU076,Tarek Fouad,4,AI & ML,Software Eng,Analytical,22.0,0.78,0.78,1.77,14,72.39,4.39,1.0,2.76,76.37,At-Risk,0
+STU077,Ali Reda,4,Software Eng,AI & ML,Hands-On,19.8,0.65,0.55,2.28,14,77.71,5.32,1.0,3.24,62.35,Average,1
+STU078,Nadine Zaki,3,Data Science,AI & ML,Theoretical,16.8,0.97,0.8,2.7,9,82.29,5.91,1.0,3.72,77.55,Average,1
+STU079,Farah Nabil,3,AI & ML,Software Eng,Hands-On,10.3,0.83,0.48,3.06,9,85.14,3.26,1.0,3.93,55.47,Good,2
+STU080,Omar Rashad,4,AI & ML,Data Science,Hands-On,15.9,0.86,0.51,1.78,14,72.45,4.69,1.0,3.0,63.95,At-Risk,0
+STU081,Nour Lotfy,3,AI & ML,Data Science,Hands-On,15.9,0.85,0.88,2.88,10,83.76,4.63,1.0,3.63,74.7,Good,2
+STU082,Mariam Adel,4,AI & ML,Software Eng,Theoretical,16.1,0.78,0.82,2.91,14,84.81,6.12,1.0,3.43,70.68,Good,2
+STU083,Tarek Mansour,3,Data Science,Software Eng,Hands-On,17.3,0.79,0.68,2.87,10,84.25,7.07,1.0,3.65,68.23,Good,2
+STU084,Youssef Hassan,3,Software Eng,Data Science,Analytical,11.9,0.8,1.0,2.69,8,82.86,5.35,1.0,3.55,71.88,Average,1
+STU085,Mostafa Ibrahim,2,AI & ML,Data Science,Hands-On,10.3,0.89,0.74,3.78,7,96.27,7.42,1.0,4.56,65.37,Dean's List,3
+STU086,Habiba Reda,3,AI & ML,Data Science,Project-Based,13.9,0.81,0.71,3.2,8,87.21,5.58,1.0,3.91,65.87,Good,2
+STU087,Ali Fathy,3,Software Eng,Data Science,Theoretical,14.1,0.69,0.8,3.65,8,92.89,5.48,1.0,4.26,64.6,Dean's List,3
+STU088,Hassan Rashad,4,AI & ML,Data Science,Analytical,9.6,0.91,0.74,3.08,13,85.98,5.96,1.0,3.77,65.25,Good,2
+STU089,Seif Gamal,4,AI & ML,Software Eng,Theoretical,8.6,0.83,1.0,3.0,15,85.35,3.66,1.0,3.69,69.08,Good,2
+STU090,Youssef Hassan,3,Data Science,Cybersecurity,Hands-On,13.5,0.84,0.82,2.36,9,78.73,4.94,1.0,3.31,69.75,Average,1
+STU091,Amina Ibrahim,4,Software Eng,AI & ML,Analytical,15.0,0.92,0.74,3.25,13,87.48,5.99,1.0,3.77,71.9,Good,2
+STU092,Hassan Saeed,3,Cybersecurity,AI & ML,Hands-On,13.4,0.88,0.8,2.0,11,74.56,5.35,1.0,3.03,70.43,At-Risk,0
+STU093,Nadine Gamal,2,Software Eng,AI & ML,Hands-On,15.5,0.8,0.55,3.23,7,87.0,6.74,1.0,3.96,62.58,Good,2
+STU094,Karim Tawfik,4,Software Eng,Cybersecurity,Hands-On,23.1,0.86,1.0,3.5,14,90.82,4.82,1.0,3.87,87.05,Dean's List,3
+STU095,Malak Mahmoud,4,AI & ML,Data Science,Hands-On,7.3,0.91,0.33,0.54,14,60.25,8.91,0.429,2.15,50.27,At-Risk,0
+STU096,Adam Mahmoud,3,AI & ML,Cybersecurity,Hands-On,6.6,0.91,0.86,2.79,9,82.4,4.62,1.0,3.67,65.35,Good,2
+STU097,Seif El-Sayed,3,Data Science,Cybersecurity,Analytical,21.4,0.88,0.85,3.43,10,90.04,6.25,1.0,4.18,81.27,Dean's List,3
+STU098,Youssef Hassan,3,Software Eng,AI & ML,Analytical,19.8,0.82,0.73,2.99,8,85.18,6.43,1.0,3.41,73.7,Good,2
+STU099,Seif Tawfik,4,Software Eng,Data Science,Hands-On,15.0,0.85,1.0,1.67,14,71.44,6.81,1.0,2.86,77.25,At-Risk,0
+STU100,Yasmin El-Sayed,2,Data Science,AI & ML,Hands-On,14.1,0.94,0.66,2.63,7,81.3,4.66,1.0,3.4,69.15,Average,1
+STU101,Youssef Zaki,4,Data Science,AI & ML,Hands-On,12.9,0.73,0.9,1.91,13,73.71,5.62,1.0,3.28,67.6,At-Risk,0
+STU102,Hana Zaki,3,Data Science,Software Eng,Project-Based,23.5,0.79,0.77,3.5,11,91.01,7.31,1.0,4.0,78.17,Dean's List,3
+STU103,Seif Rashad,2,Data Science,AI & ML,Project-Based,14.9,0.93,0.91,3.5,7,89.64,6.36,1.0,3.76,77.23,Dean's List,3
+STU104,Rana Fouad,4,AI & ML,Cybersecurity,Analytical,21.8,0.91,0.74,2.31,15,78.33,6.03,1.0,3.26,79.48,Average,1
+STU105,Salma Adel,2,Data Science,Software Eng,Project-Based,12.9,0.79,0.73,3.09,7,85.73,3.55,1.0,3.96,64.6,Good,2
+STU106,Salma Fathy,3,Software Eng,Cybersecurity,Project-Based,13.3,0.83,0.74,1.56,11,69.68,6.06,1.0,2.95,66.77,At-Risk,0
+STU107,Ziad Fouad,2,Data Science,AI & ML,Theoretical,14.1,0.82,0.83,2.72,7,82.04,4.65,1.0,3.51,70.05,Average,1
+STU108,Maya Ibrahim,3,Cybersecurity,Software Eng,Project-Based,12.0,0.86,0.46,1.2,9,67.17,6.18,0.889,2.7,57.9,At-Risk,0
+STU109,Maya Ibrahim,4,Data Science,AI & ML,Project-Based,16.3,1.0,0.75,1.65,13,71.34,5.36,1.0,2.62,76.52,At-Risk,0
+STU110,Nour Ibrahim,3,Data Science,Cybersecurity,Hands-On,20.2,0.83,1.0,2.49,11,80.68,5.18,1.0,3.17,82.62,Average,1
+STU111,Nour Adel,4,Cybersecurity,Data Science,Project-Based,10.2,0.92,0.74,3.01,13,85.14,7.05,1.0,3.81,66.3,Good,2
+STU112,Ahmed Rashad,2,AI & ML,Cybersecurity,Project-Based,20.4,0.72,0.71,2.37,7,78.67,3.22,1.0,3.11,70.3,Average,1
+STU113,Hassan Nabil,3,AI & ML,Data Science,Project-Based,10.4,0.85,0.77,2.61,11,81.58,5.13,1.0,3.65,64.98,Average,1
+STU114,Farah Fouad,2,Software Eng,AI & ML,Project-Based,14.1,0.93,0.74,2.82,7,82.96,4.26,1.0,3.59,71.2,Good,2
+STU115,Nadine Mansour,2,AI & ML,Software Eng,Theoretical,25.3,0.76,0.67,2.49,7,80.53,2.9,1.0,3.49,76.22,Average,1
+STU116,Hana Kamel,4,AI & ML,Cybersecurity,Hands-On,16.7,0.78,0.86,2.95,13,84.34,4.57,1.0,3.68,72.58,Good,2
+STU117,Yassin Shaker,3,Data Science,Cybersecurity,Theoretical,21.5,0.77,0.96,2.59,10,81.14,3.69,1.0,3.41,80.83,Average,1
+STU118,Fares Kamel,4,AI & ML,Cybersecurity,Project-Based,14.8,0.79,0.75,2.33,12,78.7,4.56,1.0,3.21,67.42,Average,1
+STU119,Youssef Nabil,3,Data Science,AI & ML,Theoretical,14.1,0.76,0.76,2.17,10,76.9,4.67,1.0,3.2,65.85,Average,1
+STU120,Ziad Ibrahim,4,Cybersecurity,AI & ML,Theoretical,9.0,0.83,0.91,2.72,15,82.56,5.66,1.0,3.37,66.85,Average,1
+STU121,Omar Samir,3,AI & ML,Data Science,Project-Based,4.0,0.88,0.81,0.8,8,62.34,4.51,0.75,2.3,59.77,At-Risk,0
+STU122,Dina Gamal,3,AI & ML,Data Science,Hands-On,11.5,0.89,0.75,3.12,11,86.22,5.77,1.0,3.83,67.07,Good,2
+STU123,Tarek Fouad,4,Data Science,AI & ML,Project-Based,17.0,0.8,0.79,3.59,12,92.98,7.8,1.0,4.24,71.53,Dean's List,3
+STU124,Jana Ibrahim,3,Cybersecurity,AI & ML,Analytical,12.6,0.85,0.69,0.12,8,53.81,5.89,0.125,1.96,65.15,At-Risk,0
+STU125,Adam Hafez,4,Cybersecurity,Data Science,Theoretical,5.3,0.85,0.61,1.52,14,70.49,5.96,0.929,2.81,54.23,At-Risk,0
+STU126,Malak Nabil,4,Software Eng,Data Science,Hands-On,13.1,0.84,0.69,3.34,14,88.57,5.22,1.0,3.91,65.38,Good,2
+STU127,Karim Fathy,3,Data Science,AI & ML,Analytical,11.6,0.84,0.74,4.0,9,98.36,2.6,1.0,4.29,65.13,Dean's List,3
+STU128,Fares Kamel,3,Cybersecurity,AI & ML,Hands-On,7.1,1.0,0.59,0.41,9,57.38,10.41,0.222,2.26,60.98,At-Risk,0
+STU129,Fares Nabil,4,AI & ML,Cybersecurity,Hands-On,16.6,0.95,0.98,3.66,13,94.72,8.07,1.0,4.29,82.02,Dean's List,3
+STU130,Jana Adel,2,AI & ML,Software Eng,Hands-On,16.1,0.8,0.93,3.33,7,88.19,3.08,1.0,4.01,74.68,Good,2
+STU131,Youssef Shaker,4,Data Science,Cybersecurity,Analytical,16.9,0.74,0.85,3.41,12,89.11,4.13,1.0,3.85,71.12,Dean's List,3
+STU132,Yasmin Saeed,4,Cybersecurity,Software Eng,Theoretical,15.7,0.84,0.82,2.55,14,80.53,4.31,1.0,3.51,72.32,Average,1
+STU133,Amina Hassan,3,AI & ML,Cybersecurity,Hands-On,19.1,0.81,0.6,3.23,9,86.87,5.82,1.0,3.84,68.63,Good,2
+STU134,Nadine Fouad,3,Software Eng,AI & ML,Hands-On,21.3,0.97,0.74,4.0,9,99.97,0.1,1.0,4.4,81.0,Dean's List,3
+STU135,Ahmed Ibrahim,4,Software Eng,Cybersecurity,Hands-On,8.8,0.89,0.69,2.47,12,79.66,5.29,1.0,3.46,62.12,Average,1
+STU136,Salma Tawfik,3,Software Eng,Cybersecurity,Hands-On,17.2,0.9,0.63,2.37,10,78.38,5.5,1.0,3.19,70.47,Average,1
+STU137,Adam Adel,3,Data Science,Cybersecurity,Project-Based,12.5,0.83,1.0,3.93,10,96.31,3.56,1.0,4.13,73.63,Dean's List,3
+STU138,Adam Adel,4,AI & ML,Software Eng,Hands-On,14.4,0.82,0.73,1.89,13,73.16,6.51,1.0,2.84,67.4,At-Risk,0
+STU139,Dina Tawfik,3,Data Science,Cybersecurity,Hands-On,16.7,0.9,0.36,2.49,10,80.08,5.04,1.0,3.54,61.78,Average,1
+STU140,Farah Reda,4,Data Science,AI & ML,Hands-On,17.2,0.97,0.65,3.55,12,90.25,4.84,1.0,3.81,73.52,Dean's List,3
+STU141,Karim Mansour,2,AI & ML,Software Eng,Analytical,20.2,0.96,0.74,2.67,7,81.37,3.03,1.0,3.4,79.37,Average,1
+STU142,Salma Nabil,3,Cybersecurity,Software Eng,Theoretical,4.0,0.88,0.97,2.44,11,79.66,6.92,1.0,3.52,64.57,Average,1
+STU143,Jana Reda,4,Software Eng,Cybersecurity,Theoretical,7.0,0.71,0.83,2.98,13,84.95,6.64,1.0,3.42,57.92,Good,2
+STU144,Hassan Zaki,4,Software Eng,AI & ML,Hands-On,4.9,0.78,0.82,2.57,13,80.92,5.0,1.0,3.65,57.62,Average,1
+STU145,Rana Samir,4,Data Science,Cybersecurity,Hands-On,8.2,0.81,0.61,1.28,13,67.77,7.02,0.846,2.7,56.22,At-Risk,0
+STU146,Jana Hassan,3,Software Eng,AI & ML,Hands-On,11.1,0.89,0.6,0.74,8,62.95,6.16,0.625,2.76,62.1,At-Risk,0
+STU147,Amina Hafez,3,Software Eng,Cybersecurity,Project-Based,15.1,0.83,0.93,3.92,8,97.6,4.23,1.0,4.56,74.57,Dean's List,3
+STU148,Nadine Fouad,3,Software Eng,Data Science,Project-Based,9.9,0.84,0.63,2.69,10,81.26,6.15,1.0,3.54,59.85,Average,1
+STU149,Nadine Saeed,3,Data Science,AI & ML,Analytical,6.0,0.98,0.77,3.08,8,85.62,3.69,1.0,3.64,64.4,Good,2
+STU150,Jana Gamal,4,Data Science,Cybersecurity,Hands-On,14.3,0.75,0.69,0.58,15,60.5,6.86,0.467,2.71,63.63,At-Risk,0
+STU151,Khaled Saeed,3,Software Eng,Cybersecurity,Theoretical,9.3,0.88,0.66,1.04,9,65.78,4.73,0.778,2.77,61.45,At-Risk,0
+STU152,Khaled Fouad,3,Cybersecurity,Data Science,Hands-On,22.3,0.82,0.54,1.55,10,69.78,7.12,0.9,2.76,70.92,At-Risk,0
+STU153,Nadine El-Sayed,4,Software Eng,AI & ML,Project-Based,16.1,0.9,0.72,2.48,12,80.05,6.88,1.0,3.38,71.88,Average,1
+STU154,Habiba Fathy,4,Data Science,Cybersecurity,Project-Based,13.9,0.8,0.74,2.99,15,84.93,5.63,1.0,3.63,66.42,Good,2
+STU155,Dina Fathy,3,Cybersecurity,AI & ML,Hands-On,10.5,0.94,0.74,2.84,10,83.63,4.53,1.0,3.39,67.35,Good,2
+STU156,Laila Tawfik,3,AI & ML,Software Eng,Analytical,14.2,0.83,0.53,1.5,8,69.55,6.52,1.0,2.82,61.52,At-Risk,0
+STU157,Farah Gamal,4,Software Eng,Data Science,Hands-On,13.0,0.87,0.65,2.57,15,80.34,4.41,1.0,3.23,65.12,Average,1
+STU158,Ali Kamel,3,Cybersecurity,Software Eng,Project-Based,16.1,0.76,0.78,1.33,8,68.18,9.42,0.875,2.5,68.78,At-Risk,0
+STU159,Farah Ibrahim,3,AI & ML,Data Science,Hands-On,6.6,0.87,0.67,1.31,10,67.86,6.11,0.9,2.9,58.25,At-Risk,0
+STU160,Nadine Nabil,2,AI & ML,Cybersecurity,Analytical,13.9,0.74,0.56,1.83,7,72.03,4.43,1.0,2.93,58.92,At-Risk,0
+STU161,Tarek Mahmoud,3,Cybersecurity,Data Science,Theoretical,14.0,0.79,0.94,2.99,8,85.76,6.14,1.0,3.58,72.18,Good,2
+STU162,Hana Mahmoud,3,Data Science,AI & ML,Project-Based,8.9,0.59,0.74,0.93,10,64.59,9.59,0.6,2.42,53.23,At-Risk,0
+STU163,Ali Shaker,3,Data Science,AI & ML,Analytical,8.8,0.66,0.74,3.07,10,85.35,5.31,1.0,3.43,55.57,Good,2
+STU164,Tarek Nabil,3,Software Eng,Data Science,Theoretical,26.1,0.8,0.74,2.6,11,81.26,4.02,1.0,3.49,80.65,Average,1
+STU165,Hana Fathy,4,Software Eng,Cybersecurity,Hands-On,23.0,0.92,0.64,2.71,12,82.26,4.56,1.0,3.48,78.23,Average,1
+STU166,Yassin Kamel,3,AI & ML,Software Eng,Analytical,19.2,0.95,0.57,3.55,11,91.12,4.21,1.0,3.95,72.75,Dean's List,3
+STU167,Yassin Nabil,4,Cybersecurity,Data Science,Analytical,17.6,0.93,0.72,2.84,12,83.42,5.81,1.0,3.65,74.68,Good,2
+STU168,Khaled Hassan,4,AI & ML,Cybersecurity,Theoretical,11.7,0.93,0.79,2.36,13,78.68,6.08,1.0,3.32,69.9,Average,1
+STU169,Fares Mansour,2,AI & ML,Data Science,Theoretical,17.0,0.79,0.53,2.72,7,82.94,3.93,1.0,3.49,63.38,Average,1
+STU170,Nadine Lotfy,3,Data Science,AI & ML,Analytical,12.3,0.85,0.53,1.84,8,72.96,6.32,1.0,3.28,60.0,At-Risk,0
+STU171,Amina Lotfy,3,AI & ML,Cybersecurity,Hands-On,13.4,0.95,0.89,2.35,8,79.01,5.47,1.0,3.36,75.58,Average,1
+STU172,Omar Saeed,4,Data Science,AI & ML,Hands-On,17.2,0.82,0.46,1.46,12,69.91,8.15,0.917,2.63,62.57,At-Risk,0
+STU173,Dina Mahmoud,4,Cybersecurity,Data Science,Theoretical,13.0,0.82,0.79,1.1,14,66.91,6.52,0.786,2.59,67.57,At-Risk,0
+STU174,Nour Mansour,3,AI & ML,Software Eng,Analytical,14.7,0.86,0.67,1.81,8,73.19,5.51,1.0,3.4,67.35,At-Risk,0
+STU175,Yassin Adel,4,AI & ML,Cybersecurity,Theoretical,10.9,0.96,1.0,2.67,13,81.81,3.56,1.0,3.55,76.32,Average,1
+STU176,Habiba Rashad,3,Software Eng,Data Science,Hands-On,14.4,0.67,0.7,1.39,11,67.8,6.49,0.909,2.85,61.25,At-Risk,0
+STU177,Khaled Saeed,4,AI & ML,Data Science,Hands-On,16.4,1.0,0.74,3.57,13,91.65,4.5,1.0,4.25,76.33,Dean's List,3
+STU178,Fares Mansour,3,AI & ML,Software Eng,Analytical,27.6,0.87,0.62,3.22,10,87.37,4.68,1.0,4.05,81.25,Good,2
+STU179,Habiba El-Sayed,4,AI & ML,Software Eng,Analytical,14.1,0.88,0.7,2.67,14,81.18,3.08,1.0,3.31,68.25,Average,1
+STU180,Hana Ibrahim,2,Software Eng,AI & ML,Project-Based,12.0,0.78,0.74,3.41,7,89.81,5.66,1.0,4.1,63.5,Dean's List,3
+STU181,Amina Gamal,3,AI & ML,Cybersecurity,Hands-On,14.7,0.81,0.74,1.02,11,65.68,8.12,0.727,2.45,67.7,At-Risk,0
+STU182,Yasmin Tawfik,3,Software Eng,Data Science,Theoretical,15.8,0.58,0.56,3.27,10,88.52,3.85,1.0,3.86,55.53,Good,2
+STU183,Farah Mahmoud,4,Software Eng,Data Science,Project-Based,14.4,0.69,0.71,1.5,13,69.05,6.95,0.923,2.82,62.25,At-Risk,0
+STU184,Hassan Fathy,2,AI & ML,Cybersecurity,Analytical,19.2,0.84,0.94,2.37,7,78.33,6.14,1.0,3.13,80.0,Average,1
+STU185,Farah Rashad,4,Software Eng,Data Science,Project-Based,18.1,0.84,0.74,4.0,13,99.41,1.18,1.0,4.51,72.72,Dean's List,3
+STU186,Yassin Tawfik,3,Software Eng,Data Science,Project-Based,12.6,0.89,0.65,2.7,9,82.3,6.42,1.0,3.81,65.35,Average,1
+STU187,Dina Adel,2,Software Eng,Data Science,Project-Based,7.7,0.79,0.59,1.68,7,71.26,4.64,1.0,3.06,54.33,At-Risk,0
+STU188,Habiba Tawfik,4,Software Eng,Cybersecurity,Project-Based,11.2,0.76,0.79,2.28,14,77.81,5.91,1.0,3.34,63.37,Average,1
+STU189,Yassin Shaker,2,Data Science,Software Eng,Theoretical,9.6,0.84,0.36,1.67,7,71.17,6.38,1.0,2.76,51.4,At-Risk,0
+STU190,Youssef Saeed,3,AI & ML,Software Eng,Project-Based,13.4,0.85,0.94,3.08,9,86.39,6.17,1.0,3.97,73.58,Good,2
+STU191,Dina Hassan,3,AI & ML,Data Science,Analytical,4.1,0.91,0.73,2.81,8,82.52,3.46,1.0,3.54,58.53,Good,2
+STU192,Ahmed Ibrahim,3,Data Science,AI & ML,Project-Based,15.0,0.76,0.76,3.25,11,87.87,6.3,1.0,3.94,66.9,Good,2
+STU193,Mostafa El-Sayed,4,Cybersecurity,AI & ML,Project-Based,14.1,0.89,0.74,2.63,13,81.6,4.2,1.0,3.24,69.8,Average,1
+STU194,Yassin Zaki,4,AI & ML,Cybersecurity,Theoretical,18.8,0.89,0.88,3.26,14,88.2,6.25,1.0,3.84,79.48,Good,2
+STU195,Mostafa Shaker,2,Data Science,AI & ML,Project-Based,6.8,0.84,0.76,1.53,7,70.33,8.17,1.0,2.89,60.13,At-Risk,0
+STU196,Nadine Tawfik,3,Data Science,Cybersecurity,Analytical,16.6,0.82,0.45,2.61,9,80.73,2.52,1.0,3.54,61.57,Average,1
+STU197,Nour Lotfy,4,Data Science,Software Eng,Analytical,24.1,0.82,0.83,3.84,14,94.11,3.86,1.0,4.08,81.72,Dean's List,3
+STU198,Maya Fathy,4,Software Eng,Data Science,Theoretical,13.0,0.97,0.47,2.67,12,81.73,5.05,1.0,3.53,63.22,Average,1
+STU199,Hana Fouad,3,Software Eng,AI & ML,Project-Based,12.2,0.97,0.64,2.49,11,80.1,4.47,1.0,3.35,67.38,Average,1
+STU200,Habiba Rashad,3,Cybersecurity,Data Science,Analytical,13.6,0.84,0.78,2.69,9,81.57,6.58,1.0,3.37,68.67,Average,1
+STU201,Maya Saeed,2,AI & ML,Software Eng,Theoretical,13.8,0.75,0.7,3.03,7,84.77,2.17,1.0,3.74,63.35,Good,2
+STU202,Hassan Rashad,4,Software Eng,Data Science,Hands-On,7.4,0.81,0.74,1.89,15,73.73,6.4,1.0,3.11,59.18,At-Risk,0
+STU203,Ali Kamel,2,AI & ML,Software Eng,Project-Based,16.1,1.0,0.66,4.0,7,98.77,2.03,1.0,4.19,73.58,Dean's List,3
+STU204,Seif Rashad,4,AI & ML,Software Eng,Analytical,10.0,1.0,0.81,3.65,12,93.29,7.71,1.0,4.21,70.97,Dean's List,3
+STU205,Salma Samir,4,AI & ML,Cybersecurity,Hands-On,10.6,0.81,0.47,2.06,14,75.54,3.55,1.0,3.21,54.82,Average,1
+STU206,Nour Hafez,4,AI & ML,Data Science,Project-Based,15.3,0.65,0.92,3.87,15,96.89,5.66,1.0,4.13,68.2,Dean's List,3
+STU207,Maya Hassan,3,Cybersecurity,Data Science,Analytical,6.7,0.94,0.72,2.6,8,81.11,6.03,1.0,3.61,62.32,Average,1
+STU208,Karim El-Sayed,2,AI & ML,Data Science,Theoretical,15.9,0.8,0.72,2.45,7,79.27,2.3,1.0,3.3,68.15,Average,1
+STU209,Adam Gamal,4,Data Science,Software Eng,Hands-On,15.5,0.69,0.82,3.72,13,93.02,4.86,1.0,4.2,66.83,Dean's List,3
+STU210,Ahmed Mansour,4,Software Eng,AI & ML,Hands-On,14.2,0.77,0.76,2.31,14,77.72,6.92,1.0,3.23,66.32,Average,1
+STU211,Nour Kamel,3,Data Science,AI & ML,Project-Based,16.4,1.0,0.74,3.65,11,92.19,3.66,1.0,3.85,76.33,Dean's List,3
+STU212,Malak Mansour,4,Software Eng,Cybersecurity,Project-Based,14.1,0.92,0.85,2.11,13,76.55,5.64,1.0,3.16,74.15,Average,1
+STU213,Khaled Hafez,3,Data Science,Cybersecurity,Project-Based,17.4,0.81,0.95,3.68,8,95.36,8.17,1.0,4.14,77.15,Dean's List,3
+STU214,Rana Hassan,3,Cybersecurity,Software Eng,Project-Based,15.7,0.84,0.44,3.15,10,86.7,5.58,1.0,3.75,60.92,Good,2
+STU215,Laila Rashad,4,Data Science,AI & ML,Analytical,8.8,0.67,0.53,1.11,14,66.17,5.07,0.857,2.51,49.62,At-Risk,0
+STU216,Farah Reda,3,Cybersecurity,AI & ML,Hands-On,19.6,0.93,0.87,1.8,11,73.03,4.92,1.0,2.92,81.52,At-Risk,0
+STU217,Ali Adel,4,Data Science,Cybersecurity,Theoretical,19.5,0.87,0.73,1.85,13,73.66,4.53,1.0,3.09,75.1,At-Risk,0
+STU218,Ziad Samir,4,AI & ML,Software Eng,Analytical,18.0,0.64,0.71,2.61,15,80.64,4.99,1.0,3.37,64.7,Average,1
+STU219,Farah Mansour,4,Software Eng,Cybersecurity,Project-Based,10.7,0.84,0.75,2.92,12,84.44,5.59,1.0,3.77,64.38,Good,2
+STU220,Youssef Adel,3,Software Eng,Data Science,Hands-On,7.8,0.84,0.6,1.69,9,71.48,7.12,1.0,2.79,56.5,At-Risk,0
+STU221,Tarek Gamal,3,Data Science,Software Eng,Hands-On,16.4,0.89,0.92,3.51,9,90.52,2.55,1.0,3.8,77.88,Dean's List,3
+STU222,Rana Zaki,4,Cybersecurity,AI & ML,Hands-On,20.7,0.6,0.91,2.28,13,77.5,3.54,1.0,3.21,72.45,Average,1
+STU223,Habiba Reda,4,Data Science,Cybersecurity,Theoretical,18.4,0.9,0.65,2.55,12,80.86,5.03,1.0,3.53,72.47,Average,1
+STU224,Khaled Kamel,3,Software Eng,AI & ML,Analytical,11.9,0.82,0.87,2.11,9,75.76,4.85,1.0,3.27,68.68,Average,1
+STU225,Seif Saeed,4,Data Science,Software Eng,Theoretical,9.6,0.88,0.79,2.22,15,77.4,6.8,1.0,3.2,65.7,Average,1
+STU226,Nour Lotfy,4,Software Eng,AI & ML,Hands-On,14.1,0.81,0.74,3.29,13,88.22,5.44,1.0,3.78,67.0,Good,2
+STU227,Habiba Hafez,4,Software Eng,Cybersecurity,Theoretical,14.1,0.84,0.72,2.34,13,78.22,4.45,1.0,3.47,67.45,Average,1
+STU228,Omar Adel,3,Data Science,Software Eng,Analytical,12.0,0.8,0.62,3.19,10,87.36,6.36,1.0,3.79,60.6,Good,2
+STU229,Ziad Rashad,3,AI & ML,Software Eng,Project-Based,15.2,0.71,0.81,2.39,8,78.99,3.89,1.0,3.51,66.88,Average,1
+STU230,Yasmin Mansour,2,Cybersecurity,Data Science,Analytical,15.4,0.91,0.7,1.56,7,70.47,6.73,1.0,2.44,70.82,At-Risk,0
+STU231,Eyad Hafez,3,Data Science,AI & ML,Hands-On,13.7,0.72,0.81,3.71,9,93.36,5.57,1.0,4.34,65.48,Dean's List,3
+STU232,Eyad Nabil,3,AI & ML,Data Science,Hands-On,11.0,0.83,1.0,2.91,8,84.68,7.36,1.0,3.7,71.88,Good,2
+STU233,Seif Shaker,4,Software Eng,Data Science,Analytical,16.1,0.8,0.74,3.49,13,90.23,4.84,1.0,3.93,68.98,Dean's List,3
+STU234,Mostafa Gamal,3,AI & ML,Software Eng,Theoretical,8.3,0.95,1.0,3.12,11,86.55,4.87,1.0,3.53,72.93,Good,2
+STU235,Mostafa Fouad,4,Cybersecurity,Data Science,Analytical,21.9,0.87,0.74,3.76,14,95.44,5.59,1.0,4.11,78.2,Dean's List,3
+STU236,Eyad Hafez,4,Data Science,Cybersecurity,Analytical,14.0,0.67,0.95,3.12,12,86.52,5.85,1.0,3.79,68.28,Good,2
+STU237,Dina Kamel,3,AI & ML,Cybersecurity,Analytical,6.6,0.75,0.65,1.7,11,71.38,7.03,1.0,2.92,53.45,At-Risk,0
+STU238,Fares Nabil,2,Cybersecurity,AI & ML,Project-Based,14.1,0.84,0.51,1.52,7,69.46,5.7,1.0,2.47,61.15,At-Risk,0
+STU239,Yasmin Mahmoud,3,Software Eng,Data Science,Theoretical,11.3,0.86,0.61,3.67,8,92.36,3.86,1.0,4.22,61.58,Dean's List,3
+STU240,Maya Shaker,4,AI & ML,Data Science,Analytical,4.0,0.68,0.6,1.23,12,66.81,6.6,0.917,2.85,46.47,At-Risk,0
+STU241,Fares Fouad,4,AI & ML,Cybersecurity,Hands-On,17.4,0.88,0.74,3.69,13,92.76,4.51,1.0,4.0,73.3,Dean's List,3
+STU242,Ali Adel,3,AI & ML,Data Science,Project-Based,13.9,0.99,0.52,2.64,11,81.25,5.25,1.0,3.47,66.47,Average,1
+STU243,Eyad Lotfy,3,AI & ML,Cybersecurity,Project-Based,10.6,0.74,0.58,2.08,8,75.72,8.24,1.0,3.1,55.67,Average,1
+STU244,Yasmin Gamal,4,AI & ML,Cybersecurity,Hands-On,13.8,0.84,0.98,1.51,12,69.72,2.7,1.0,3.02,74.9,At-Risk,0
+STU245,Khaled Fouad,3,Software Eng,Data Science,Hands-On,13.2,0.8,0.67,1.96,9,74.68,3.13,1.0,3.04,63.5,At-Risk,0
+STU246,Seif Hafez,3,AI & ML,Data Science,Hands-On,14.6,0.83,0.79,2.44,10,79.26,2.65,1.0,3.37,69.78,Average,1
+STU247,Mariam Rashad,3,Data Science,AI & ML,Analytical,12.2,0.77,0.9,3.32,11,88.5,4.34,1.0,3.87,68.18,Good,2
+STU248,Ahmed Shaker,4,AI & ML,Software Eng,Hands-On,13.7,0.69,0.65,1.65,12,70.45,7.78,1.0,2.78,59.63,At-Risk,0
+STU249,Nadine Fathy,3,Software Eng,Cybersecurity,Hands-On,12.5,0.89,0.64,2.33,10,78.89,5.19,1.0,3.13,64.93,Average,1
+STU250,Salma Mahmoud,3,AI & ML,Software Eng,Hands-On,13.2,0.92,0.68,3.33,9,88.18,6.51,1.0,3.87,68.0,Good,2
+STU251,Salma Zaki,4,AI & ML,Software Eng,Hands-On,8.0,0.86,0.78,1.8,14,72.5,5.53,1.0,2.74,62.83,At-Risk,0
+STU252,Eyad Fouad,2,AI & ML,Software Eng,Theoretical,14.8,0.88,0.75,2.68,7,82.06,2.99,1.0,3.47,70.57,Average,1
+STU253,Tarek Fouad,4,Cybersecurity,Software Eng,Analytical,16.5,0.89,0.68,3.75,15,94.53,6.95,1.0,4.16,70.8,Dean's List,3
+STU254,Yasmin Zaki,3,AI & ML,Software Eng,Analytical,19.7,0.89,0.78,3.11,8,86.44,4.89,1.0,3.62,77.53,Good,2
+STU255,Farah Kamel,4,Data Science,Cybersecurity,Analytical,4.4,1.0,0.78,3.83,14,95.95,5.02,1.0,4.11,63.53,Dean's List,3
+STU256,Ziad El-Sayed,4,AI & ML,Software Eng,Analytical,13.6,1.0,0.69,3.22,13,87.48,6.61,1.0,3.75,71.57,Good,2
+STU257,Jana Fouad,4,Cybersecurity,AI & ML,Analytical,11.5,0.69,0.92,2.8,13,82.65,4.36,1.0,3.53,65.17,Good,2
+STU258,Eyad Adel,3,Software Eng,Cybersecurity,Hands-On,13.9,0.84,0.74,3.42,11,89.93,6.82,1.0,3.83,67.82,Dean's List,3
+STU259,Hana Shaker,4,Software Eng,AI & ML,Hands-On,7.5,0.97,0.81,1.26,15,67.15,7.13,0.8,2.67,67.0,At-Risk,0
+STU260,Hana Zaki,4,Data Science,Software Eng,Hands-On,13.1,0.8,0.71,1.88,14,74.14,4.74,1.0,3.21,64.58,At-Risk,0
+STU261,Nour Fouad,3,AI & ML,Software Eng,Analytical,9.3,0.97,0.81,1.96,10,74.78,3.47,1.0,3.2,69.1,At-Risk,0
+STU262,Malak Zaki,4,Software Eng,Cybersecurity,Hands-On,17.1,0.78,1.0,3.44,13,90.02,6.14,1.0,3.96,77.25,Dean's List,3
+STU263,Nour Rashad,2,AI & ML,Cybersecurity,Hands-On,15.9,0.76,0.92,2.91,7,83.66,5.41,1.0,3.71,72.75,Good,2
+STU264,Rana Saeed,3,AI & ML,Software Eng,Hands-On,14.8,0.75,0.76,2.3,9,78.37,5.97,1.0,3.26,66.32,Average,1
+STU265,Jana Hafez,3,Software Eng,AI & ML,Analytical,9.6,0.96,0.7,1.22,9,66.74,4.47,0.889,2.37,65.8,At-Risk,0
+STU266,Youssef El-Sayed,4,Data Science,AI & ML,Analytical,9.8,0.9,0.74,2.08,15,76.07,4.23,1.0,3.13,65.13,Average,1
+STU267,Dina Samir,2,AI & ML,Cybersecurity,Analytical,8.7,0.8,0.65,2.68,7,81.57,4.09,1.0,3.69,57.65,Average,1
+STU268,Laila Nabil,3,Cybersecurity,Software Eng,Hands-On,14.5,0.88,0.64,3.18,9,86.41,4.58,1.0,4.06,66.92,Good,2
+STU269,Fares Fathy,2,Cybersecurity,AI & ML,Hands-On,14.6,0.81,0.79,2.57,7,80.41,7.08,1.0,3.53,69.08,Average,1
+STU270,Adam Zaki,3,AI & ML,Software Eng,Analytical,8.7,0.6,0.98,1.92,9,74.41,5.04,1.0,3.22,60.55,At-Risk,0
+STU271,Ahmed Fouad,3,AI & ML,Data Science,Analytical,11.9,0.81,0.79,2.73,10,81.86,2.71,1.0,3.81,65.93,Average,1
+STU272,Mariam Hassan,3,Data Science,Cybersecurity,Analytical,12.8,0.89,0.71,3.3,8,87.62,4.02,1.0,4.05,67.38,Good,2
+STU273,Youssef Fouad,2,AI & ML,Data Science,Hands-On,15.7,0.81,0.83,3.77,7,94.7,6.4,1.0,4.26,71.57,Dean's List,3
+STU274,Karim Shaker,3,Software Eng,Cybersecurity,Project-Based,10.3,0.56,0.63,2.51,11,79.94,5.33,1.0,3.51,50.52,Average,1
+STU275,Fares Fathy,4,AI & ML,Data Science,Hands-On,10.8,0.78,0.62,1.94,12,74.68,5.79,1.0,3.1,58.5,At-Risk,0
+STU276,Youssef Adel,2,Software Eng,Data Science,Theoretical,11.4,0.88,0.88,3.47,7,88.73,4.61,1.0,3.84,70.5,Dean's List,3
+STU277,Mariam Fathy,3,AI & ML,Data Science,Hands-On,11.4,0.95,0.78,2.19,11,77.05,6.33,1.0,3.19,69.95,Average,1
+STU278,Malak Adel,3,Software Eng,Data Science,Project-Based,16.7,0.59,1.0,3.03,8,85.64,5.96,1.0,3.8,70.13,Good,2
+STU279,Hassan Reda,4,Data Science,Cybersecurity,Analytical,19.2,0.83,0.66,1.54,14,70.39,5.88,0.929,2.79,71.25,At-Risk,0
+STU280,Amina Fouad,3,Software Eng,AI & ML,Theoretical,18.1,0.82,0.72,3.61,9,91.97,6.68,1.0,4.13,71.42,Dean's List,3
+STU281,Salma Mansour,4,Cybersecurity,Software Eng,Theoretical,9.3,0.91,0.73,0.95,15,63.5,4.6,0.8,2.57,64.6,At-Risk,0
+STU282,Tarek Hafez,3,AI & ML,Software Eng,Project-Based,22.8,1.0,0.44,1.99,8,74.81,5.48,1.0,3.18,74.8,At-Risk,0
+STU283,Omar Gamal,4,Data Science,AI & ML,Project-Based,18.2,0.89,0.9,3.65,15,92.65,4.71,1.0,4.04,79.38,Dean's List,3
+STU284,Adam Gamal,3,AI & ML,Data Science,Hands-On,15.8,0.76,0.74,2.98,9,85.21,4.84,1.0,3.67,67.23,Good,2
+STU285,Amina Fouad,3,Cybersecurity,AI & ML,Analytical,12.7,0.99,0.86,2.72,9,82.03,4.63,1.0,3.3,75.27,Average,1
+STU286,Eyad Fathy,3,Data Science,Cybersecurity,Project-Based,6.6,0.64,0.65,1.64,10,70.85,7.93,1.0,2.84,49.6,At-Risk,0
+STU287,Amina Saeed,3,Software Eng,Cybersecurity,Hands-On,12.7,0.66,0.78,2.2,8,76.9,9.05,1.0,3.26,61.32,Average,1
+STU288,Khaled Samir,3,Data Science,Software Eng,Hands-On,21.4,0.9,0.74,3.36,8,89.06,3.34,1.0,4.3,78.67,Good,2
+STU289,Khaled Mahmoud,4,Data Science,Cybersecurity,Theoretical,13.4,0.8,0.92,2.14,12,75.97,5.34,1.0,3.15,71.23,Average,1
+STU290,Jana Reda,2,Data Science,Software Eng,Hands-On,13.5,0.83,0.7,2.99,7,85.26,7.1,1.0,3.96,65.8,Good,2
+STU291,Yasmin Zaki,4,AI & ML,Data Science,Project-Based,14.0,0.91,0.85,2.36,14,78.51,5.81,1.0,3.21,73.68,Average,1
+STU292,Mostafa Zaki,3,AI & ML,Cybersecurity,Project-Based,13.6,0.69,0.8,1.65,8,70.84,5.24,1.0,2.72,64.02,At-Risk,0
+STU293,Omar Gamal,4,AI & ML,Cybersecurity,Hands-On,15.2,0.93,0.7,3.5,14,90.1,3.75,1.0,4.03,71.28,Dean's List,3
+STU294,Salma Nabil,4,AI & ML,Cybersecurity,Analytical,12.4,0.97,0.49,1.89,14,73.51,3.52,1.0,3.11,63.12,At-Risk,0
+STU295,Omar Hafez,2,Data Science,Cybersecurity,Hands-On,10.7,0.86,0.76,1.24,7,68.71,7.76,0.714,2.83,65.38,At-Risk,0
+STU296,Maya Shaker,3,Data Science,Cybersecurity,Analytical,15.9,0.83,0.51,3.02,9,85.23,5.91,1.0,3.7,62.9,Good,2
+STU297,Yasmin Lotfy,4,Cybersecurity,AI & ML,Hands-On,15.4,0.93,0.92,1.9,13,73.25,6.18,1.0,2.82,78.12,At-Risk,0
+STU298,Nadine Saeed,2,AI & ML,Cybersecurity,Analytical,14.1,0.84,0.79,2.28,7,78.3,3.36,1.0,3.5,69.55,Average,1
+STU299,Mostafa Rashad,3,AI & ML,Data Science,Analytical,18.0,0.82,0.89,2.19,9,76.51,7.39,1.0,3.18,76.4,Average,1
+STU300,Hassan Shaker,2,Software Eng,Cybersecurity,Hands-On,10.5,0.89,0.56,3.6,7,90.71,3.87,1.0,4.33,60.2,Dean's List,3
+STU301,Youssef Mahmoud,4,AI & ML,Data Science,Analytical,13.3,0.84,0.71,2.67,14,81.69,6.39,1.0,3.54,66.22,Average,1
+STU302,Yassin Nabil,2,AI & ML,Data Science,Project-Based,5.1,0.73,0.66,1.33,7,67.26,4.15,1.0,2.94,51.3,At-Risk,0
+STU303,Khaled Mansour,2,Data Science,Software Eng,Analytical,12.8,0.93,0.7,3.03,7,86.11,3.27,1.0,3.93,68.48,Good,2
+STU304,Khaled Samir,3,Software Eng,Cybersecurity,Hands-On,13.7,0.89,0.75,3.8,10,94.2,4.7,1.0,4.09,69.63,Dean's List,3
+STU305,Seif Tawfik,2,AI & ML,Data Science,Hands-On,16.2,0.74,0.79,3.08,7,85.84,7.38,1.0,3.84,68.5,Good,2
+STU306,Youssef Nabil,4,Cybersecurity,Data Science,Analytical,17.3,0.78,0.61,1.91,15,73.75,6.88,1.0,3.0,65.78,At-Risk,0
+STU307,Jana Tawfik,4,Software Eng,AI & ML,Hands-On,6.4,0.64,0.72,1.56,13,70.41,6.17,1.0,2.8,51.47,At-Risk,0
+STU308,Khaled Reda,4,AI & ML,Software Eng,Hands-On,8.3,0.95,0.91,2.2,13,76.98,4.27,1.0,3.29,70.23,Average,1
+STU309,Nadine Mansour,3,Software Eng,AI & ML,Hands-On,19.4,0.93,0.79,3.78,8,94.94,5.76,1.0,4.53,78.88,Dean's List,3
+STU310,Amina Kamel,2,AI & ML,Cybersecurity,Theoretical,20.4,0.84,0.8,1.57,7,70.37,4.03,1.0,2.74,77.2,At-Risk,0
+STU311,Mostafa Nabil,3,Data Science,Cybersecurity,Hands-On,9.5,0.93,0.77,3.52,8,91.08,5.24,1.0,4.08,66.73,Dean's List,3
+STU312,Nadine Shaker,4,AI & ML,Software Eng,Analytical,17.5,0.98,0.75,2.67,14,81.44,4.5,1.0,3.61,77.22,Average,1
+STU313,Jana Lotfy,3,Software Eng,Cybersecurity,Hands-On,21.7,0.8,0.62,3.96,8,97.92,3.15,1.0,4.15,71.92,Dean's List,3
+STU314,Salma Mahmoud,4,Cybersecurity,Software Eng,Project-Based,15.4,0.8,0.74,3.58,15,90.96,5.71,1.0,3.98,68.17,Dean's List,3
+STU315,Eyad Adel,3,Data Science,AI & ML,Analytical,14.1,0.76,1.0,2.55,9,80.36,4.43,1.0,3.66,73.05,Average,1
+STU316,Maya Mahmoud,4,AI & ML,Cybersecurity,Analytical,16.7,0.96,0.89,1.19,13,66.98,5.87,0.846,2.89,79.78,At-Risk,0
+STU317,Ahmed Hassan,3,Software Eng,AI & ML,Project-Based,15.0,0.87,0.92,2.83,11,83.75,5.95,1.0,3.58,75.55,Good,2
+STU318,Karim Shaker,4,Data Science,Cybersecurity,Project-Based,24.1,0.94,0.82,3.93,12,97.42,3.57,1.0,4.27,85.62,Dean's List,3
+STU319,Ahmed Adel,4,Data Science,Cybersecurity,Project-Based,19.6,0.58,1.0,2.33,12,77.73,6.55,1.0,3.47,73.17,Average,1
+STU320,Farah Shaker,3,Data Science,Cybersecurity,Hands-On,17.5,0.88,0.83,2.79,8,82.7,4.52,1.0,3.5,76.12,Good,2
+STU321,Hana Nabil,3,Data Science,Cybersecurity,Analytical,14.1,0.77,1.0,2.36,11,78.95,5.04,1.0,3.4,73.4,Average,1
+STU322,Mostafa Mahmoud,3,Software Eng,AI & ML,Project-Based,13.7,0.78,0.71,3.38,10,88.95,5.15,1.0,3.79,64.58,Good,2
+STU323,Jana Samir,3,Data Science,Software Eng,Project-Based,15.9,0.95,0.53,3.69,11,95.67,7.01,1.0,4.48,67.7,Dean's List,3
+STU324,Omar Shaker,3,Software Eng,Cybersecurity,Theoretical,19.6,0.68,0.86,3.18,11,87.02,3.84,1.0,3.73,72.47,Good,2
+STU325,Hana Shaker,3,Software Eng,Cybersecurity,Project-Based,15.2,0.82,0.88,3.97,10,96.79,2.97,1.0,4.45,72.83,Dean's List,3
+STU326,Mostafa Mansour,2,Data Science,Software Eng,Theoretical,14.1,0.8,0.74,2.6,7,80.83,6.84,1.0,3.19,66.65,Average,1
+STU327,Karim Mahmoud,4,AI & ML,Data Science,Hands-On,18.6,0.84,0.77,2.39,12,79.04,4.39,1.0,3.23,74.2,Average,1
+STU328,Salma Tawfik,3,AI & ML,Data Science,Theoretical,18.8,1.0,0.86,3.37,8,87.96,5.1,1.0,3.91,82.73,Good,2
+STU329,Rana Fouad,4,Software Eng,Cybersecurity,Project-Based,20.1,0.96,0.54,3.12,12,86.16,5.32,1.0,3.68,73.25,Good,2
+STU330,Nadine Fathy,2,AI & ML,Data Science,Theoretical,8.8,0.83,0.94,3.06,7,85.9,3.52,1.0,3.77,67.52,Good,2
+STU331,Jana Adel,4,AI & ML,Data Science,Theoretical,12.0,0.75,0.74,3.72,15,92.88,4.66,1.0,4.03,62.45,Dean's List,3
+STU332,Ziad Reda,3,AI & ML,Software Eng,Theoretical,14.1,0.81,0.66,0.47,9,59.16,10.21,0.333,2.0,64.6,At-Risk,0
+STU333,Karim Reda,3,AI & ML,Cybersecurity,Project-Based,5.8,0.97,1.0,1.75,10,72.33,6.15,1.0,2.91,70.72,At-Risk,0
+STU334,Omar Mansour,4,Data Science,Cybersecurity,Hands-On,8.9,0.91,0.97,2.29,13,78.05,4.62,1.0,3.38,71.33,Average,1
+STU335,Hassan Samir,3,Software Eng,Data Science,Project-Based,16.8,0.91,0.77,2.23,8,76.65,3.87,1.0,3.18,74.55,Average,1
+STU336,Salma Mahmoud,4,AI & ML,Cybersecurity,Analytical,23.2,0.85,0.82,3.63,15,92.81,4.76,1.0,3.93,81.42,Dean's List,3
+STU337,Amina Fouad,3,Cybersecurity,Software Eng,Hands-On,17.6,0.9,0.94,2.45,11,79.16,4.43,1.0,3.33,80.23,Average,1
+STU338,Laila El-Sayed,4,Cybersecurity,Data Science,Theoretical,20.7,0.75,0.47,2.62,13,81.77,5.81,1.0,3.65,64.5,Average,1
+STU339,Jana Tawfik,4,Data Science,Software Eng,Analytical,11.0,0.81,0.84,2.91,14,84.28,6.3,1.0,3.53,66.38,Good,2
+STU340,Eyad Shaker,3,Data Science,Cybersecurity,Analytical,19.0,0.75,0.74,3.31,8,88.05,3.29,1.0,3.68,70.62,Good,2
+STU341,Eyad Saeed,3,AI & ML,Cybersecurity,Analytical,18.3,0.85,0.7,3.0,8,84.74,3.32,1.0,3.69,72.1,Good,2
+STU342,Jana Lotfy,4,AI & ML,Cybersecurity,Hands-On,12.4,0.93,0.66,0.92,15,63.45,6.54,0.733,2.61,66.82,At-Risk,0
+STU343,Ahmed Rashad,3,Data Science,AI & ML,Hands-On,9.4,0.86,0.81,2.87,8,83.45,4.15,1.0,3.61,65.37,Good,2
+STU344,Eyad Hassan,2,Data Science,Cybersecurity,Hands-On,12.2,0.64,0.72,3.9,7,96.11,3.62,1.0,4.39,58.23,Dean's List,3
+STU345,Dina Rashad,4,Data Science,Software Eng,Analytical,18.9,1.0,0.74,2.83,13,83.25,5.48,1.0,3.72,79.25,Good,2
+STU346,Khaled Adel,3,Cybersecurity,Data Science,Analytical,21.5,0.99,0.74,2.59,10,81.23,6.54,1.0,3.46,81.93,Average,1
+STU347,Yasmin El-Sayed,2,Cybersecurity,Software Eng,Analytical,22.8,0.79,0.89,2.18,7,77.59,5.99,1.0,3.29,80.95,Average,1
+STU348,Mostafa Mansour,3,Data Science,Cybersecurity,Hands-On,18.3,0.97,0.85,3.15,9,86.51,5.11,1.0,3.88,80.8,Good,2
+STU349,Yassin Fathy,3,Software Eng,Cybersecurity,Project-Based,11.2,0.85,0.63,3.14,11,86.59,5.95,1.0,3.77,61.72,Good,2
+STU350,Ahmed Gamal,4,Cybersecurity,Software Eng,Hands-On,11.8,0.87,0.57,2.22,13,76.96,6.2,1.0,3.14,61.32,Average,1
+STU351,Ziad Adel,4,AI & ML,Software Eng,Hands-On,7.1,0.67,0.8,0.96,15,63.81,9.25,0.667,2.47,55.73,At-Risk,0
+STU352,Farah Reda,3,Cybersecurity,AI & ML,Hands-On,8.6,0.87,0.84,1.09,9,64.8,5.74,0.889,2.53,65.68,At-Risk,0
+STU353,Nour Lotfy,3,AI & ML,Cybersecurity,Theoretical,21.0,0.82,1.0,3.11,11,86.0,4.56,1.0,3.77,83.2,Good,2
+STU354,Seif Tawfik,4,Data Science,Cybersecurity,Project-Based,5.6,0.8,0.69,1.66,14,71.69,5.11,1.0,2.69,55.23,At-Risk,0
+STU355,Amina Samir,4,Cybersecurity,Data Science,Project-Based,17.8,0.94,0.72,3.55,13,91.48,5.33,1.0,4.07,75.27,Dean's List,3
+STU356,Ali Saeed,4,AI & ML,Cybersecurity,Analytical,14.7,0.86,0.75,3.84,12,96.18,6.09,1.0,4.25,69.75,Dean's List,3
+STU357,Mariam Fouad,3,Cybersecurity,Data Science,Analytical,11.2,0.78,0.53,1.76,9,72.3,3.65,1.0,3.08,56.27,At-Risk,0
+STU358,Nour Kamel,4,Software Eng,Cybersecurity,Project-Based,11.0,0.83,0.65,2.65,13,81.73,4.73,1.0,3.47,61.38,Average,1
+STU359,Mostafa Lotfy,4,AI & ML,Cybersecurity,Hands-On,9.3,0.87,0.86,1.31,13,67.15,2.89,1.0,2.91,67.1,At-Risk,0
+STU360,Mariam Fathy,4,AI & ML,Software Eng,Project-Based,7.7,0.93,0.43,1.41,14,68.59,5.95,0.929,2.66,54.43,At-Risk,0
+STU361,Laila El-Sayed,4,Software Eng,AI & ML,Project-Based,5.2,0.77,0.67,2.34,15,77.76,4.82,1.0,3.4,53.12,Average,1
+STU362,Nadine Mahmoud,4,Software Eng,AI & ML,Hands-On,16.3,0.87,0.72,2.84,13,83.35,5.93,1.0,3.47,71.07,Good,2
+STU363,Khaled Zaki,4,AI & ML,Cybersecurity,Hands-On,14.1,0.82,0.72,2.66,12,81.58,3.34,1.0,3.61,66.75,Average,1
+STU364,Hana Hafez,3,Software Eng,AI & ML,Hands-On,14.5,0.91,0.69,3.64,9,91.81,4.91,1.0,4.11,69.47,Dean's List,3
+STU365,Khaled Nabil,3,Data Science,Software Eng,Hands-On,7.8,1.0,0.89,3.8,11,93.76,3.29,1.0,4.02,70.8,Dean's List,3
+STU366,Ahmed Fouad,4,Software Eng,AI & ML,Hands-On,16.5,0.89,0.85,4.0,14,97.94,2.63,1.0,4.31,75.9,Dean's List,3
+STU367,Tarek Adel,4,AI & ML,Cybersecurity,Hands-On,12.6,0.7,0.67,3.05,12,85.22,3.5,1.0,3.56,59.3,Good,2
+STU368,Adam Fouad,4,Software Eng,Data Science,Project-Based,23.6,0.91,0.74,3.54,13,91.16,6.22,1.0,4.09,81.58,Dean's List,3
+STU369,Ahmed Samir,3,AI & ML,Data Science,Analytical,14.6,0.84,0.74,2.77,8,82.55,5.9,1.0,3.7,68.63,Good,2
+STU370,Adam Tawfik,4,Data Science,Cybersecurity,Project-Based,20.8,0.87,0.77,3.58,12,93.24,6.77,1.0,4.06,77.82,Dean's List,3
+STU371,Hana Rashad,3,AI & ML,Software Eng,Hands-On,15.5,1.0,0.66,1.92,8,74.03,6.29,1.0,3.16,72.88,At-Risk,0
+STU372,Jana Fathy,4,Software Eng,Cybersecurity,Project-Based,16.0,0.74,0.91,1.76,15,72.65,6.66,1.0,2.91,71.87,At-Risk,0
+STU373,Rana Tawfik,2,AI & ML,Data Science,Analytical,15.9,0.85,0.85,2.23,7,77.29,4.35,1.0,3.24,73.8,Average,1
+STU374,Mostafa Gamal,4,Software Eng,AI & ML,Project-Based,9.7,0.84,0.74,3.87,12,96.98,4.59,1.0,4.27,62.92,Dean's List,3
+STU375,Hassan Hassan,3,Data Science,Software Eng,Hands-On,19.5,0.86,0.94,3.81,10,96.41,5.59,1.0,4.42,81.05,Dean's List,3
+STU376,Seif El-Sayed,3,Cybersecurity,Data Science,Hands-On,20.5,0.73,0.49,2.14,9,77.13,6.65,1.0,3.54,64.17,Average,1
+STU377,Laila Mansour,4,Software Eng,AI & ML,Project-Based,16.5,0.84,1.0,3.95,13,96.82,3.55,1.0,4.36,78.65,Dean's List,3
+STU378,Fares Hassan,2,Cybersecurity,AI & ML,Hands-On,15.4,0.79,0.67,1.58,7,69.49,3.96,1.0,3.0,65.72,At-Risk,0
+STU379,Yassin Reda,4,AI & ML,Software Eng,Analytical,15.5,0.62,0.54,3.89,14,94.68,3.45,1.0,4.19,55.98,Dean's List,3
+STU380,Rana Fathy,3,Cybersecurity,AI & ML,Analytical,14.1,0.71,0.71,2.92,8,84.31,5.25,1.0,3.72,62.6,Good,2
+STU381,Mostafa Rashad,4,Software Eng,Cybersecurity,Project-Based,14.4,0.8,0.66,3.32,15,87.9,4.73,1.0,3.83,64.6,Good,2
+STU382,Ali Nabil,3,AI & ML,Data Science,Hands-On,12.0,0.93,0.74,2.81,8,82.84,5.0,1.0,3.72,68.75,Good,2
+STU383,Farah Nabil,3,AI & ML,Data Science,Analytical,16.4,0.76,0.6,3.53,9,91.59,6.9,1.0,4.0,63.73,Dean's List,3
+STU384,Yassin Gamal,4,Cybersecurity,Data Science,Theoretical,13.6,0.81,0.69,2.29,15,78.35,5.54,1.0,3.02,64.92,Average,1
+STU385,Laila Adel,3,AI & ML,Software Eng,Project-Based,13.2,0.83,0.6,2.02,9,74.49,4.64,1.0,2.97,62.45,Average,1
+STU386,Mariam Reda,4,Cybersecurity,AI & ML,Project-Based,15.8,0.81,0.75,1.69,13,71.53,4.98,1.0,2.97,69.28,At-Risk,0
+STU387,Fares Lotfy,3,Data Science,Software Eng,Analytical,17.7,0.88,0.52,2.25,8,77.15,5.01,1.0,3.19,67.05,Average,1
+STU388,Ahmed Lotfy,4,Cybersecurity,Data Science,Analytical,15.8,0.84,0.45,3.22,12,87.66,5.64,1.0,3.72,61.33,Good,2
+STU389,Ahmed Fouad,4,Data Science,Cybersecurity,Analytical,14.9,0.85,0.9,3.5,13,90.42,4.93,1.0,3.8,74.13,Dean's List,3
+STU390,Jana Gamal,4,Data Science,AI & ML,Hands-On,12.2,0.79,0.92,2.94,12,84.57,5.5,1.0,3.67,69.48,Good,2
+STU391,Amina Hafez,3,AI & ML,Cybersecurity,Project-Based,17.6,0.93,0.81,3.44,11,89.56,5.28,1.0,4.14,77.38,Dean's List,3
+STU392,Malak Rashad,4,Data Science,Cybersecurity,Analytical,18.3,0.93,0.62,3.39,12,89.8,5.46,1.0,3.86,72.5,Good,2
+STU393,Fares Fathy,3,Cybersecurity,AI & ML,Project-Based,8.7,0.66,0.8,3.29,11,89.16,6.29,1.0,3.65,57.25,Good,2
+STU394,Fares Shaker,4,Cybersecurity,Data Science,Hands-On,14.9,1.0,0.65,3.4,13,89.46,5.78,1.0,4.02,71.88,Good,2
+STU395,Ahmed Tawfik,3,AI & ML,Cybersecurity,Analytical,13.4,0.64,0.54,1.45,11,69.07,5.61,1.0,2.84,54.23,At-Risk,0
+STU396,Malak Samir,4,AI & ML,Software Eng,Project-Based,15.4,0.86,0.79,1.74,12,72.2,4.09,1.0,3.19,71.77,At-Risk,0
+STU397,Salma Saeed,3,Data Science,Cybersecurity,Hands-On,22.5,0.78,0.94,2.46,8,79.47,4.38,1.0,3.62,81.75,Average,1
+STU398,Seif Hafez,3,AI & ML,Cybersecurity,Analytical,13.1,0.83,0.74,2.66,9,81.79,5.39,1.0,3.62,66.53,Average,1
+STU399,Seif Mahmoud,3,AI & ML,Cybersecurity,Hands-On,14.1,0.84,0.77,0.38,8,59.26,4.8,0.375,2.71,68.95,At-Risk,0
+STU400,Rana Ibrahim,4,Cybersecurity,Software Eng,Hands-On,10.6,0.71,0.58,2.64,12,81.79,4.35,1.0,3.45,54.62,Average,1
+STU401,Farah Gamal,3,AI & ML,Cybersecurity,Analytical,8.9,0.84,0.77,2.16,11,77.15,4.11,1.0,3.14,62.88,Average,1
+STU402,Ali Mahmoud,3,Cybersecurity,AI & ML,Theoretical,10.7,0.73,0.65,2.64,9,82.29,6.82,1.0,3.56,57.53,Average,1
+STU403,Nour Tawfik,4,Software Eng,AI & ML,Project-Based,13.7,0.81,0.81,3.56,13,90.72,4.88,1.0,3.86,68.63,Dean's List,3
+STU404,Hassan Lotfy,3,AI & ML,Cybersecurity,Analytical,15.4,0.85,0.72,0.46,10,59.01,5.05,0.4,2.34,69.32,At-Risk,0
+STU405,Adam Lotfy,3,Data Science,Software Eng,Analytical,15.6,0.82,0.58,2.13,8,75.92,6.99,1.0,3.24,64.3,Average,1
+STU406,Yasmin Nabil,3,Data Science,AI & ML,Project-Based,17.6,0.84,0.65,2.56,11,80.34,4.56,1.0,3.27,69.43,Average,1
+STU407,Mostafa Shaker,3,Cybersecurity,Data Science,Analytical,16.3,0.83,0.66,3.5,11,90.22,5.54,1.0,4.04,67.87,Dean's List,3
+STU408,Nadine Fouad,3,AI & ML,Software Eng,Analytical,10.6,0.63,1.0,1.99,11,74.32,4.98,1.0,3.15,64.42,At-Risk,0
+STU409,Tarek Ibrahim,3,Data Science,AI & ML,Hands-On,16.9,0.84,0.5,3.06,10,86.24,5.56,1.0,3.95,64.12,Good,2
+STU410,Ahmed Zaki,4,Software Eng,Cybersecurity,Project-Based,21.4,0.7,0.77,3.67,15,92.91,5.04,1.0,4.06,72.57,Dean's List,3
+STU411,Ahmed Shaker,4,AI & ML,Data Science,Hands-On,14.3,0.99,0.74,3.85,15,94.89,4.01,1.0,4.29,73.53,Dean's List,3
+STU412,Jana Zaki,3,Software Eng,Data Science,Analytical,11.1,0.97,0.64,3.78,9,94.17,4.91,1.0,4.02,66.1,Dean's List,3
+STU413,Rana Zaki,4,Cybersecurity,Data Science,Theoretical,21.2,0.85,0.63,3.52,13,91.18,6.72,1.0,3.85,73.38,Dean's List,3
+STU414,Salma Rashad,2,Cybersecurity,AI & ML,Analytical,16.9,0.79,0.7,2.03,7,74.41,7.84,1.0,3.03,68.37,Average,1
+STU415,Ali El-Sayed,3,Cybersecurity,Software Eng,Analytical,17.3,0.89,0.86,0.94,11,62.72,6.01,0.818,2.64,77.13,At-Risk,0
+STU416,Mariam Nabil,3,Data Science,Cybersecurity,Hands-On,12.4,0.73,1.0,3.41,9,89.8,6.42,1.0,3.78,70.02,Dean's List,3
+STU417,Omar Rashad,4,Data Science,Cybersecurity,Project-Based,9.1,0.84,0.51,0.51,13,58.63,4.4,0.462,2.07,55.32,At-Risk,0
+STU418,Hassan Fathy,4,Data Science,AI & ML,Analytical,24.3,0.79,0.57,2.57,12,80.75,4.32,1.0,3.61,73.1,Average,1
+STU419,Adam Hafez,3,Cybersecurity,Software Eng,Analytical,17.1,0.84,0.85,0.38,10,59.17,3.12,0.4,2.31,74.85,At-Risk,0
+STU420,Malak Mansour,3,AI & ML,Cybersecurity,Hands-On,8.6,0.87,0.9,3.09,9,85.21,5.55,1.0,3.74,67.48,Good,2
+STU421,Youssef Gamal,4,AI & ML,Data Science,Hands-On,18.6,0.74,0.73,2.75,13,82.54,5.19,1.0,3.78,69.5,Average,1
+STU422,Yassin Reda,3,Data Science,AI & ML,Analytical,13.7,0.98,0.78,3.07,11,86.45,4.39,1.0,3.75,73.68,Good,2
+STU423,Eyad Mahmoud,4,AI & ML,Data Science,Project-Based,18.9,0.75,0.5,2.9,15,83.57,5.72,1.0,3.58,63.3,Good,2
+STU424,Maya Mansour,4,AI & ML,Data Science,Hands-On,7.0,0.78,0.49,3.17,15,86.56,6.75,1.0,3.78,50.17,Good,2
+STU425,Ahmed Zaki,4,Data Science,AI & ML,Hands-On,14.5,1.0,0.86,3.13,14,87.41,6.49,1.0,3.59,77.72,Good,2
+STU426,Seif Mahmoud,3,AI & ML,Data Science,Hands-On,9.7,0.97,0.82,2.92,8,83.76,3.36,1.0,3.74,69.87,Good,2
+STU427,Salma Tawfik,3,Software Eng,Data Science,Project-Based,9.5,0.95,0.87,2.18,11,76.25,6.48,1.0,3.23,70.43,Average,1
+STU428,Nadine Fouad,3,Cybersecurity,Data Science,Theoretical,5.4,0.96,0.74,1.59,11,71.09,6.11,0.909,2.77,62.1,At-Risk,0
+STU429,Nadine Tawfik,3,Cybersecurity,AI & ML,Hands-On,14.1,0.88,0.74,2.39,10,78.82,5.48,1.0,3.6,69.45,Average,1
+STU430,Omar Mahmoud,4,Cybersecurity,AI & ML,Theoretical,16.4,0.81,0.72,3.4,13,89.17,5.47,1.0,3.97,69.08,Good,2
+STU431,Seif Samir,2,Software Eng,AI & ML,Theoretical,22.4,0.92,0.74,4.0,7,98.56,2.71,1.0,4.37,80.53,Dean's List,3
+STU432,Ziad Adel,3,Data Science,Cybersecurity,Hands-On,23.7,0.91,0.57,3.92,8,95.94,2.88,1.0,4.49,76.6,Dean's List,3
+STU433,Eyad Fouad,3,AI & ML,Cybersecurity,Theoretical,14.6,0.96,0.53,3.07,9,86.5,5.49,1.0,3.71,66.53,Good,2
+STU434,Yassin Adel,3,AI & ML,Software Eng,Hands-On,9.1,0.84,0.82,3.0,9,85.34,5.64,1.0,3.76,64.62,Good,2
+STU435,Maya Zaki,4,AI & ML,Cybersecurity,Hands-On,16.9,0.63,0.94,2.47,12,79.16,2.94,1.0,3.38,69.97,Average,1
+STU436,Fares Fathy,3,Cybersecurity,Data Science,Hands-On,16.4,0.74,0.7,2.12,10,75.89,5.58,1.0,3.2,66.03,Average,1
+STU437,Malak Samir,3,Data Science,Software Eng,Hands-On,17.0,0.87,0.4,3.22,10,87.79,4.51,1.0,3.89,62.28,Good,2
+STU438,Ali Nabil,4,Data Science,AI & ML,Project-Based,16.5,0.86,0.96,2.85,13,83.6,4.05,1.0,3.62,78.15,Good,2
+STU439,Yasmin Tawfik,3,Cybersecurity,Data Science,Analytical,9.3,0.74,0.55,2.37,9,78.97,4.45,1.0,3.21,53.25,Average,1
+STU440,Jana Reda,3,Data Science,Software Eng,Hands-On,5.2,0.86,0.77,2.55,9,81.17,6.77,1.0,3.61,59.27,Average,1
+STU441,Salma Samir,3,Data Science,Cybersecurity,Analytical,10.3,0.8,0.74,3.21,11,86.78,3.57,1.0,3.62,62.22,Good,2
+STU442,Laila Nabil,3,Software Eng,AI & ML,Hands-On,6.2,0.79,0.54,1.23,8,66.65,4.7,0.875,2.89,51.08,At-Risk,0
+STU443,Dina Rashad,4,Cybersecurity,AI & ML,Hands-On,14.1,0.89,0.62,2.87,12,83.49,5.51,1.0,3.56,66.2,Good,2
+STU444,Karim Ibrahim,3,Software Eng,AI & ML,Project-Based,14.1,0.81,0.7,3.97,10,97.76,3.45,1.0,4.4,65.8,Dean's List,3
+STU445,Omar Mahmoud,2,Software Eng,AI & ML,Hands-On,18.4,0.71,0.62,3.5,7,90.57,7.49,1.0,4.16,64.92,Dean's List,3
+STU446,Mostafa Adel,4,Data Science,AI & ML,Hands-On,10.4,0.74,0.74,1.14,14,65.8,6.18,0.857,2.56,60.23,At-Risk,0
+STU447,Malak Ibrahim,3,AI & ML,Data Science,Analytical,13.3,0.79,0.91,2.05,10,75.42,5.82,1.0,3.26,70.47,Average,1
+STU448,Karim Tawfik,3,Data Science,Software Eng,Hands-On,10.7,0.84,0.77,1.95,9,74.63,6.29,1.0,2.86,64.98,At-Risk,0
+STU449,Karim Tawfik,3,Data Science,Cybersecurity,Analytical,9.1,0.84,0.7,1.89,8,73.78,4.13,1.0,2.98,61.02,At-Risk,0
+STU450,Adam Tawfik,4,AI & ML,Cybersecurity,Hands-On,17.9,0.83,0.74,1.46,14,69.77,6.35,0.929,2.74,72.13,At-Risk,0
+STU451,Khaled Lotfy,4,Data Science,AI & ML,Analytical,14.2,0.71,0.82,2.14,13,76.58,5.56,1.0,3.18,66.02,Average,1
+STU452,Laila Tawfik,4,Cybersecurity,Data Science,Hands-On,6.6,0.76,0.58,0.61,12,60.67,7.38,0.417,2.5,51.7,At-Risk,0
+STU453,Ali Shaker,4,AI & ML,Cybersecurity,Analytical,16.1,0.79,0.64,3.38,12,89.08,5.81,1.0,3.91,65.63,Good,2
+STU454,Karim Kamel,3,Cybersecurity,Data Science,Analytical,18.8,0.95,0.72,3.04,8,86.34,6.36,1.0,3.72,76.78,Good,2
+STU455,Jana Fouad,4,Software Eng,Data Science,Project-Based,10.3,0.88,0.8,3.89,14,96.68,4.13,1.0,4.25,66.82,Dean's List,3
+STU456,Eyad Fouad,3,Software Eng,Cybersecurity,Hands-On,16.3,0.86,0.82,4.0,11,98.52,2.02,1.0,4.61,73.72,Dean's List,3
+STU457,Omar El-Sayed,4,Software Eng,Cybersecurity,Project-Based,14.1,0.84,0.69,3.62,15,93.19,6.62,1.0,4.03,66.55,Dean's List,3
+STU458,Jana Shaker,3,Cybersecurity,Data Science,Hands-On,14.1,0.82,0.67,1.78,11,72.73,4.13,1.0,2.94,65.25,At-Risk,0
+STU459,Nour Zaki,4,Data Science,Software Eng,Analytical,12.3,0.96,0.75,0.35,12,58.5,4.1,0.333,2.29,70.45,At-Risk,0
+STU460,Fares Hassan,3,Cybersecurity,AI & ML,Hands-On,13.8,0.67,0.69,1.41,9,68.61,4.32,1.0,2.66,60.25,At-Risk,0
+STU461,Hana Kamel,3,Data Science,Software Eng,Analytical,15.0,0.91,0.83,1.38,8,67.54,4.06,1.0,2.86,74.25,At-Risk,0
+STU462,Yasmin Kamel,4,Software Eng,Data Science,Hands-On,14.1,0.95,0.8,3.82,12,95.6,5.05,1.0,4.31,73.7,Dean's List,3
+STU463,Jana Reda,3,Software Eng,Cybersecurity,Project-Based,9.3,0.7,0.75,3.16,8,86.76,7.24,1.0,4.04,57.85,Good,2
+STU464,Malak Samir,3,Cybersecurity,Software Eng,Theoretical,11.6,0.66,0.77,1.96,11,74.15,5.47,1.0,3.18,59.73,At-Risk,0
+STU465,Omar El-Sayed,4,AI & ML,Cybersecurity,Theoretical,15.8,0.83,0.53,1.62,12,70.95,8.2,0.917,2.72,63.38,At-Risk,0
+STU466,Tarek Ibrahim,4,AI & ML,Software Eng,Analytical,14.1,0.68,0.68,3.35,15,88.39,5.57,1.0,3.79,60.65,Good,2
+STU467,Habiba Mansour,4,Cybersecurity,AI & ML,Project-Based,11.0,0.81,1.0,2.2,13,76.94,6.21,1.0,3.22,71.18,Average,1
+STU468,Ali Mahmoud,3,Data Science,Software Eng,Analytical,17.2,0.87,0.72,2.11,9,76.32,6.48,1.0,3.34,72.12,Average,1
+STU469,Tarek Kamel,4,AI & ML,Cybersecurity,Analytical,19.7,0.68,0.74,3.68,14,94.65,6.81,1.0,4.29,68.98,Dean's List,3
+STU470,Yassin Kamel,3,Data Science,AI & ML,Analytical,17.6,0.77,0.91,2.91,8,84.06,6.28,1.0,3.98,74.78,Good,2
+STU471,Karim Reda,3,AI & ML,Software Eng,Analytical,15.9,0.96,0.7,4.0,10,99.72,0.89,1.0,4.51,73.15,Dean's List,3
+STU472,Ziad Hassan,3,Cybersecurity,Data Science,Theoretical,12.6,1.0,0.7,3.41,11,90.1,6.31,1.0,3.8,70.7,Dean's List,3
+STU473,Adam Rashad,3,Software Eng,Cybersecurity,Hands-On,9.3,0.93,0.81,3.69,11,92.9,5.16,1.0,4.21,67.7,Dean's List,3
+STU474,Yasmin Fouad,3,Software Eng,Data Science,Hands-On,16.6,0.88,0.87,2.63,11,80.8,5.78,1.0,3.69,76.27,Average,1
+STU475,Salma Kamel,4,Data Science,Cybersecurity,Hands-On,15.9,0.96,0.61,3.83,15,96.65,5.88,1.0,4.21,70.45,Dean's List,3
+STU476,Laila Fouad,3,Data Science,Cybersecurity,Hands-On,7.5,0.77,0.77,3.69,10,93.35,6.55,1.0,4.3,58.8,Dean's List,3
+STU477,Adam Hafez,3,Cybersecurity,AI & ML,Theoretical,10.7,0.71,0.61,0.83,8,60.8,4.07,0.75,2.39,55.63,At-Risk,0
+STU478,Hassan Reda,3,Cybersecurity,AI & ML,Theoretical,14.1,0.84,0.55,3.39,9,90.03,7.62,1.0,3.87,62.35,Good,2
+STU479,Rana Hassan,4,Data Science,Software Eng,Hands-On,17.5,0.98,0.9,3.45,15,90.37,7.48,1.0,3.85,81.72,Dean's List,3
+STU480,Rana Mahmoud,3,Software Eng,Data Science,Hands-On,16.5,0.81,0.95,3.91,10,97.54,5.07,1.0,4.59,76.1,Dean's List,3
+STU481,Tarek Rashad,4,Data Science,Cybersecurity,Analytical,15.3,0.66,1.0,2.2,14,76.79,5.04,1.0,3.09,70.95,Average,1
+STU482,Karim Kamel,3,Software Eng,Data Science,Project-Based,10.8,0.83,0.7,2.93,10,84.16,4.42,1.0,3.71,62.65,Good,2
+STU483,Seif Samir,3,AI & ML,Cybersecurity,Project-Based,14.1,0.92,0.96,2.38,11,78.45,3.37,1.0,3.24,77.45,Average,1
+STU484,Malak Kamel,4,Data Science,Software Eng,Analytical,19.6,0.82,0.91,3.18,15,87.55,5.92,1.0,3.96,78.87,Good,2
+STU485,Amina Kamel,3,AI & ML,Cybersecurity,Hands-On,7.5,0.89,0.61,2.06,8,75.99,2.29,1.0,2.96,58.2,Average,1
+STU486,Hassan Ibrahim,2,Software Eng,Data Science,Project-Based,11.2,0.88,0.79,2.86,7,83.0,5.17,1.0,3.71,67.57,Good,2
+STU487,Mariam Ibrahim,3,AI & ML,Software Eng,Hands-On,21.4,0.86,0.62,3.16,10,86.52,5.85,1.0,3.79,73.67,Good,2
+STU488,Habiba Reda,4,AI & ML,Software Eng,Theoretical,13.7,0.96,0.74,2.58,12,81.54,4.96,1.0,3.32,71.78,Average,1
+STU489,Farah Kamel,3,Cybersecurity,Data Science,Theoretical,14.7,0.77,0.54,1.65,10,71.1,6.69,1.0,2.74,60.3,At-Risk,0
+STU490,Amina Fathy,2,Data Science,AI & ML,Hands-On,13.9,0.85,0.79,2.53,7,80.03,4.87,1.0,3.64,69.67,Average,1
+STU491,Malak El-Sayed,3,Software Eng,AI & ML,Project-Based,14.3,0.84,0.68,3.97,8,98.48,3.06,1.0,4.42,66.48,Dean's List,3
+STU492,Fares Fouad,3,Data Science,Software Eng,Analytical,16.8,0.84,1.0,2.51,9,79.89,4.19,1.0,3.29,79.0,Average,1
+STU493,Eyad Zaki,4,AI & ML,Data Science,Analytical,5.7,0.81,0.73,2.05,14,75.24,4.61,1.0,3.3,56.9,Average,1
+STU494,Maya Mahmoud,4,Software Eng,Data Science,Hands-On,16.5,0.69,0.64,2.5,15,79.79,5.65,1.0,3.15,62.6,Average,1
+STU495,Ziad Kamel,4,Software Eng,AI & ML,Project-Based,14.1,0.71,0.87,1.67,12,71.93,4.75,1.0,2.92,67.4,At-Risk,0
+STU496,Mostafa Tawfik,3,Cybersecurity,Data Science,Project-Based,13.9,1.0,0.95,3.51,8,91.01,5.38,1.0,3.84,79.72,Dean's List,3
+STU497,Adam Hafez,4,Software Eng,Cybersecurity,Hands-On,13.9,0.96,0.65,2.19,12,76.89,5.98,1.0,3.34,69.32,Average,1
+STU498,Amina Shaker,3,AI & ML,Cybersecurity,Project-Based,14.1,0.94,0.62,2.95,8,84.79,5.39,1.0,3.5,67.95,Good,2
+STU499,Ziad Mansour,3,Cybersecurity,Software Eng,Hands-On,18.5,0.97,0.75,2.99,10,85.0,6.0,1.0,3.76,78.03,Good,2
+STU500,Maya Samir,3,AI & ML,Software Eng,Hands-On,14.9,0.7,0.83,1.27,8,67.03,5.68,1.0,2.84,66.78,At-Risk,0
+STU501,Khaled Gamal,3,Cybersecurity,Data Science,Hands-On,14.9,0.63,0.56,1.97,8,74.41,5.25,1.0,3.18,56.23,At-Risk,0
+STU502,Yassin Hassan,4,Data Science,Software Eng,Project-Based,8.0,0.96,0.82,2.27,15,77.93,5.57,1.0,3.11,67.53,Average,1
+STU503,Hana Ibrahim,3,Data Science,Software Eng,Analytical,5.1,0.89,0.54,1.86,9,72.93,4.06,1.0,3.13,53.3,At-Risk,0
+STU504,Nadine Gamal,4,AI & ML,Cybersecurity,Hands-On,4.0,0.87,0.89,2.96,15,84.18,4.17,1.0,3.67,61.82,Good,2
+STU505,Karim Adel,4,AI & ML,Cybersecurity,Analytical,9.7,1.0,0.95,1.57,15,70.68,4.2,1.0,2.82,74.82,At-Risk,0
+STU506,Nadine Reda,3,AI & ML,Cybersecurity,Hands-On,8.4,0.84,0.77,1.31,9,68.01,8.76,0.778,2.83,62.3,At-Risk,0
+STU507,Ahmed Samir,2,Cybersecurity,AI & ML,Hands-On,18.5,0.62,0.83,2.7,7,82.51,5.12,1.0,3.61,68.18,Average,1
+STU508,Nour Samir,4,Cybersecurity,Software Eng,Project-Based,15.0,0.88,0.82,1.92,14,73.49,6.5,1.0,3.09,72.9,At-Risk,0
+STU509,Rana Kamel,3,Data Science,AI & ML,Theoretical,14.3,0.84,0.63,2.0,9,74.11,3.84,1.0,3.04,64.98,At-Risk,0
+STU510,Tarek Gamal,4,Software Eng,Data Science,Hands-On,21.2,0.76,0.79,2.77,13,83.15,4.69,1.0,3.51,75.03,Good,2
+STU511,Omar Reda,4,Cybersecurity,Data Science,Analytical,15.4,0.75,1.0,1.98,13,74.34,5.68,1.0,3.22,74.22,At-Risk,0
+STU512,Rana Samir,3,Cybersecurity,Software Eng,Project-Based,18.8,0.87,0.57,2.55,9,80.88,5.15,1.0,3.36,69.48,Average,1
+STU513,Mostafa Nabil,3,Data Science,Cybersecurity,Hands-On,23.7,0.86,0.73,3.28,10,88.18,8.41,1.0,3.75,79.65,Good,2
+STU514,Yassin Tawfik,4,Data Science,Software Eng,Analytical,14.1,0.84,0.58,1.79,14,72.57,6.13,1.0,2.89,63.25,At-Risk,0
+STU515,Karim Fouad,4,Software Eng,Cybersecurity,Project-Based,11.5,0.87,0.61,3.54,15,90.36,5.12,1.0,3.96,62.17,Dean's List,3
+STU516,Nadine Fathy,3,Data Science,AI & ML,Analytical,14.1,0.84,0.38,2.61,8,80.3,6.44,1.0,3.21,57.25,Average,1
+STU517,Habiba Adel,2,Data Science,Cybersecurity,Hands-On,7.2,0.83,0.56,2.33,7,78.57,5.02,1.0,3.24,54.25,Average,1
+STU518,Yassin Kamel,2,Software Eng,Data Science,Hands-On,11.0,0.76,0.82,3.96,7,96.41,2.96,1.0,4.4,64.03,Dean's List,3
+STU519,Mostafa Saeed,4,Software Eng,Data Science,Hands-On,15.3,0.99,0.69,3.86,14,97.09,5.91,1.0,4.43,73.2,Dean's List,3
+STU520,Nour Hafez,2,Software Eng,Data Science,Hands-On,10.8,1.0,0.78,3.73,7,93.19,7.26,1.0,4.49,71.0,Dean's List,3
+STU521,Laila Gamal,3,Data Science,Software Eng,Hands-On,14.1,0.68,0.7,1.28,10,66.96,7.12,0.9,2.8,61.25,At-Risk,0
+STU522,Dina Hafez,2,Data Science,Software Eng,Analytical,12.3,0.69,0.96,3.57,7,90.87,5.92,1.0,3.99,67.3,Dean's List,3
+STU523,Habiba Gamal,4,Software Eng,Cybersecurity,Analytical,9.5,0.77,0.67,1.87,12,72.85,6.42,1.0,2.88,58.13,At-Risk,0
+STU524,Nour Saeed,3,AI & ML,Data Science,Hands-On,14.1,0.85,0.66,2.51,9,80.19,6.14,1.0,3.57,66.0,Average,1
+STU525,Adam Lotfy,4,AI & ML,Data Science,Analytical,10.8,0.79,0.89,2.04,12,75.27,5.37,1.0,2.98,66.95,Average,1
+STU526,Dina Hafez,4,Data Science,Software Eng,Project-Based,14.6,0.83,0.81,1.54,12,69.91,5.35,1.0,3.0,70.38,At-Risk,0
+STU527,Youssef Rashad,3,AI & ML,Data Science,Analytical,20.8,0.87,0.88,2.56,9,80.27,3.02,1.0,3.54,81.12,Average,1
+STU528,Adam Adel,3,Data Science,AI & ML,Analytical,11.4,0.65,0.85,1.53,10,69.68,6.61,1.0,2.63,61.55,At-Risk,0
+STU529,Mostafa Mansour,3,Data Science,AI & ML,Hands-On,19.9,0.82,0.7,3.97,11,98.75,2.39,1.0,4.32,72.92,Dean's List,3
+STU530,Yassin Mansour,2,Data Science,Cybersecurity,Hands-On,10.0,0.84,0.74,1.8,7,73.03,6.78,1.0,3.31,63.27,At-Risk,0
+STU531,Dina Rashad,3,AI & ML,Cybersecurity,Hands-On,19.2,0.85,0.74,2.48,11,79.76,7.82,1.0,3.36,74.35,Average,1
+STU532,Eyad Hafez,3,Cybersecurity,AI & ML,Hands-On,12.8,0.93,0.5,2.66,9,81.87,3.83,1.0,3.36,62.48,Average,1
+STU533,Habiba Kamel,3,Data Science,Cybersecurity,Analytical,11.0,0.97,0.87,3.35,9,88.6,4.01,1.0,3.96,72.88,Good,2
+STU534,Youssef Mahmoud,3,Data Science,Cybersecurity,Analytical,14.0,0.71,0.81,2.87,10,84.33,5.75,1.0,3.77,65.48,Good,2
+STU535,Adam Shaker,4,Data Science,AI & ML,Project-Based,13.5,0.89,0.63,3.93,13,97.06,3.69,1.0,4.27,65.8,Dean's List,3
+STU536,Hassan El-Sayed,4,Software Eng,Data Science,Project-Based,12.5,0.99,0.66,3.5,14,91.51,7.23,1.0,3.87,69.03,Dean's List,3
+STU537,Ziad Kamel,4,Data Science,Cybersecurity,Hands-On,15.3,0.76,0.46,1.56,15,70.44,4.77,1.0,2.86,58.25,At-Risk,0
+STU538,Karim Nabil,4,AI & ML,Data Science,Analytical,7.2,0.9,0.98,1.92,14,73.96,6.48,1.0,3.14,69.3,At-Risk,0
+STU539,Yasmin Rashad,4,Software Eng,Data Science,Analytical,14.9,0.79,0.8,3.37,14,88.91,5.6,1.0,3.81,69.03,Good,2
+STU540,Laila Shaker,4,Software Eng,AI & ML,Analytical,16.4,0.83,0.73,2.31,15,78.63,5.29,1.0,3.25,70.08,Average,1
+STU541,Eyad Fouad,4,AI & ML,Data Science,Project-Based,19.3,0.86,0.82,3.98,14,98.96,2.46,1.0,4.3,77.22,Dean's List,3
+STU542,Ziad Nabil,4,Data Science,Cybersecurity,Project-Based,12.0,0.71,0.74,0.65,13,60.73,4.83,0.615,2.24,61.05,At-Risk,0
+STU543,Mostafa Shaker,3,Data Science,Cybersecurity,Project-Based,7.9,0.88,0.54,0.39,10,58.01,6.25,0.3,2.15,56.22,At-Risk,0
+STU544,Ahmed Kamel,3,Data Science,AI & ML,Project-Based,14.9,0.79,0.53,3.23,11,87.75,4.99,1.0,3.81,60.93,Good,2
+STU545,Habiba Ibrahim,3,Data Science,Software Eng,Analytical,11.7,0.84,0.69,2.59,8,81.19,3.17,1.0,3.15,63.75,Average,1
+STU546,Adam Samir,3,Data Science,Cybersecurity,Hands-On,14.1,0.84,0.68,2.45,10,79.44,7.0,1.0,3.4,66.25,Average,1
+STU547,Hassan Mahmoud,4,Cybersecurity,AI & ML,Hands-On,10.5,0.71,0.51,2.64,12,81.28,6.31,1.0,3.29,52.4,Average,1
+STU548,Hana Kamel,3,AI & ML,Cybersecurity,Theoretical,8.3,0.92,0.67,3.74,11,94.1,6.26,1.0,4.45,61.98,Dean's List,3
+STU549,Ahmed Kamel,3,Software Eng,AI & ML,Hands-On,14.1,0.7,0.86,3.43,8,89.55,4.63,1.0,4.21,66.75,Dean's List,3
+STU550,Laila Rashad,3,Cybersecurity,Data Science,Hands-On,17.3,0.84,0.56,1.83,10,73.32,5.08,1.0,3.18,66.38,At-Risk,0
+STU551,Hana Lotfy,3,Software Eng,AI & ML,Hands-On,6.1,0.87,0.73,3.85,10,95.5,5.44,1.0,4.4,59.47,Dean's List,3
+STU552,Omar Gamal,4,Software Eng,Data Science,Hands-On,10.9,0.84,0.83,2.25,13,77.58,7.27,1.0,3.49,67.02,Average,1
+STU553,Farah Saeed,4,Cybersecurity,AI & ML,Analytical,17.2,0.95,0.69,2.55,15,80.17,5.18,1.0,3.22,74.02,Average,1
+STU554,Youssef Tawfik,4,Data Science,Software Eng,Analytical,7.6,0.86,0.8,1.95,12,74.29,5.76,1.0,2.96,62.97,At-Risk,0
+STU555,Eyad Zaki,3,Software Eng,Cybersecurity,Project-Based,17.7,0.77,0.87,3.57,11,91.06,5.37,1.0,3.94,73.7,Dean's List,3
+STU556,Eyad Shaker,3,Cybersecurity,AI & ML,Analytical,14.9,0.98,0.92,3.08,9,86.44,5.16,1.0,3.7,79.28,Good,2
+STU557,Ahmed Saeed,3,Cybersecurity,Software Eng,Theoretical,14.9,0.84,0.74,1.47,9,69.8,5.65,1.0,2.9,68.98,At-Risk,0
+STU558,Malak Hafez,4,Cybersecurity,Software Eng,Theoretical,16.1,0.95,0.74,3.28,14,87.48,4.54,1.0,3.69,74.23,Good,2
+STU559,Tarek Adel,3,AI & ML,Software Eng,Analytical,11.7,0.9,0.87,3.02,8,85.71,4.52,1.0,3.48,71.25,Good,2
+STU560,Ahmed Mansour,4,Cybersecurity,AI & ML,Project-Based,14.7,0.87,0.59,2.65,12,81.07,5.45,1.0,3.54,65.3,Average,1
+STU561,Dina El-Sayed,3,AI & ML,Cybersecurity,Analytical,14.1,0.9,0.77,0.88,10,63.67,8.64,0.6,2.32,71.05,At-Risk,0
+STU562,Nadine Zaki,4,AI & ML,Software Eng,Theoretical,14.1,0.73,0.74,1.36,14,68.59,5.86,0.857,2.91,64.2,At-Risk,0
+STU563,Ahmed Reda,4,Software Eng,Cybersecurity,Analytical,27.1,0.84,0.87,2.81,14,84.08,5.11,1.0,3.71,87.12,Good,2
+STU564,Hassan Ibrahim,4,Software Eng,AI & ML,Hands-On,14.4,0.83,0.95,3.96,13,97.01,3.15,1.0,4.38,74.35,Dean's List,3
+STU565,Farah Nabil,3,AI & ML,Cybersecurity,Analytical,6.7,0.74,0.67,2.46,10,79.49,3.65,1.0,3.33,53.82,Average,1
+STU566,Amina Fathy,3,Software Eng,Data Science,Project-Based,13.2,1.0,0.68,3.58,9,91.21,6.23,1.0,4.08,70.8,Dean's List,3
+STU567,Eyad Nabil,4,Cybersecurity,Software Eng,Hands-On,14.1,0.86,0.73,2.61,13,80.88,5.51,1.0,3.45,68.45,Average,1
+STU568,Ahmed Gamal,3,Software Eng,Data Science,Project-Based,15.2,0.98,0.75,3.49,10,91.07,6.44,1.0,3.98,74.53,Dean's List,3
+STU569,Farah Mahmoud,3,Cybersecurity,AI & ML,Analytical,10.8,0.84,0.48,2.4,11,79.02,4.74,1.0,3.17,56.4,Average,1
+STU570,Nour Nabil,4,AI & ML,Software Eng,Hands-On,14.1,0.84,0.71,2.92,12,84.59,5.15,1.0,3.66,67.15,Good,2
+STU571,Malak Hassan,4,Software Eng,Cybersecurity,Hands-On,10.8,0.79,0.9,3.4,15,89.45,6.45,1.0,3.93,67.25,Good,2
+STU572,Malak Zaki,4,Data Science,Software Eng,Analytical,4.8,0.84,0.58,3.17,15,86.43,5.07,1.0,3.75,52.4,Good,2
+STU573,Karim Gamal,4,Software Eng,Cybersecurity,Hands-On,13.3,0.76,0.81,2.42,13,78.55,6.57,1.0,3.28,66.42,Average,1
+STU574,Tarek Tawfik,2,Software Eng,Data Science,Hands-On,16.3,0.7,0.67,2.47,7,80.13,4.8,1.0,3.46,63.62,Average,1
+STU575,Youssef Tawfik,4,AI & ML,Cybersecurity,Analytical,11.2,1.0,0.84,2.69,13,81.84,3.7,1.0,3.55,73.27,Average,1
+STU576,Ziad El-Sayed,3,AI & ML,Software Eng,Hands-On,18.6,0.84,0.65,2.39,11,78.46,3.47,1.0,3.49,70.6,Average,1
+STU577,Omar Hafez,4,AI & ML,Software Eng,Analytical,5.0,0.98,0.6,2.51,15,80.03,4.55,1.0,3.25,58.13,Average,1
+STU578,Dina Tawfik,4,Cybersecurity,Data Science,Theoretical,16.7,0.97,0.95,3.42,12,89.76,5.94,1.0,4.06,81.93,Dean's List,3
+STU579,Amina Zaki,2,AI & ML,Data Science,Analytical,13.7,0.84,0.71,3.33,7,88.2,4.9,1.0,4.01,66.68,Good,2
+STU580,Karim Reda,4,AI & ML,Data Science,Hands-On,16.1,0.91,0.62,3.93,12,97.38,3.69,1.0,4.17,69.23,Dean's List,3
+STU581,Jana Ibrahim,3,AI & ML,Cybersecurity,Hands-On,19.5,0.97,0.67,1.41,9,68.08,5.6,1.0,2.64,76.8,At-Risk,0
+STU582,Nadine Mahmoud,3,Software Eng,Data Science,Hands-On,19.7,0.78,0.74,1.15,10,64.89,3.75,1.0,2.6,72.48,At-Risk,0
+STU583,Laila Zaki,3,AI & ML,Cybersecurity,Analytical,6.3,0.81,0.74,1.48,10,69.71,4.87,1.0,2.88,57.9,At-Risk,0
+STU584,Habiba Zaki,3,Software Eng,Data Science,Hands-On,7.7,0.84,0.63,2.28,10,77.98,5.98,1.0,3.09,57.28,Average,1
+STU585,Khaled El-Sayed,4,AI & ML,Cybersecurity,Analytical,21.3,1.0,0.74,2.99,15,85.48,3.71,1.0,3.56,82.05,Good,2
+STU586,Laila Rashad,3,Cybersecurity,AI & ML,Theoretical,9.9,0.69,0.64,2.81,11,83.05,7.18,1.0,3.43,54.9,Good,2
+STU587,Eyad Kamel,3,Data Science,AI & ML,Theoretical,12.0,0.82,1.0,2.78,8,82.25,14.78,0.875,3.72,72.7,Good,2
+STU588,Salma Shaker,2,AI & ML,Cybersecurity,Hands-On,16.6,0.94,0.95,2.99,7,84.39,5.54,1.0,3.61,80.77,Good,2
+STU589,Dina Gamal,4,Software Eng,Data Science,Hands-On,10.0,0.88,0.73,2.19,15,76.76,5.75,1.0,3.27,64.37,Average,1
+STU590,Omar Hafez,4,Cybersecurity,AI & ML,Hands-On,18.6,0.84,0.94,2.73,14,82.51,3.57,1.0,3.51,79.3,Average,1
+STU591,Mostafa Tawfik,3,Cybersecurity,AI & ML,Theoretical,10.0,0.68,0.9,2.22,10,77.01,2.9,1.0,3.44,62.47,Average,1
+STU592,Fares Fouad,4,Data Science,Software Eng,Theoretical,14.2,0.76,0.97,2.22,14,77.25,6.29,1.0,3.11,72.27,Average,1
+STU593,Fares Lotfy,4,AI & ML,Software Eng,Hands-On,4.0,0.88,0.45,2.57,14,80.27,4.96,1.0,3.36,48.97,Average,1
+STU594,Ali Mahmoud,4,Cybersecurity,Software Eng,Project-Based,14.6,0.72,0.74,3.91,14,96.84,3.77,1.0,3.97,64.43,Dean's List,3
+STU595,Rana Mansour,3,Software Eng,AI & ML,Project-Based,14.1,0.84,0.84,4.0,8,96.24,2.55,1.0,4.5,71.05,Dean's List,3
+STU596,Eyad Zaki,4,Cybersecurity,Data Science,Analytical,12.8,0.82,0.76,2.74,14,82.16,5.67,1.0,3.54,66.43,Average,1
+STU597,Amina Adel,3,AI & ML,Cybersecurity,Hands-On,12.6,0.84,0.66,3.51,9,90.6,3.82,1.0,3.86,63.9,Dean's List,3
+STU598,Dina Saeed,4,Data Science,Software Eng,Project-Based,14.1,0.85,0.74,2.45,14,79.43,4.38,1.0,3.49,68.4,Average,1
+STU599,Jana Lotfy,3,Data Science,Cybersecurity,Hands-On,8.4,0.83,0.73,2.31,8,78.6,3.98,1.0,3.72,60.75,Average,1
+STU600,Habiba Samir,4,AI & ML,Data Science,Analytical,11.5,0.73,0.89,3.04,13,85.96,7.19,1.0,3.82,65.67,Good,2

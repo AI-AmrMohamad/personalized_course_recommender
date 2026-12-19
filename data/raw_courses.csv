@@ -1,0 +1,33 @@
+course_id,course_name,track,level,credits,difficulty,teaching_style,tags,prerequisites
+CS101,Intro to Programming,Core,1,3,Beginner,Hands-On,programming;python;basics,
+CS102,Discrete Mathematics,Core,1,3,Intermediate,Theoretical,math;logic;foundations,
+CS103,Linear Algebra for CS,Core,1,3, intermediate ,Theoretical,math;matrices;ml-prep,
+CS104,Probability & Statistics,Core,1,3,Intermediate,Analytical,math;statistics;data,
+CS105,Data Structures,Core,2,4,Intermediate,Hands-On,algorithms;programming;core,CS101
+CS106,Database Systems, core ,2,3,Intermediate,Project-Based,sql;databases;data,CS101
+CS107,Algorithms Design,Core,2,4,Advanced,Analytical,algorithms;problem-solving;core,CS102;CS105
+CS108,Computer Networks,Core,2,3,Intermediate,Theoretical,networking;systems;security-prep,CS101
+CS109,Operating Systems,Core,2,4,Advanced,Hands-On,systems;linux;concurrency,CS105
+CS110,Software Engineering,Core,2,3,Intermediate,Project-Based,architecture;agile;testing,CS105
+DS201,Data Wrangling & Visualization,Data Science,2,3,Beginner,Hands-On,data;visualization;python,CS101;CS104
+DS202,Data Mining,Data Science,3,3,Intermediate,Analytical,data-mining;patterns;clustering,CS104;CS106
+DS203,Big Data Analytics,Data Science,3,3,Advanced,Hands-On,spark;big-data;distributed,CS106;DS202
+DS204,Business Intelligence & Dashboards,Data Science,3,3,Beginner,Project-Based,bi;dashboards;analytics,CS106;DS201
+DS205,Time Series & Forecasting,Data Science,4,3,Advanced,Analytical,forecasting;statistics;finance,CS104;DS202
+AI301,Artificial Intelligence,AI & ML,3,3,Intermediate,Analytical,ai;search;reasoning,CS105;CS102
+AI302,Machine Learning,AI & ML,3,4,Advanced,Analytical,ml;scikit-learn;modeling,CS103;CS104;CS105
+AI303,Deep Learning,AI & ML,4,4,Advanced,Hands-On,neural-networks;pytorch;ai,AI302
+AI304,Natural Language Processing,AI & ML,4,3,Advanced,Project-Based,nlp;text-mining;llms,AI302
+AI305,Computer Vision,AI & ML,4,3,Advanced,Hands-On,vision;images;deep-learning,AI302;CS103
+SE201,Web Development Fundamentals,Software Eng,2,3,Beginner,Project-Based,web;html;javascript;frontend,CS101
+SE202,Full-Stack Web Engineering,Software Eng,3,4,Intermediate,Project-Based,web;backend;apis;react,SE201;CS106
+SE203,Mobile App Development,Software Eng,3,3,Intermediate,Hands-On,mobile;flutter;ui,CS105;SE201
+SE204,Cloud Computing & DevOps,Software Eng,4,3,Intermediate,Hands-On,cloud;docker;ci-cd;devops,CS108;CS109;CS110
+SE205,UI/UX Design Systems,Software Eng,3,3,Beginner,Project-Based,design;ux;prototyping,SE201
+CY301,Information Security Basics,Cybersecurity,3,3,Beginner,Theoretical,security;risk;compliance,CS108
+CY302,Applied Cryptography,Cybersecurity,3,3,Advanced,Theoretical,crypto;math;encryption,CS102;CY301
+CY303,Ethical Hacking & PenTesting,Cybersecurity,4,3,Advanced,Hands-On,pentesting;security;linux,CS108;CS109;CY301
+CY304,Network Defense & Forensics,Cybersecurity,4,3,Intermediate,Analytical,forensics;defense;networks,CS108;CY301
+CY305,Secure Software Development,Cybersecurity,4,3,Intermediate,Project-Based,appsec;coding;testing,CS110;CY301
+CS101,Intro to Programming,Core,1,3,Beginner,Hands-On,programming;python;basics,
+CS105,Data Structures,Core,2,4,Intermediate,Hands-On,algorithms;programming;core,CS101

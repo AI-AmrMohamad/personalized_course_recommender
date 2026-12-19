@@ -1,10 +1,14 @@
 """
-Synthetic University Dataset Generator for Personalized Course Recommendation.
+Synthetic University Dataset Generator (Raw Dirty Version for Data Mining Evaluation).
 
-Generates three relational CSV files in `data/`:
-  - courses.csv: 30 university courses across 5 tracks with prerequisites, credits, and tags.
-  - students.csv: 300 student profiles with interests, learning styles, study habits, and GPAs.
-  - enrollments.csv: Historical student-course grades, ratings, and completion flags.
+Generates 600 students, 30 courses across 5 tracks, and 6,000+ historical enrollments,
+then intentionally injects realistic real-world data quality issues into the RAW CSVs
+(`raw_courses.csv`, `raw_students.csv`, `raw_enrollments.csv`) so the cleaning &
+preprocessing pipeline can be demonstrated and audited end-to-end:
+  - Missing values (Nulls / NaNs) across behavioral, interest, grade, and rating columns
+  - Exact duplicate rows + conflicting student-course retake duplicates
+  - Out-of-range outliers (e.g., grades > 100 or < 0, ratings > 5, attendance > 1.0, negative study hours)
+  - Inconsistent categorical casing & stray whitespace (e.g., " ai & ml ", "HANDS-ON")
 """
 
 import os
@@ -84,8 +88,111 @@ def get_default_data_dir() -> str:
     return os.path.join(project_root, "data")
 
 
-def generate_datasets(output_dir: str = None, n_students: int = 300, seed: int = 42):
-    """Generate and save courses.csv, students.csv, and enrollments.csv."""
+def _inject_data_quality_issues(
+    courses_df: pd.DataFrame,
+    students_df: pd.DataFrame,
+    enrollments_df: pd.DataFrame,
+    rng: np.random.Generator,
+):
+    """
+    Inject realistic nulls, exact/conflict duplicates, out-of-range outliers,
+    and messy text formatting into the raw CSVs for the cleaning pipeline.
+    """
+    raw_courses = courses_df.copy()
+    raw_students = students_df.copy()
+    raw_enroll = enrollments_df.copy()
+
+    # 1. Inject missing values (Nulls / NaNs) in raw_students (~5-7% per column)
+    n_s = len(raw_students)
+    for col, rate in [
+        ("study_hours_per_week", 0.06),
+        ("attendance_rate", 0.055),
+        ("lms_engagement", 0.065),
+        ("learning_style", 0.05),
+        ("secondary_interest", 0.045),
+        ("cumulative_gpa", 0.04),
+    ]:
+        null_idx = rng.choice(n_s, size=max(1, int(n_s * rate)), replace=False)
+        raw_students.loc[null_idx, col] = np.nan
+
+    # 2. Inject out-of-range outliers in raw_students (~2% per numeric column)
+    bad_hrs = rng.choice(n_s, size=max(2, int(n_s * 0.02)), replace=False)
+    raw_students.loc[bad_hrs[: len(bad_hrs) // 2], "study_hours_per_week"] = -4.5
+    raw_students.loc[bad_hrs[len(bad_hrs) // 2 :], "study_hours_per_week"] = 85.0
+
+    bad_att = rng.choice(n_s, size=max(2, int(n_s * 0.018)), replace=False)
+    raw_students.loc[bad_att[: len(bad_att) // 2], "attendance_rate"] = 1.38
+    raw_students.loc[bad_att[len(bad_att) // 2 :], "attendance_rate"] = -0.15
+
+    bad_lms = rng.choice(n_s, size=max(2, int(n_s * 0.015)), replace=False)
+    raw_students.loc[bad_lms, "lms_engagement"] = 1.45
+
+    bad_gpa = rng.choice(n_s, size=max(2, int(n_s * 0.015)), replace=False)
+    raw_students.loc[bad_gpa[: len(bad_gpa) // 2], "cumulative_gpa"] = 4.85
+    raw_students.loc[bad_gpa[len(bad_gpa) // 2 :], "cumulative_gpa"] = -0.5
+
+    # 3. Inject messy casing / trailing spaces in categorical columns
+    messy_idx = rng.choice(n_s, size=max(4, int(n_s * 0.07)), replace=False)
+    for idx in messy_idx:
+        if pd.notna(raw_students.loc[idx, "primary_interest"]):
+            val = str(raw_students.loc[idx, "primary_interest"])
+            raw_students.loc[idx, "primary_interest"] = f"  {val.lower()} " if idx % 2 == 0 else f"{val.upper()}  "
+        if pd.notna(raw_students.loc[idx, "learning_style"]):
+            val = str(raw_students.loc[idx, "learning_style"])
+            raw_students.loc[idx, "learning_style"] = f" {val.lower()} "
+
+    # 4. Inject exact duplicate rows in raw_students (~3.5%)
+    dup_s = raw_students.sample(n=max(2, int(n_s * 0.035)), random_state=int(rng.integers(1, 9999)))
+    raw_students = pd.concat([raw_students, dup_s], ignore_index=True)
+
+    # 5. Inject missing values in raw_enrollments (~4-5%)
+    n_e = len(raw_enroll)
+    for col, rate in [
+        ("numeric_grade", 0.045),
+        ("rating", 0.055),
+        ("semester", 0.03),
+        ("letter_grade", 0.035),
+    ]:
+        null_idx = rng.choice(n_e, size=max(1, int(n_e * rate)), replace=False)
+        raw_enroll.loc[null_idx, col] = np.nan
+
+    # 6. Inject impossible grade & rating outliers in raw_enrollments (~1.5%)
+    bad_g = rng.choice(n_e, size=max(4, int(n_e * 0.015)), replace=False)
+    raw_enroll.loc[bad_g[: len(bad_g) // 2], "numeric_grade"] = 118.5
+    raw_enroll.loc[bad_g[len(bad_g) // 2 :], "numeric_grade"] = -12.0
+
+    bad_r = rng.choice(n_e, size=max(4, int(n_e * 0.015)), replace=False)
+    raw_enroll.loc[bad_r[: len(bad_r) // 2], "rating"] = 6.5
+    raw_enroll.loc[bad_r[len(bad_r) // 2 :], "rating"] = 0.0
+
+    # 7. Inject exact duplicates (~3%) AND conflicting retake duplicates (~2%) in raw_enrollments
+    exact_dups = raw_enroll.sample(n=max(5, int(n_e * 0.03)), random_state=int(rng.integers(1, 9999)))
+    retake_dups = raw_enroll.dropna(subset=["numeric_grade"]).sample(
+        n=max(5, int(n_e * 0.02)), random_state=int(rng.integers(1, 9999))
+    ).copy()
+    retake_dups["numeric_grade"] = np.clip(retake_dups["numeric_grade"] - 9.0, 48.0, 95.0).round(1)
+    raw_enroll = pd.concat([raw_enroll, exact_dups, retake_dups], ignore_index=True)
+
+    # 8. Inject 2 duplicate rows and minor messy casing in raw_courses
+    dup_c = raw_courses.iloc[[0, 4]].copy()
+    raw_courses = pd.concat([raw_courses, dup_c], ignore_index=True)
+    raw_courses.loc[2, "difficulty"] = " intermediate "
+    raw_courses.loc[5, "track"] = " core "
+
+    return raw_courses, raw_students, raw_enroll
+
+
+def generate_raw_datasets(
+    output_dir: str = None,
+    n_students: int = 600,
+    seed: int = 42,
+    inject_dirty: bool = True,
+):
+    """
+    Generate raw university CSV files (`raw_courses.csv`, `raw_students.csv`, `raw_enrollments.csv`)
+    for `n_students` (default 600). When `inject_dirty=True`, realistic nulls, duplicates,
+    outliers, and messy text formatting are injected so Step 1 (Cleaning) is genuine.
+    """
     if output_dir is None:
         output_dir = get_default_data_dir()
     os.makedirs(output_dir, exist_ok=True)
@@ -105,16 +212,18 @@ def generate_datasets(output_dir: str = None, n_students: int = 300, seed: int =
         "Omar", "Salma", "Youssef", "Nour", "Karim", "Mariam", "Ahmed", "Laila",
         "Tarek", "Hana", "Ziad", "Farah", "Mostafa", "Jana", "Hassan", "Dina",
         "Ali", "Rana", "Seif", "Maya", "Adam", "Yasmin", "Khaled", "Amina",
+        "Fares", "Malak", "Eyad", "habiba", "Yassin", "Nadine",
     ]
     last_names = [
         "Hassan", "Ibrahim", "El-Sayed", "Mahmoud", "Mansour", "Nabil", "Fathy",
         "Adel", "Samir", "Tawfik", "Gamal", "Rashad", "Shaker", "Kamel", "Zaki",
+        "Saeed", "Reda", "Hafez", "Fouad", "Lotfy",
     ]
     semesters = ["Fall 2024", "Spring 2025", "Fall 2025", "Spring 2026", "Fall 2026"]
 
     for i in range(1, n_students + 1):
         student_id = f"STU{i:03d}"
-        name = f"{rng.choice(first_names)} {rng.choice(last_names)}"
+        name = f"{rng.choice(first_names).title()} {rng.choice(last_names)}"
         primary_track = rng.choice(TRACKS, p=[0.28, 0.30, 0.24, 0.18])
         secondary_track = rng.choice([t for t in TRACKS if t != primary_track])
 
@@ -213,13 +322,21 @@ def generate_datasets(output_dir: str = None, n_students: int = 300, seed: int =
     students_df = pd.DataFrame(students_rows)
     enrollments_df = pd.DataFrame(enrollment_rows)
 
-    courses_df.to_csv(os.path.join(output_dir, "courses.csv"), index=False)
-    students_df.to_csv(os.path.join(output_dir, "students.csv"), index=False)
-    enrollments_df.to_csv(os.path.join(output_dir, "enrollments.csv"), index=False)
+    if inject_dirty:
+        raw_courses, raw_students, raw_enroll = _inject_data_quality_issues(
+            courses_df, students_df, enrollments_df, rng
+        )
+    else:
+        raw_courses, raw_students, raw_enroll = courses_df, students_df, enrollments_df
 
-    return courses_df, students_df, enrollments_df
+    raw_courses.to_csv(os.path.join(output_dir, "raw_courses.csv"), index=False)
+    raw_students.to_csv(os.path.join(output_dir, "raw_students.csv"), index=False)
+    raw_enroll.to_csv(os.path.join(output_dir, "raw_enrollments.csv"), index=False)
+
+    return raw_courses, raw_students, raw_enroll
 
 
 if __name__ == "__main__":
-    c, s, e = generate_datasets()
-    print(f"Generated {len(c)} courses, {len(s)} students, {len(e)} enrollments.")
+    rc, rs, re_df = generate_raw_datasets(n_students=600, seed=42, inject_dirty=True)
+    print(f"Generated RAW dirty datasets: courses={rc.shape}, students={rs.shape}, enrollments={re_df.shape}")
+    print(f"Raw Nulls -> students: {rs.isna().sum().sum()}, enrollments: {re_df.isna().sum().sum()}")
