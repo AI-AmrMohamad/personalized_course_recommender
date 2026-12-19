@@ -1,11 +1,3 @@
-"""
-Hybrid Personalized Course Recommender, Multi-Semester Learning Path Planner,
-and Offline Evaluation Suite — strictly using Project 2 algorithms:
-  - Association Rule Mining (Apriori & FP-Growth)
-  - Collaborative Filtering (User-Based CF, Item-Based CF, SVD Matrix Factorization)
-  - Student Profile & Prepared Behavioral Fit (interests, learning style, GPA, engagement_index)
-"""
-
 import numpy as np
 import pandas as pd
 

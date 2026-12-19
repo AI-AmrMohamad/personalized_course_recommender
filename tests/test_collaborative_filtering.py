@@ -1,4 +1,3 @@
-"""Unit tests for User-Based CF, Item-Based CF, and SVD Matrix Factorization."""
 
 import tempfile
 import shutil

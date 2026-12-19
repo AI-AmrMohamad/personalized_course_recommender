@@ -1,16 +1,3 @@
-"""
-Data Cleaning, Feature Engineering, Encoding, Scaling & Matrix Preprocessing Module.
-
-Step 1 — `clean_datasets(...)`:
-  Standardizes messy text casing/whitespace, drops exact & retake-conflict duplicates,
-  treats out-of-range outliers, imputes missing values, and recalculates consistent grades/GPAs.
-
-Step 2 — `engineer_and_prepare_features(...)`:
-  Creates derived behavioral & academic features (`engagement_index`, `academic_standing`,
-  per-student grade/pass statistics, `prereq_count`), applies Ordinal Encoding & One-Hot Encoding,
-  and applies both `StandardScaler` (Z-score) and `MinMaxScaler` ([0, 1]).
-"""
-
 import os
 import numpy as np
 import pandas as pd

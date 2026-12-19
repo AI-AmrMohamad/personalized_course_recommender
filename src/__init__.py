@@ -1,8 +1,3 @@
-"""
-Personalized Course Recommendation System — Data Mining Package.
-Algorithms: Association Rule Mining (Apriori & FP-Growth) + Collaborative Filtering (User-CF, Item-CF, SVD).
-"""
-
 from src.data_generator import generate_raw_datasets, get_default_data_dir, TRACKS, LEARNING_STYLES
 from src.preprocessing import (
     load_raw_data,

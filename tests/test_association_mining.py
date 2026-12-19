@@ -1,4 +1,3 @@
-"""Unit tests for Apriori and FP-Growth association rule mining."""
 
 import tempfile
 import shutil

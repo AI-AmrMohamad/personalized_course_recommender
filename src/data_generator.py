@@ -1,16 +1,3 @@
-"""
-Synthetic University Dataset Generator (Raw Dirty Version for Data Mining Evaluation).
-
-Generates 600 students, 30 courses across 5 tracks, and 6,000+ enrollments, then
-intentionally injects realistic data quality defects into the RAW CSVs
-(`raw_courses.csv`, `raw_students.csv`, `raw_enrollments.csv`) so Step 1 (Cleaning)
-is genuine and auditable:
-  - Missing values (Nulls / NaNs) across behavioral, interest, grade, and rating columns
-  - Exact duplicate rows + conflicting student-course retake duplicates
-  - Out-of-range outliers (grades > 100 or < 0, ratings > 5 or < 1, attendance > 1.0, negative study hours)
-  - Inconsistent categorical casing & stray whitespace (e.g., "  ai & ml ", "HANDS-ON")
-"""
-
 import os
 import numpy as np
 import pandas as pd

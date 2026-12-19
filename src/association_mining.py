@@ -1,8 +1,3 @@
-"""
-Association Rule Mining Module: Apriori and FP-Growth.
-Uses `mlxtend` when available with verified pure-Python fallback implementations.
-"""
-
 import time
 from collections import defaultdict
 from itertools import combinations

@@ -1,16 +1,3 @@
-"""
-Visualization Module for Streamlit (Plotly) and Jupyter Notebooks (Matplotlib / Seaborn).
-
-Covers:
-  1. Exploration Phase (Before Cleaning): missing values, raw outliers, messy categorical casing.
-  2. After Preparation Phase: Before-vs-After Cleaning audit, Scaling comparison
-     (Original vs StandardScaler vs MinMaxScaler), Engineered Feature Correlations,
-     Academic Standing & Engagement Index breakdown, and Course Co-Enrollment Heatmap.
-  3. Algorithms & Evaluation Phase: Association Rules (Support/Confidence/Lift),
-     Apriori vs FP-Growth runtime benchmark, SVD Scree Plot, Hybrid Score Breakdown,
-     and Offline Evaluation Metrics (RMSE/MAE + Top-K Ranking).
-"""
-
 import numpy as np
 import pandas as pd
 import plotly.express as px
