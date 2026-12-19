@@ -1,5 +1,6 @@
 """
-Personalized Course Recommendation System — Core Data Mining & ML Package.
+Personalized Course Recommendation System — Data Mining Package.
+Algorithms: Association Rule Mining (Apriori & FP-Growth) + Collaborative Filtering (User-CF, Item-CF, SVD).
 """
 
 from src.data_generator import generate_raw_datasets, get_default_data_dir, TRACKS, LEARNING_STYLES
@@ -21,12 +22,7 @@ from src.association_mining import (
     format_rules_for_display,
 )
 from src.collaborative_filtering import UserBasedCF, ItemBasedCF, SVDRecommender
-from src.recommender import (
-    StudentBehaviorClusterer,
-    CourseGradePredictor,
-    HybridCourseRecommender,
-    evaluate_all_models,
-)
+from src.recommender import HybridCourseRecommender, evaluate_all_models
 
 __all__ = [
     "generate_raw_datasets",
@@ -49,8 +45,6 @@ __all__ = [
     "UserBasedCF",
     "ItemBasedCF",
     "SVDRecommender",
-    "StudentBehaviorClusterer",
-    "CourseGradePredictor",
     "HybridCourseRecommender",
     "evaluate_all_models",
 ]

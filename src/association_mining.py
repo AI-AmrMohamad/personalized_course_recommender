@@ -1,6 +1,6 @@
 """
 Association Rule Mining Module: Apriori and FP-Growth.
-Uses `mlxtend` when installed with verified pure-Python fallback implementations.
+Uses `mlxtend` when available with verified pure-Python fallback implementations.
 """
 
 import time

@@ -1,7 +1,8 @@
 """
 Personalized Course Recommendation Application (Streamlit Interface)
-Data Mining Final Project (2026/2027) — 600 Students, Full Cleaning, Feature Engineering,
-Association Rule Mining (Apriori & FP-Growth), Collaborative Filtering, K-Means & ML Grade Prediction.
+Data Mining Final Project (2026/2027) — 600 Students, Full Raw Cleaning,
+Feature Engineering (Encoding & Scaling), and Pure Project 2 Algorithms:
+Association Rule Mining (Apriori & FP-Growth) + Collaborative Filtering (User-CF, Item-CF, SVD).
 """
 
 import streamlit as st
@@ -20,25 +21,19 @@ from src.association_mining import (
     format_rules_for_display,
 )
 from src.collaborative_filtering import UserBasedCF, ItemBasedCF, SVDRecommender
-from src.recommender import (
-    StudentBehaviorClusterer,
-    CourseGradePredictor,
-    HybridCourseRecommender,
-    evaluate_all_models,
-)
+from src.recommender import HybridCourseRecommender, evaluate_all_models
 from src.visualizations import (
     plot_missing_values_plotly,
     plot_cleaning_audit_plotly,
     plot_raw_vs_clean_outliers_plotly,
     plot_scaling_comparison_plotly,
-    plot_kmeans_pca_plotly,
+    plot_engineered_standing_plotly,
     plot_engineered_corr_plotly,
     plot_top_courses_plotly,
     plot_grade_distribution_plotly,
     plot_coenrollment_heatmap_plotly,
     plot_association_rules_plotly,
     plot_apriori_vs_fpgrowth_plotly,
-    plot_ml_feature_importance_plotly,
     plot_evaluation_metrics_plotly,
 )
 
@@ -78,13 +73,11 @@ st.markdown(
 )
 
 
-@st.cache_resource(show_spinner="Running full cleaning, feature engineering, mining & ML pipeline...")
+@st.cache_resource(show_spinner="Running cleaning, feature preparation, Association Rules & Collaborative Filtering...")
 def load_and_train_pipeline():
     pipe = load_full_pipeline_data()
     courses_df = pipe["courses"]
-    students_df = pipe["students"]
     enrollments_df = pipe["enrollments"]
-    prep = pipe["prepared"]
 
     all_courses = list(courses_df["course_id"])
     ui_matrix = build_user_item_matrix(enrollments_df, value_col="rating", all_courses=all_courses)
@@ -95,8 +88,7 @@ def load_and_train_pipeline():
     svd_cf = SVDRecommender(n_factors=8).fit(ui_matrix)
 
     arm_fp = mine_association_rules(basket_df, algorithm="fpgrowth", min_support=0.10, min_confidence=0.45, min_lift=1.05, max_len=3)
-    clusterer = StudentBehaviorClusterer(n_clusters=3, random_state=42).fit(prep["X_student_prepared"], prep["students_engineered"])
-    grade_pred = CourseGradePredictor(random_state=42).fit(courses_df, students_df, enrollments_df)
+    arm_ap = mine_association_rules(basket_df, algorithm="apriori", min_support=0.10, min_confidence=0.45, min_lift=1.05, max_len=3)
 
     return {
         **pipe,
@@ -106,8 +98,7 @@ def load_and_train_pipeline():
         "item_cf": item_cf,
         "svd_cf": svd_cf,
         "arm_fp": arm_fp,
-        "clusterer": clusterer,
-        "grade_pred": grade_pred,
+        "arm_ap": arm_ap,
     }
 
 
@@ -116,17 +107,16 @@ raw_courses, raw_students, raw_enrollments = state["raw_courses"], state["raw_st
 courses_df, students_df, enrollments_df = state["courses"], state["students"], state["enrollments"]
 cleaning_report = state["cleaning_report"]
 prep = state["prepared"]
+students_eng = prep["students_engineered"]
 basket_df = state["basket_df"]
 user_cf, item_cf, svd_cf = state["user_cf"], state["item_cf"], state["svd_cf"]
-default_arm = state["arm_fp"]
-clusterer = state["clusterer"]
-grade_pred = state["grade_pred"]
+arm_fp, arm_ap = state["arm_fp"], state["arm_ap"]
 course_name_map = dict(zip(courses_df["course_id"], courses_df["course_name"]))
 
 st.title("🎓 Personalized Course Recommendation System")
 st.caption(
     "Data Mining Final Project (2026/2027) • Raw Data Cleaning → Feature Engineering & Scaling → "
-    "Association Rules (Apriori & FP-Growth) + Collaborative Filtering + K-Means + ML Grade Prediction"
+    "Association Rule Mining (Apriori & FP-Growth) + Collaborative Filtering (User-CF, Item-CF, SVD)"
 )
 
 with st.sidebar:
@@ -134,12 +124,12 @@ with st.sidebar:
     engine_choice = st.selectbox(
         "Recommendation Engine",
         [
-            "Hybrid (SVD + FP-Growth + ML + Profile)",
-            "SVD Matrix Factorization",
+            "Hybrid (SVD CF + FP-Growth + Profile)",
+            "SVD Matrix Factorization (CF)",
             "User-Based Collaborative Filtering",
             "Item-Based Collaborative Filtering",
             "Association Rules (FP-Growth)",
-            "ML Grade Predictor Only (Random Forest)",
+            "Association Rules (Apriori)",
         ],
     )
     top_k = st.slider("Top-K Recommendations", 3, 12, 6)
@@ -147,10 +137,9 @@ with st.sidebar:
 
     st.divider()
     st.subheader("Hybrid Weights")
-    w_cf = st.slider("Collaborative Filtering (SVD)", 0.0, 1.0, 0.40, 0.05)
-    w_rules = st.slider("Association Rules (FP-Growth)", 0.0, 1.0, 0.25, 0.05)
-    w_profile = st.slider("Interests & Behavior Fit", 0.0, 1.0, 0.25, 0.05)
-    w_ml = st.slider("ML Expected Grade (RF)", 0.0, 1.0, 0.10, 0.05)
+    w_cf = st.slider("Collaborative Filtering Weight", 0.0, 1.0, 0.45, 0.05)
+    w_rules = st.slider("Association Rules Weight", 0.0, 1.0, 0.25, 0.05)
+    w_profile = st.slider("Interests & Behavior Weight", 0.0, 1.0, 0.30, 0.05)
 
     st.divider()
     summary = compute_dataset_summary(courses_df, students_df, enrollments_df)
@@ -161,8 +150,7 @@ with st.sidebar:
         - Courses: `{summary['n_courses']}`
         - Enrollments: `{summary['n_enrollments']}` (Raw: `{len(raw_enrollments)}`)
         - Matrix Sparsity: `{summary['sparsity_pct']}%`
-        - K-Means Silhouette: `{clusterer.silhouette}`
-        - ARM Backend: `{default_arm['backend']}`
+        - ARM Backend: `{arm_fp['backend']}`
         """
     )
 
@@ -177,10 +165,10 @@ with st.sidebar:
 tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
     "🎯 Recommender & Learning Path",
     "🧹 1. Raw Data & Cleaning Audit",
-    "⚙️ 2. Feature Eng., Scaling & Personas",
+    "⚙️ 2. Feature Eng., Encoding & Scaling",
     "📊 3. Exploration vs. Post-Prep EDA",
     "🔗 4. Association Rules (Apriori vs FP-Growth)",
-    "📈 5. Evaluation (Mining + CF + ML)",
+    "📈 5. Evaluation (ARM & CF Benchmarks)",
 ])
 
 # ---------------------------------------------------------
@@ -200,23 +188,22 @@ with tab1:
         with col_sel:
             student_options = [
                 f"{r['student_id']} — {r['student_name']} ({r['primary_interest']})"
-                for _, r in students_df.iterrows()
+                for _, r in students_eng.iterrows()
             ]
             selected_label = st.selectbox("Select Student", student_options)
             student_id = selected_label.split(" — ")[0]
-            student_profile = students_df[students_df["student_id"] == student_id].iloc[0].to_dict()
+            student_profile = students_eng[students_eng["student_id"] == student_id].iloc[0].to_dict()
             s_enroll = enrollments_df[enrollments_df["student_id"] == student_id].merge(
                 courses_df[["course_id", "course_name", "track", "credits"]], on="course_id", how="left"
             )
             completed_courses = set(s_enroll["course_id"])
-            persona = clusterer.get_persona(student_id)
 
         with col_info:
             m1, m2, m3, m4 = st.columns(4)
             m1.metric("Cumulative GPA", f"{student_profile['cumulative_gpa']:.2f} / 4.0")
             m2.metric("Primary Track", student_profile["primary_interest"])
-            m3.metric("Learning Style", student_profile["learning_style"])
-            m4.metric("K-Means Persona", persona)
+            m3.metric("Academic Standing", student_profile["academic_standing"])
+            m4.metric("Engagement Index", f"{student_profile['engagement_index']:.1f} / 100")
 
             with st.expander(f"View Completed Courses ({len(s_enroll)} courses)", expanded=False):
                 st.dataframe(
@@ -264,18 +251,18 @@ with tab1:
         }
 
     engine_map = {
-        "User-Based Collaborative Filtering": (user_cf, "cf_only"),
-        "Item-Based Collaborative Filtering": (item_cf, "cf_only"),
-        "SVD Matrix Factorization": (svd_cf, "cf_only"),
-        "Association Rules (FP-Growth)": (svd_cf, "rules_only"),
-        "ML Grade Predictor Only (Random Forest)": (svd_cf, "ml_only"),
-        "Hybrid (SVD + FP-Growth + ML + Profile)": (svd_cf, "hybrid"),
+        "User-Based Collaborative Filtering": (user_cf, arm_fp["rules"], "cf_only"),
+        "Item-Based Collaborative Filtering": (item_cf, arm_fp["rules"], "cf_only"),
+        "SVD Matrix Factorization (CF)": (svd_cf, arm_fp["rules"], "cf_only"),
+        "Association Rules (FP-Growth)": (svd_cf, arm_fp["rules"], "rules_only"),
+        "Association Rules (Apriori)": (svd_cf, arm_ap["rules"], "rules_only"),
+        "Hybrid (SVD CF + FP-Growth + Profile)": (svd_cf, arm_fp["rules"], "hybrid"),
     }
-    active_cf, mode = engine_map[engine_choice]
+    active_cf, active_rules, mode = engine_map[engine_choice]
 
     recommender = HybridCourseRecommender(
-        courses_df=courses_df, cf_model=active_cf, rules_df=default_arm["rules"], grade_predictor=grade_pred,
-        w_cf=w_cf, w_rules=w_rules, w_profile=w_profile, w_ml=w_ml,
+        courses_df=courses_df, cf_model=active_cf, rules_df=active_rules,
+        w_cf=w_cf, w_rules=w_rules, w_profile=w_profile,
     )
     recs_df = recommender.recommend(
         student_profile=student_profile, completed_courses=completed_courses,
@@ -302,7 +289,7 @@ with tab1:
                             <span class="badge badge-track">{row['track']}</span>
                             <span class="badge badge-diff">{row['difficulty']} • {row['credits']} Cr</span>
                             <span class="badge {badge_cls}">{row['prereq_status']}</span>
-                            &nbsp; CF Rating: <b>{row['pred_rating']}/5.0</b> | ML Expected Grade: <b>{row['est_grade']}%</b>
+                            &nbsp; CF Pred. Rating: <b>{row['pred_rating']}/5.0</b> | Est. Grade: <b>{row['est_grade']}%</b>
                         </div>
                         <div class="course-reason"><b>Why recommended:</b> {row['explanation']}</div>
                     </div>
@@ -311,7 +298,7 @@ with tab1:
                 )
             with st.expander("Score Decomposition Table"):
                 st.dataframe(
-                    recs_df[["course_id", "course_name", "match_score", "cf_score", "rule_score", "profile_score", "ml_score", "pred_rating", "est_grade"]],
+                    recs_df[["course_id", "course_name", "track", "match_score", "cf_score", "rule_score", "profile_score", "pred_rating", "est_grade"]],
                     use_container_width=True, hide_index=True,
                 )
 
@@ -330,8 +317,8 @@ with tab1:
         else:
             for sem in path:
                 st.markdown(f"#### {sem['semester']} ({sem['total_credits']} Credits)")
-                t = pd.DataFrame(sem["courses"])[["course_id", "course_name", "track", "credits", "est_grade", "match_score"]]
-                t.columns = ["Code", "Course", "Track", "Cr", "ML Grade %", "Match %"]
+                t = pd.DataFrame(sem["courses"])[["course_id", "course_name", "track", "credits", "match_score"]]
+                t.columns = ["Code", "Course", "Track", "Cr", "Match %"]
                 st.dataframe(t, use_container_width=True, hide_index=True)
 
 # ---------------------------------------------------------
@@ -342,7 +329,7 @@ with tab2:
     b = cleaning_report["before"]
     a = cleaning_report["after"]
     k1, k2, k3, k4 = st.columns(4)
-    k1.metric("Raw Null Cells Removed", b["students_nulls"] + b["enrollments_nulls"], delta=f"After: {a['students_nulls'] + a['enrollments_nulls']}")
+    k1.metric("Raw Null Cells Fixed", b["students_nulls"] + b["enrollments_nulls"], delta=f"After: {a['students_nulls'] + a['enrollments_nulls']}")
     k2.metric("Exact Duplicates Dropped", b["courses_exact_dups"] + b["students_exact_dups"] + b["enrollments_exact_dups"], delta="After: 0")
     k3.metric("Retake Conflicts Resolved", b["enrollments_key_dups"], delta=f"After: {a['enrollments_key_dups']}")
     k4.metric("Invalid Outliers Fixed", b["students_outliers"] + b["enrollments_outliers"], delta=f"After: {a['students_outliers'] + a['enrollments_outliers']}")
@@ -365,15 +352,15 @@ with tab2:
         with ct2: st.dataframe(enrollments_df.head(100), use_container_width=True, hide_index=True)
 
 # ---------------------------------------------------------
-# TAB 3: Step 2 — Feature Engineering, Encoding, Scaling & Personas
+# TAB 3: Step 2 — Feature Engineering, Encoding & Scaling
 # ---------------------------------------------------------
 with tab3:
-    st.subheader("Step 2 — Feature Engineering, Encoding, Scaling & K-Means Personas")
+    st.subheader("Step 2 — Feature Engineering, Encoding & Scaling")
     st.markdown(
         """
-        - **Derived Features:** `engagement_index`, `academic_standing` (binned GPA tiers), `courses_taken`, `avg_course_grade`, `grade_std`, `pass_rate`, `avg_rating_given`, `prereq_count`.
+        - **Derived Features:** `engagement_index` (0–100 composite of study hours, attendance, LMS), `academic_standing` (binned GPA tiers), per-student `courses_taken`, `avg_course_grade`, `grade_std`, `pass_rate`, `avg_rating_given`, and course `prereq_count`.
         - **Encoding:** `OrdinalEncoder` for ordered levels (`difficulty`, `academic_standing`) + `OneHotEncoder` for nominal categories (`primary_interest`, `secondary_interest`, `learning_style`).
-        - **Scaling:** `StandardScaler` (Z-score, mean=0, std=1) and `MinMaxScaler` ([0, 1]) applied to all numeric behavioral features.
+        - **Scaling:** `StandardScaler` (Z-score, mean = 0, std = 1) and `MinMaxScaler` ([0, 1]) applied across all numeric behavioral & academic features.
         """
     )
 
@@ -382,23 +369,32 @@ with tab3:
         use_container_width=True,
     )
 
-    col_p1, col_p2 = st.columns([1.35, 1.0])
+    col_p1, col_p2 = st.columns([1.4, 1.0])
     with col_p1:
-        st.plotly_chart(plot_kmeans_pca_plotly(clusterer.student_clusters_df, clusterer.silhouette), use_container_width=True)
+        st.plotly_chart(plot_engineered_standing_plotly(students_eng), use_container_width=True)
     with col_p2:
-        st.markdown("#### K-Means Behavioral Persona Summary")
-        st.dataframe(clusterer.cluster_summary_df, use_container_width=True, hide_index=True)
-        st.markdown("#### Scaled + One-Hot Matrix Shape")
+        st.markdown("#### Academic Standing Summary")
+        standing_summary = (
+            students_eng.groupby("academic_standing", as_index=False)
+            .agg(
+                students=("student_id", "count"),
+                avg_gpa=("cumulative_gpa", "mean"),
+                avg_engagement=("engagement_index", "mean"),
+                avg_pass_rate=("pass_rate", "mean"),
+            )
+            .round(2)
+        )
+        st.dataframe(standing_summary, use_container_width=True, hide_index=True)
         st.info(
-            f"`X_student_prepared`: **{prep['X_student_prepared'].shape[0]} students × {prep['X_student_prepared'].shape[1]} features** "
+            f"Prepared Matrix (`X_student_prepared`): **{prep['X_student_prepared'].shape[0]} students × {prep['X_student_prepared'].shape[1]} features** "
             f"({len(prep['numeric_feature_names'])} StandardScaled numeric + {len(prep['ohe_feature_names'])} One-Hot encoded)"
         )
 
-    with st.expander("Preview Prepared (Scaled + Encoded) Student Matrix"):
+    with st.expander("Preview Prepared (Scaled + Encoded) Student Feature Matrix"):
         st.dataframe(prep["X_student_prepared"].round(3).head(25), use_container_width=True)
 
 # ---------------------------------------------------------
-# TAB 4: Step 3 — Exploration & Post-Preparation Visuals
+# TAB 4: Step 3 — Post-Preparation Visuals & EDA
 # ---------------------------------------------------------
 with tab4:
     st.subheader("Step 3 — Post-Preparation Exploratory Data Analysis")
@@ -409,7 +405,7 @@ with tab4:
         fig_pop, pop_df = plot_top_courses_plotly(merged, top_n=15)
         st.plotly_chart(fig_pop, use_container_width=True)
     with c2:
-        st.plotly_chart(plot_engineered_corr_plotly(prep["students_engineered"]), use_container_width=True)
+        st.plotly_chart(plot_engineered_corr_plotly(students_eng), use_container_width=True)
 
     c3, c4 = st.columns(2)
     with c3:
@@ -418,7 +414,7 @@ with tab4:
         st.plotly_chart(plot_coenrollment_heatmap_plotly(basket_df, list(pop_df["course_id"])), use_container_width=True)
 
 # ---------------------------------------------------------
-# TAB 5: Step 4 — Association Rules (Apriori vs FP-Growth)
+# TAB 5: Step 4A — Association Rules (Apriori vs FP-Growth)
 # ---------------------------------------------------------
 with tab5:
     st.subheader("Step 4A — Association Rule Mining: Apriori vs. FP-Growth")
@@ -451,26 +447,21 @@ with tab5:
         st.dataframe(format_rules_for_display(arm_res["rules"], course_name_map).head(40), use_container_width=True, hide_index=True)
 
 # ---------------------------------------------------------
-# TAB 6: Step 4B — Full Model Evaluation (Mining + CF + ML)
+# TAB 6: Step 4B — Offline Evaluation (ARM & CF Benchmarks)
 # ---------------------------------------------------------
 with tab6:
-    st.subheader("Step 4B — Combined Evaluation: Data Mining, Collaborative Filtering & ML")
-
-    col_ml1, col_ml2 = st.columns([1.0, 1.35])
-    with col_ml1:
-        st.markdown("#### Supervised ML Grade Predictor (20% Holdout Test)")
-        st.dataframe(grade_pred.metrics_df, use_container_width=True, hide_index=True)
-    with col_ml2:
-        st.plotly_chart(plot_ml_feature_importance_plotly(grade_pred.feature_importance_df), use_container_width=True)
-
-    st.divider()
+    st.subheader("Step 4B — Offline Evaluation: Association Rules & Collaborative Filtering")
+    st.write(
+        "Evaluates **Apriori, FP-Growth, User-Based CF, Item-Based CF, SVD Matrix Factorization**, "
+        "and the **Hybrid Recommender** on a per-student stratified holdout split."
+    )
     ec1, ec2, ec3 = st.columns([1, 1, 1.5])
     eval_k = ec1.slider("Evaluation Cutoff (K)", 3, 10, 5)
     test_ratio = ec2.slider("Holdout Test Ratio", 0.15, 0.35, 0.25, 0.05)
 
-    if ec3.button("🚀 Run Full Recommender Benchmark", type="primary", use_container_width=True):
-        with st.spinner("Evaluating Mining, CF, ML & Hybrid models on holdout split..."):
-            rating_df, ranking_df, ml_df = evaluate_all_models(courses_df, students_df, enrollments_df, k=eval_k, test_ratio=test_ratio, seed=42)
+    if ec3.button("🚀 Run Full Evaluation Benchmark", type="primary", use_container_width=True):
+        with st.spinner("Evaluating Apriori, FP-Growth, CF & Hybrid models on holdout split..."):
+            rating_df, ranking_df = evaluate_all_models(courses_df, students_eng, enrollments_df, k=eval_k, test_ratio=test_ratio, seed=42)
             st.session_state["eval_rating_df"] = rating_df
             st.session_state["eval_ranking_df"] = ranking_df
             st.session_state["eval_k"] = eval_k
@@ -483,12 +474,12 @@ with tab6:
 
         col_r1, col_r2 = st.columns([1.0, 1.5])
         with col_r1:
-            st.markdown("#### CF Rating Prediction Error (Lower is Better)")
+            st.markdown("#### 1. CF Rating Prediction Error (Lower is Better)")
             st.dataframe(rating_df, use_container_width=True, hide_index=True)
             st.plotly_chart(fig_err, use_container_width=True)
         with col_r2:
-            st.markdown(f"#### Top-{k_used} Ranking Performance (Higher is Better)")
+            st.markdown(f"#### 2. Top-{k_used} Ranking Performance (Higher is Better)")
             st.dataframe(ranking_df, use_container_width=True, hide_index=True)
             st.plotly_chart(fig_rank, use_container_width=True)
     else:
-        st.info("Click **Run Full Recommender Benchmark** above to compute live holdout evaluation metrics.")
+        st.info("Click **Run Full Evaluation Benchmark** above to compute live holdout evaluation metrics.")

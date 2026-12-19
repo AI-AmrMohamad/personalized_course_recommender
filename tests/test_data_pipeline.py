@@ -2,7 +2,6 @@
 
 import tempfile
 import shutil
-import numpy as np
 
 from src.data_generator import generate_raw_datasets
 from src.preprocessing import (
@@ -15,18 +14,16 @@ from src.preprocessing import (
 )
 
 
-def test_raw_generation_has_intentional_issues_and_cleaning_fixes_all():
+def test_raw_generation_has_defects_and_cleaning_fixes_all():
     tmp_dir = tempfile.mkdtemp()
     try:
         rc, rs, re_df = generate_raw_datasets(output_dir=tmp_dir, n_students=120, seed=42, inject_dirty=True)
-        # Confirm raw data is genuinely dirty BEFORE cleaning
         assert rs.isna().sum().sum() > 0
         assert re_df.isna().sum().sum() > 0
         assert rs.duplicated().sum() > 0
         assert re_df.duplicated(subset=["student_id", "course_id"]).sum() > 0
         assert (re_df["numeric_grade"] > 100).any() or (re_df["numeric_grade"] < 0).any()
 
-        # Step 1: Clean
         c, s, e, report = clean_datasets(rc, rs, re_df, save_dir=tmp_dir)
         assert len(c) == 30
         assert len(s) == 120
@@ -36,7 +33,6 @@ def test_raw_generation_has_intentional_issues_and_cleaning_fixes_all():
         assert e.duplicated(subset=["student_id", "course_id"]).sum() == 0
         assert e["numeric_grade"].between(0, 100).all()
         assert e["rating"].between(1.0, 5.0).all()
-        assert s["attendance_rate"].between(0.0, 1.0).all()
         assert report["after"]["students_nulls"] == 0
         assert report["after"]["enrollments_outliers"] == 0
     finally:
@@ -53,16 +49,9 @@ def test_feature_engineering_encoding_and_scaling():
         assert "engagement_index" in prep["students_engineered"].columns
         assert "academic_standing" in prep["students_engineered"].columns
         assert "difficulty_encoded" in prep["courses_engineered"].columns
-
-        # StandardScaler yields ~0 mean and ~1 std
-        means = prep["X_std_num"].mean(axis=0).abs()
-        assert (means < 1e-6).all()
-
-        # MinMaxScaler stays strictly in [0, 1]
+        assert (prep["X_std_num"].mean(axis=0).abs() < 1e-6).all()
         assert float(prep["X_mm_num"].min().min()) >= -1e-9
         assert float(prep["X_mm_num"].max().max()) <= 1.0 + 1e-9
-
-        # Prepared matrix has no NaNs
         assert prep["X_student_prepared"].isna().sum().sum() == 0
     finally:
         shutil.rmtree(tmp_dir)

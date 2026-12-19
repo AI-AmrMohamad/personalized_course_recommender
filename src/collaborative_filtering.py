@@ -1,5 +1,5 @@
 """
-Vectorized Collaborative Filtering Module:
+Collaborative Filtering Module:
   1. UserBasedCF (Mean-Centered Cosine Similarity, Top-K Neighbors)
   2. ItemBasedCF (Adjusted Item-Item Cosine Similarity, Top-K Neighbors)
   3. SVDRecommender (Truncated SVD Matrix Factorization with cold-start folding-in)
